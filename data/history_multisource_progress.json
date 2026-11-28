@@ -1,8 +1,8 @@
 {
-  "accepted": 560,
+  "accepted": 561,
   "completed": false,
-  "cursor": "MTU0NzY1MDgwNjAwMCwxMC4xMTA5JTJGdHZ0LjIwMTkuMjg5MzM2Ng==",
-  "evaluated": 9773,
+  "cursor": "MTU1MTQ3MTUyNjAwMCwxMC4xMTA5JTJGamVzdHBlLjIwMTkuMjg5NTE5Mw==",
+  "evaluated": 9781,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -948,13 +948,15 @@
     "monthly/2019-03/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2019-03/query-14 : résultat tronqué au plafond 12 pages",
     "monthly/2019-03/query-15 : résultat tronqué au plafond 12 pages",
-    "monthly/2019-03/query-16 : résultat tronqué au plafond 12 pages"
+    "monthly/2019-03/query-16 : résultat tronqué au plafond 12 pages",
+    "monthly/2019-03/query-18 : résultat tronqué au plafond 12 pages",
+    "monthly/2019-03/query-19 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2019-03",
   "needs_publish": false,
-  "offset": 360,
-  "pages_done": 13852,
-  "pages_in_query": 9,
+  "offset": 400,
+  "pages_done": 13877,
+  "pages_in_query": 10,
   "pending": [],
   "phase": "monthly",
   "prefilter_review": [
@@ -3359,9 +3361,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 4660,
-  "query_index": 18,
+  "prefilter_review_overflow": 4662,
+  "query_index": 20,
   "secondary": 555,
-  "skipped": 11030,
+  "skipped": 11040,
   "version": 1
 }
