@@ -9655,6 +9655,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.23919/date.2019.8714980": {
+    "doi": "https://doi.org/10.23919/date.2019.8714980",
+    "publication_date": "2019-03-01",
+    "publication_date_note": "Date source Crossref : 2019-03 (jour inconnu ; 01 utilisé pour classer).",
+    "publication_date_precision": "month",
+    "publication_date_source": "2019-03",
+    "publication_type": "conference",
+    "publication_venue": "2019 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+    "score": 75,
+    "source": "https://doi.org/10.23919/date.2019.8714980",
+    "summary": "Cet article présente FIXER, une extension matérielle pour l'architecture RISC-V visant à protéger les appareils embarqués et IoT contre les attaques par injection de code et de réutilisation de code, telles que les dépassements de tampon et le ROP, en appliquant un contrôle d'intégrité du flux de contrôle (CFI).",
+    "themes": [
+      "T10 — RISC-V SoC & FPGA"
+    ],
+    "title": "FIXER: Flow Integrity Extensions for Embedded RISC-V",
+    "venue_landmark": "DATE",
+    "venue_note": "",
+    "venue_priority": 1,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.23919/date.2019.8715004": {
     "doi": "https://doi.org/10.23919/date.2019.8715004",
     "publication_date": "2019-03-01",
@@ -19045,6 +19065,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "You Cannot Always Win the Race: Analyzing the LFENCE/JMP Mitigation for Branch Target Injection",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:zipperstackshadowstackswithoutshadow": {
+    "doi": "",
+    "publication_date": "2019-02-03",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1902.00888v3",
+    "summary": "Cet article présente \"Zipper Stack\", un mécanisme léger de protection des adresses de retour contre le Return-Oriented Programming (ROP). Il authentifie les adresses de retour via une structure en chaîne utilisant des codes d'authentification de message (MAC), en étendant l'architecture du jeu d'instructions RISC-V. L'évaluation sur FPGA montre un surcoût de performance de seulement 1,86%.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Zipper Stack: Shadow Stacks Without Shadow",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
