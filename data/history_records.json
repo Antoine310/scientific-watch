@@ -6114,6 +6114,27 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3274694.3274715": {
+    "doi": "https://doi.org/10.1145/3274694.3274715",
+    "publication_date": "2018-12-03",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-12-03",
+    "publication_type": "conference",
+    "publication_venue": "ACSAC '18: 2018 Annual Computer Security Applications Conference",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3274694.3274715",
+    "summary": "Cette publication propose une approche générique basée sur des réseaux de neurones profonds pour évaluer quantitativement les attaques par canal auxiliaire sur les caches CPU et les contre-mesures associées. En entraînant un réseau de neurones à relier les observations de l'adversaire aux traces d'exécution de la victime, la précision de prédiction sert de métrique pour quantifier la fuite d'information.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels",
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "Analyzing Cache Side Channels Using Deep Neural Networks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3284361": {
     "doi": "https://doi.org/10.1145/3284361",
     "publication_date": "2019-04-02",
