@@ -506,6 +506,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1088/1757-899x/466/1/012070": {
+    "doi": "https://doi.org/10.1088/1757-899x/466/1/012070",
+    "publication_date": "2018-12-28",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-12-28",
+    "publication_type": "revue",
+    "publication_venue": "IOP Conference Series: Materials Science and Engineering",
+    "score": 75,
+    "source": "https://doi.org/10.1088/1757-899x/466/1/012070",
+    "summary": "Cet article présente un mécanisme de sécurité matériel innovant pour protéger la confidentialité et l'intégrité des données dans les systèmes embarqués contre les attaques physiques sur la mémoire externe. La solution utilise le chiffrement AES en flux pour la confidentialité et des signatures d'intégrité par hachage. Validée sur un système sur puce programmable (SoPC) avec un processeur OR1200, elle démontre de faibles pénalités de performance.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Hardware-Based Protection for Data Security at Run-Time on Embedded Systems",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/access.2020.2980522": {
     "doi": "https://doi.org/10.1109/access.2020.2980522",
     "publication_date": "2020-01-01",
@@ -6130,6 +6150,26 @@
       "T08 — Cache & Temporal Isolation"
     ],
     "title": "Analyzing Cache Side Channels Using Deep Neural Networks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
+  "doi:10.1145/3279950": {
+    "doi": "https://doi.org/10.1145/3279950",
+    "publication_date": "2018-12-21",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-12-21",
+    "publication_type": "revue",
+    "publication_venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3279950",
+    "summary": "Cet article présente ERASMUS, une technique d'attestation à distance basée sur l'auto-mesure pour les appareils embarqués et IoT non surveillés. Contrairement aux méthodes interactives traditionnelles à la demande, l'appareil mesure et enregistre périodiquement son propre état logiciel selon un calendrier préétabli, cet état étant ensuite collecté et vérifié occasionnellement par un vérificateur. Les auteurs introduisent également la métrique Quality of Attestation (QoA).",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Remote Attestation via Self-Measurement",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
