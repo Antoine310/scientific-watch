@@ -17413,6 +17413,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:robustwebsitefingerprintingthroughthecacheoccupancychannel": {
+    "doi": "",
+    "publication_date": "2018-11-17",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1811.07153v3",
+    "summary": "Cette publication étudie les attaques par empreinte de site web (website fingerprinting) utilisant le canal auxiliaire d'occupation du cache CPU (dernier niveau), notamment via du code JavaScript non privilégié exécuté sur la machine de la victime. L'étude démontre la faisabilité de ces attaques, même dans des environnements restrictifs comme le navigateur Tor, en employant des techniques de machine learning pour classifier les traces d'activité du cache.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Robust Website Fingerprinting Through the Cache Occupancy Channel",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:sableminimalistinstructionlevelauthenticatedencryptionforconstrainedconfidentialcomputing": {
     "publication_date": "2026-07-18",
     "publication_date_note": "",
@@ -18956,6 +18976,26 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
+  },
+  "title:undermininguserprivacyonmobiledevicesusingai": {
+    "doi": "",
+    "publication_date": "2018-11-27",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 78,
+    "source": "http://arxiv.org/abs/1811.11218v2",
+    "summary": "Cet article démontre que l'utilisation de techniques d'intelligence artificielle, notamment l'apprentissage profond, rend les attaques par canal auxiliaire exploitant la microarchitecture (comme le cache de dernier niveau sur processeurs ARM) beaucoup plus pratiques et redoutables pour compromettre la vie privée des utilisateurs sur les appareils mobiles.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Undermining User Privacy on Mobile Devices Using AI",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
   },
   "title:unlockinghardwaresecurityassurancethepotentialofllms": {
     "doi": "",
