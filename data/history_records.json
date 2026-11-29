@@ -6134,6 +6134,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1145/3289602.3293895": {
+    "doi": "https://doi.org/10.1145/3289602.3293895",
+    "publication_date": "2019-02-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2019-02-20",
+    "publication_type": "conference",
+    "publication_venue": "FPGA '19: The 2019 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays",
+    "score": 85,
+    "source": "https://doi.org/10.1145/3289602.3293895",
+    "summary": "Cet article propose un nouveau mécanisme pour s'affranchir de la dépendance de confiance envers des processus tiers dans le matériel sécurisé reconfigurable, tel que les FPGA. Il introduit une étape d'auto-approvisionnement pour générer des clés en interne et un mécanisme de mise à jour sécurisé régi par des politiques applicatives. L'approche est implémentée sur FPGA Xilinx Zynq UltraScale+ avec un co-processeur sécurisé et une attestation à distance.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Breaking the Trust Dependence on Third Party Processes for Reconfigurable Secure Hardware",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3307650.3322238": {
     "doi": "https://doi.org/10.1145/3307650.3322238",
     "publication_date": "2019-06-14",
