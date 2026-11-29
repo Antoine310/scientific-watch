@@ -18052,6 +18052,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:spectectorprincipleddetectionofspeculativeinformationflows": {
+    "doi": "",
+    "publication_date": "2018-12-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1812.08639v2",
+    "summary": "Cet article introduit la notion de non-interférence spéculative, une définition sémantique de la sécurité contre les attaques par exécution spéculative, et présente SPECTECTOR, un outil basé sur l'exécution symbolique pour prouver cette sécurité ou détecter des violations.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "SPECTECTOR: Principled Detection of Speculative Information Flows",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:spectreattackanddefense": {
     "doi": null,
     "publication_date": "2019-01-01",
@@ -19006,6 +19026,26 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "WeSee: Using Malicious #VC Interrupts to Break AMD SEV-SNP",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:whenapatchisnotenoughhardfailssoftwareexploitablehardwarebugs": {
+    "doi": "",
+    "publication_date": "2018-12-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 82,
+    "source": "http://arxiv.org/abs/1812.00197v1",
+    "summary": "Cet article analyse la sécurité microarchitecturale du point de vue des concepteurs matériels et met en évidence une lacune de protection (« protection gap ») laissant les puces vulnérables à des attaques logicielles. Les auteurs introduisent la notion de « HardFails », des bugs matériels exploitables par logiciel qui échappent aux techniques de vérification actuelles. Ils démontrent ces vulnérabilités sur des SoC RISC-V réels et s'appuient sur deux études de cas : la compétition Hack@DAC 2018 et une évaluation systématique des approches de vérification de pointe.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "When a Patch is Not Enough - HardFails: Software-Exploitable Hardware Bugs",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,

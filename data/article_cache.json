@@ -1440,6 +1440,14 @@
       "title": "On-Chip Current Sensors for Reliable, Secure, and Low-Power Integrated Circuits",
       "updated_at": "2026-11-26T06:36:42.174654+00:00"
     },
+    "doi:10.1007/978-3-030-29611-7_1": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "RV-CNN: Flexible and Efficient Instruction Set for CNNs Based on RISC-V Processors",
+      "updated_at": "2026-11-29T12:36:30.925005+00:00"
+    },
     "doi:10.1007/978-3-030-29959-0_14": {
       "category": "coeur",
       "decision": "examiner",
@@ -4279,6 +4287,22 @@
       "status": "rejected",
       "title": "Hardware Security and Reliability",
       "updated_at": "2026-11-15T17:38:18.168110+00:00"
+    },
+    "doi:10.1007/978-981-32-9767-8_40": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "RISC-V Half Precision Floating Point Instruction Set Extensions and Co-processor",
+      "updated_at": "2026-11-29T12:36:41.706134+00:00"
+    },
+    "doi:10.1007/978-981-32-9767-8_41": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Functional Simulation Verification of RISC-V Instruction Set Based High Level Language Modeled FPU",
+      "updated_at": "2026-11-29T12:36:41.757221+00:00"
     },
     "doi:10.1007/978-981-32-9994-8": {
       "category": "hors_sujet",
@@ -17527,6 +17551,14 @@
       "status": "rejected",
       "title": "End-to-End Authenticated Key Exchange Based on Different Physical Unclonable Functions",
       "updated_at": "2026-11-15T14:15:18.554824+00:00"
+    },
+    "doi:10.1109/access.2019.2936098": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Cooperative Secure Transmission Relying on Optimal Power Allocation in the Presence of Untrusted Relays, A Passive Eavesdropper and Hardware Impairments",
+      "updated_at": "2026-11-29T12:36:41.805563+00:00"
     },
     "doi:10.1109/access.2019.2939027": {
       "category": "secondaire",
@@ -37815,6 +37847,14 @@
       "status": "rejected",
       "title": "Careers: Joppe Bos: The Cryptographer Designs Encryption that Even Quantum Hardware Can't Crack",
       "updated_at": "2026-11-07T09:39:01.412910+00:00"
+    },
+    "doi:10.1109/mssc.2019.2923503": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Trends in Hardware Security: From Basics to ASICs",
+      "updated_at": "2026-11-29T12:36:41.853713+00:00"
     },
     "doi:10.1109/mssc.2021.3072273": {
       "category": "hors_sujet",
@@ -66864,6 +66904,14 @@
       "title": "A Systematic Roadmap on Privacy, Security, Trust, Identity Management, and Resilience: Wireless Sensor Networks and Internet of Things Architectures",
       "updated_at": "2026-11-12T01:38:42.957377+00:00"
     },
+    "doi:10.25046/aj040467": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 45,
+      "status": "rejected",
+      "title": "A Lightweight, Hardware-Based Support for Isolation in Mixed-Criticality Network-on-Chip Architectures",
+      "updated_at": "2026-11-29T12:36:41.903827+00:00"
+    },
     "doi:10.25046/aj090504": {
       "category": "secondaire",
       "decision": "examiner",
@@ -84416,6 +84464,14 @@
       "title": "Ditto: Elastic Confidential VMs with Secure and Dynamic CPU Scaling",
       "updated_at": "2026-11-08T17:38:00.214779+00:00"
     },
+    "title:divideetimperamemoryrangerrunsdriversinisolatedkernelspaces": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "Divide et Impera: MemoryRanger Runs Drivers in Isolated Kernel Spaces",
+      "updated_at": "2026-11-29T12:38:15.716008+00:00"
+    },
     "title:dkgaduallayerknowledgegraphandllmcodrivenframeworkforfullyautomatedsidechannelanalysisofcryptosystems": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -88040,6 +88096,14 @@
       "title": "RCP: A Low-overhead Reversible Coherence Protocol",
       "updated_at": "2026-11-24T10:39:25.045960+00:00"
     },
+    "title:reachingdataconfidentialityandmodelaccountabilityonthecaltrain": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Reaching Data Confidentiality and Model Accountability on the CalTrain",
+      "updated_at": "2026-11-29T12:38:05.445229+00:00"
+    },
     "title:realmeyevirtualmachineintrospectionforarmccarealmvms": {
       "category": "coeur",
       "decision": "conserver",
@@ -89375,6 +89439,14 @@
       "status": "imported",
       "title": "SPECRUN: The Danger of Speculative Runahead Execution in Processors",
       "updated_at": "2026-11-11T15:40:11.550249+00:00"
+    },
+    "title:spectectorprincipleddetectionofspeculativeinformationflows": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "SPECTECTOR: Principled Detection of Speculative Information Flows",
+      "updated_at": "2026-11-29T12:39:08.674782+00:00"
     },
     "title:spectreattackanddefense": {
       "category": "coeur",
@@ -90951,6 +91023,14 @@
       "status": "rejected",
       "title": "When Agents Handle Secrets: A Survey of Confidential Computing for Agentic AI",
       "updated_at": "2026-11-03T10:11:48.507311+00:00"
+    },
+    "title:whenapatchisnotenoughhardfailssoftwareexploitablehardwarebugs": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 82,
+      "status": "imported",
+      "title": "When a Patch is Not Enough - HardFails: Software-Exploitable Hardware Bugs",
+      "updated_at": "2026-11-29T12:37:33.901225+00:00"
     },
     "title:whenphysicalunclonablefunctionmeetsbiometrics": {
       "category": "secondaire",
