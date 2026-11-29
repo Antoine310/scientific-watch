@@ -1,8 +1,8 @@
 {
   "accepted": 564,
   "completed": false,
-  "cursor": "MTU0MTc5MzMxOTAwMCwxMC4xMDE2JTJGYjk3OC0wLTEyLTgxMjQ3Ny0yLjAwMDEzLTc=",
-  "evaluated": 9850,
+  "cursor": "MTU1NDgxODk2NjAwMCwxMC4xMDE2JTJGai5wcm9jcy4yMDE5LjAyLjA1Nw==",
+  "evaluated": 9875,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -972,10 +972,173 @@
   ],
   "month": "2019-01",
   "needs_publish": false,
-  "offset": 40,
-  "pages_done": 14127,
-  "pages_in_query": 1,
-  "pending": [],
+  "offset": 280,
+  "pages_done": 14133,
+  "pages_in_query": 7,
+  "pending": [
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Ilia Polian"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Mael Gay"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Tobias Paxian"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Matthias Sauer"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Bernd Becker"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1007/978-3-030-11333-9_6",
+        "id": "https://doi.org/10.1007/978-3-030-11333-9_6",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1007/978-3-030-11333-9_6"
+        },
+        "publication_date": "2019-03-20",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2019-03-20",
+        "publication_type": "inconnu",
+        "publication_venue": "Automated Methods in Cryptographic Fault Analysis",
+        "title": "Automatic Construction of Fault Attacks on Cryptographic Hardware Implementations",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Mustafa Khairallah"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Jakub Breier"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Shivam Bhasin"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Anupam Chattopadhyay"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1007/978-3-030-11333-9_9",
+        "id": "https://doi.org/10.1007/978-3-030-11333-9_9",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1007/978-3-030-11333-9_9"
+        },
+        "publication_date": "2019-03-20",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2019-03-20",
+        "publication_type": "inconnu",
+        "publication_venue": "Automated Methods in Cryptographic Fault Analysis",
+        "title": "Differential Fault Attack Resistant Hardware Design Automation",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Qiangjia Bi"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Ning Wu"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Fang Zhou"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Jinbao Zhang"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Muhammad Rehan Yahya"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Fen Ge"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1587/elex.16.20190143",
+        "id": "https://doi.org/10.1587/elex.16.20190143",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1587/elex.16.20190143"
+        },
+        "publication_date": "2019-01-01",
+        "publication_date_note": "Date source Crossref : 2019 seulement ; classement indicatif en 2019-01.",
+        "publication_date_precision": "year",
+        "publication_date_source": "2019",
+        "publication_type": "revue",
+        "publication_venue": "IEICE Electronics Express",
+        "title": "Fault attack hardware Trojan detection method based on ring oscillator",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3379,9 +3542,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 4728,
+  "prefilter_review_overflow": 4732,
   "query_index": 17,
-  "secondary": 559,
-  "skipped": 11136,
+  "secondary": 562,
+  "skipped": 11139,
   "version": 1
 }
