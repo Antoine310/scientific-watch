@@ -10949,6 +10949,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.46586/tches.v2019.i1.146-168": {
+    "doi": "https://doi.org/10.46586/tches.v2019.i1.146-168",
+    "publication_date": "2018-11-09",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-11-09",
+    "publication_type": "revue",
+    "publication_venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+    "score": 85,
+    "source": "https://doi.org/10.46586/tches.v2019.i1.146-168",
+    "summary": "Cette publication présente une nouvelle attaque par canal auxiliaire, exploitant le problème du nombre caché, ciblant spécifiquement la génération de signatures ECDSA et DSA dans de nombreuses bibliothèques cryptographiques. En observant quelques milliers de signatures via une attaque cache simple, il est possible d'extraire une clé privée ECDSA de 256 bits, comme le démontre une preuve de concept sur OpenSSL.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Return of the Hidden Number Problem.",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.46586/tches.v2019.i3.305-339": {
     "doi": "https://doi.org/10.46586/tches.v2019.i3.305-339",
     "publication_date": "2019-05-09",
