@@ -6140,6 +6140,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3238147.3240485": {
+    "doi": "https://doi.org/10.1145/3238147.3240485",
+    "publication_date": "2018-09-03",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-09-03",
+    "publication_type": "conference",
+    "publication_venue": "ASE '18: 33rd ACM/IEEE International Conference on Automated Software Engineering",
+    "score": 78,
+    "source": "https://doi.org/10.1145/3238147.3240485",
+    "summary": "CANAL est un cadre de modélisation unifié pour analyser les comportements de cache d'un programme en transformant sa représentation intermédiaire dans le compilateur LLVM. L'outil insère des variables et des instructions auxiliaires pour permettre à des outils de vérification standards de traiter des propriétés liées au cache, telles que le calcul du temps d'exécution pire cas et la détection de fuites par canal auxiliaire.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "CANAL: a cache timing analysis framework via LLVM transformation",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3240765.3240844": {
     "doi": "https://doi.org/10.1145/3240765.3240844",
     "publication_date": "2018-11-05",
