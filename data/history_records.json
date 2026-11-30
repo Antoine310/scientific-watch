@@ -17722,6 +17722,27 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:securityanalysisofdeepneuralnetworksoperatinginthepresenceofcachesidechannelattacks": {
+    "doi": "",
+    "publication_date": "2018-10-08",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1810.03487v4",
+    "summary": "Ce papier présente une analyse de sécurité approfondie des attaques par canal auxiliaire sur cache visant les réseaux de neurones profonds (DNN). Les auteurs introduisent DeepRecon, une attaque exploitant la technique Flush+Reload pour extraire des informations internes et reconstruire l'architecture de réseaux cibles complexes (VGG19 et ResNet50) après une seule propagation avant. De plus, ils proposent et évaluent des techniques de défense au niveau du framework pour obfuscquer ces observations.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels",
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "Security Analysis of Deep Neural Networks Operating in the Presence of Cache Side-Channel Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:selectivelydelayinginstructionstopreventmicroarchitecturalreplayattacks": {
     "doi": "",
     "publication_date": "2021-03-19",
@@ -18621,6 +18642,26 @@
       "T07 — Hardware Security Verification"
     ],
     "title": "Testing side-channel security of cryptographic implementations against future microarchitectures",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:theoryandpracticeoffindingevictionsets": {
+    "doi": "",
+    "publication_date": "2018-10-02",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1810.01497v2",
+    "summary": "Cette publication propose une étude systématique et formalisée des ensembles d'éviction (eviction sets) utilisés dans les attaques micro-architecturales. Les auteurs formalisent le problème, analysent la probabilité d'obtenir un ensemble aléatoire valide et introduisent de nouveaux algorithmes issus du test de groupe à seuil permettant de réduire ces ensembles en temps linéaire au lieu d'un temps quadratique.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Theory and Practice of Finding Eviction Sets",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
