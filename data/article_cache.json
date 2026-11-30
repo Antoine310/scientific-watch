@@ -36656,6 +36656,14 @@
       "title": "A RISC-V Approach to Energy-Efficient Cryptographic Processing in IoT Application",
       "updated_at": "2026-11-06T17:38:03.919592+00:00"
     },
+    "doi:10.1109/lcn.2018.8638102": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Sea of Lights: Practical Device-to-Device Security Bootstrapping in the Dark",
+      "updated_at": "2026-11-30T13:36:47.842467+00:00"
+    },
     "doi:10.1109/lcn60385.2024.10639679": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -44256,6 +44264,14 @@
       "title": "Securing Multiuser Underlay Cognitive Transmissions With Hardware Impairments and Channel Estimation Errors",
       "updated_at": "2026-11-12T07:36:48.252010+00:00"
     },
+    "doi:10.1109/tce.2018.2852265": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Low-Cost Obfuscated JPEG CODEC IP Core for Secure CE Hardware",
+      "updated_at": "2026-11-30T13:39:34.345497+00:00"
+    },
     "doi:10.1109/tce.2018.2873181": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -47391,6 +47407,14 @@
       "status": "imported",
       "title": "Coffer: An Efficient and Scalable TEE on RISC-V",
       "updated_at": "2026-10-31T20:14:02.815158+00:00"
+    },
+    "doi:10.1109/tii.2018.2815985": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "A Hardware and Secure Pseudorandom Generator for Constrained Devices",
+      "updated_at": "2026-11-30T13:39:24.479888+00:00"
     },
     "doi:10.1109/tii.2019.2917693": {
       "category": "hors_sujet",
@@ -52472,6 +52496,14 @@
       "title": "Secure In-memory Key-Value Storage with SGX",
       "updated_at": "2026-11-30T01:37:19.522887+00:00"
     },
+    "doi:10.1145/3268935.3268940": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 88,
+      "status": "imported",
+      "title": "Mitigating Branch-Shadowing Attacks on Intel SGX using Control Flow Randomization",
+      "updated_at": "2026-11-30T13:38:03.239476+00:00"
+    },
     "doi:10.1145/3274282": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -52511,6 +52543,14 @@
       "status": "rejected",
       "title": "Pointing in the Right Direction - Securing Memory Accesses in a Faulty World",
       "updated_at": "2026-11-30T07:37:30.698825+00:00"
+    },
+    "doi:10.1145/3274694.3274741": {
+      "category": "coeur",
+      "decision": "examiner",
+      "score": 75,
+      "status": "imported",
+      "title": "MicroWalk: A Framework for Finding Side Channels in Binaries",
+      "updated_at": "2026-11-30T13:38:38.789478+00:00"
     },
     "doi:10.1145/3277539.3281471": {
       "category": "coeur",
@@ -85536,6 +85576,14 @@
       "title": "CacheSquash: Making caches speculation-aware",
       "updated_at": "2026-11-09T14:39:17.972158+00:00"
     },
+    "title:cachetelepathyleveragingsharedresourceattackstolearndnnarchitectures": {
+      "category": "transfert_explicite",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "Cache Telepathy: Leveraging Shared Resource Attacks to Learn DNN Architectures",
+      "updated_at": "2026-11-30T13:38:15.087080+00:00"
+    },
     "title:cachetimingattacksonpublickeyencryption": {
       "category": "coeur",
       "decision": "examiner",
@@ -87088,6 +87136,14 @@
       "title": "FACOS: Enabling Privacy Protection Through Fine-Grained Access Control with On-chain and Off-chain System",
       "updated_at": "2026-11-09T14:38:36.532027+00:00"
     },
+    "title:fairmarketplaceforsecureoutsourcedcomputations": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Fair Marketplace for Secure Outsourced Computations",
+      "updated_at": "2026-11-30T13:38:03.281016+00:00"
+    },
     "title:falloutreadingkernelwritesfromuserspace": {
       "category": "coeur",
       "decision": "conserver",
@@ -88207,6 +88263,14 @@
       "status": "imported",
       "title": "Isolation Failure From Shared Storage: Characterizing and Exploiting Page-Cache SCA Leakage Across Containers and VMs",
       "updated_at": "2026-11-02T19:56:30.267849+00:00"
+    },
+    "title:ittakestwotometoousingenclavestobuildautonomoustrustedsystems": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 49,
+      "status": "rejected",
+      "title": "It Takes Two to #MeToo - Using Enclaves to Build Autonomous Trusted Systems",
+      "updated_at": "2026-11-30T13:37:48.356935+00:00"
     },
     "title:jammingresilientcommunicationforindustrialiotsystemsusingchaoticoscillatorsandphysicalunclonablefunctions": {
       "category": "hors_sujet",
@@ -91743,6 +91807,14 @@
       "status": "imported",
       "title": "Store-to-Leak Forwarding: Leaking Data on Meltdown-resistant CPUs (Updated and Extended Version)",
       "updated_at": "2026-11-28T06:38:48.368495+00:00"
+    },
+    "title:streamboxtzsecurestreamanalyticsattheedgewithtrustzone": {
+      "category": "coeur",
+      "decision": "examiner",
+      "score": 75,
+      "status": "imported",
+      "title": "StreamBox-TZ: Secure Stream Analytics at the Edge with TrustZone",
+      "updated_at": "2026-11-30T13:37:46.043272+00:00"
     },
     "title:strixanendtoendstreamingarchitecturewithtwolevelciphertextbatchingforfullyhomomorphicencryptionwithprogrammablebootstrapping": {
       "category": "secondaire",

@@ -6214,6 +6214,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3268935.3268940": {
+    "doi": "https://doi.org/10.1145/3268935.3268940",
+    "publication_date": "2018-08-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "CCS '18: 2018 ACM SIGSAC Conference on Computer and Communications Security",
+    "score": 88,
+    "source": "http://arxiv.org/abs/1808.06478v1",
+    "summary": "Cette étude propose une nouvelle contre-mesure basée sur la randomisation du flux de contrôle pour atténuer les attaques par canal caché de type branch-shadowing ciblant Intel SGX, en réponse aux limites de la défense Zigzagger face à des attaquants puissants utilisant l'exécution pas-à-pas (SGX-Step).",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Mitigating Branch-Shadowing Attacks on Intel SGX using Control Flow Randomization",
+    "venue_landmark": "ACM CCS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3274694.3274715": {
     "doi": "https://doi.org/10.1145/3274694.3274715",
     "publication_date": "2018-12-03",
@@ -6230,6 +6250,26 @@
       "T08 — Cache & Temporal Isolation"
     ],
     "title": "Analyzing Cache Side Channels Using Deep Neural Networks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
+  "doi:10.1145/3274694.3274741": {
+    "doi": "https://doi.org/10.1145/3274694.3274741",
+    "publication_date": "2018-08-16",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "ACSAC '18: 2018 Annual Computer Security Applications Conference",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1808.05575v2",
+    "summary": "Cet article présente MicroWalk, un framework logiciel basé sur l'instrumentation binaire dynamique et l'analyse d'information mutuelle pour détecter et quantifier les fuites microarchitecturales par canaux auxiliaires (mémoire et flux de contrôle) dans les binaires logiciels, sans nécessiter le code source.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "MicroWalk: A Framework for Finding Side Channels in Binaries",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
@@ -18566,6 +18606,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Store-to-Leak Forwarding: Leaking Data on Meltdown-resistant CPUs (Updated and Extended Version)",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:streamboxtzsecurestreamanalyticsattheedgewithtrustzone": {
+    "doi": "",
+    "publication_date": "2018-08-02",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1808.05078v2",
+    "summary": "StreamBox-TZ (SBT) est un moteur d'analyse de flux conçu pour les plateformes de périphérie (edge) s'appuyant sur les environnements d'exécution de confiance (TEE) via ARM TrustZone. Il vise à sécuriser le traitement des données IoT face à des piles logicielles vulnérables en isolant les calculs, tout en garantissant des performances élevées et une vérifiabilité des résultats.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "StreamBox-TZ: Secure Stream Analytics at the Edge with TrustZone",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
