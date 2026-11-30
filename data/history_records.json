@@ -4931,6 +4931,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/tcad.2017.2768420": {
+    "doi": "https://doi.org/10.1109/tcad.2017.2768420",
+    "publication_date": "2018-09-01",
+    "publication_date_note": "Date source Crossref : 2018-09 (jour inconnu ; 01 utilisé pour classer).",
+    "publication_date_precision": "month",
+    "publication_date_source": "2018-09",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "score": 75,
+    "source": "https://doi.org/10.1109/tcad.2017.2768420",
+    "summary": "Cette étude analyse la sécurité des canaux temporels dans les conceptions matérielles cryptographiques. Les auteurs étudient l'utilisation de mesures de la théorie de l'information pour quantifier les fuites de clés à partir des variations de temps d'exécution. L'évaluation porte sur 22 conceptions matérielles RSA intégrant diverses optimisations, atténuations et contre-mesures. Les résultats expérimentaux montrent que l'information mutuelle est une métrique efficace pour évaluer les fuites temporelles sur les chiffrements RSA, AES et ECC, corrélée au succès des attaques.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Quantitative Analysis of Timing Channel Security in Cryptographic Hardware Design",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/tcad.2022.3193325": {
     "doi": "https://doi.org/10.1109/tcad.2022.3193325",
     "publication_date": "2023-04-01",
@@ -14852,6 +14872,26 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "CIBPU: A Conflict-Invisible Secure Branch Prediction Unit",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:cidprocustominstructionsfordynamicprogramdiversification": {
+    "doi": "",
+    "publication_date": "2018-09-04",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1809.01221v1",
+    "summary": "CIDPro est un framework de diversification dynamique de programmes visant à atténuer les fuites par canal temporel dans les systèmes embarqués. Il combine le compilateur LLVM et un processeur logiciel RISC-V sur FPGA pour générer automatiquement des instructions personnalisées dans les segments critiques, modifiant les caractéristiques temporelles à chaque exécution.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "CIDPro: Custom Instructions for Dynamic Program Diversification",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
