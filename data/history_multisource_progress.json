@@ -1,8 +1,8 @@
 {
-  "accepted": 576,
+  "accepted": 577,
   "completed": false,
-  "cursor": "MTU0NTkzNDA2NjAwMCwxMC4xMTA5JTJGYXRjLjIwMTguODU4NzQ4MQ==",
-  "evaluated": 10053,
+  "cursor": "*",
+  "evaluated": 10078,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1004,10 +1004,350 @@
   ],
   "month": "2018-10",
   "needs_publish": false,
-  "offset": 240,
-  "pages_done": 14583,
-  "pages_in_query": 6,
-  "pending": [],
+  "offset": 0,
+  "pages_done": 14587,
+  "pages_in_query": 0,
+  "pending": [
+    {
+      "paper": {
+        "abstract_inverted_index": {
+          "(FPGA)": [
+            11
+          ],
+          "0,": [
+            69
+          ],
+          "101Gbps": [
+            79
+          ],
+          "128": [
+            81
+          ],
+          "6": [
+            105
+          ],
+          "80847Gbps": [
+            70
+          ],
+          "A": [
+            40
+          ],
+          "Alcançando": [
+            65
+          ],
+          "Array": [
+            10
+          ],
+          "Este": [
+            0
+          ],
+          "Existe": [
+            87
+          ],
+          "FPGA": [
+            100
+          ],
+          "FPGA.": [
+            86
+          ],
+          "Field": [
+            7
+          ],
+          "Gate": [
+            9
+          ],
+          "HMAC,": [
+            36
+          ],
+          "IPSec.": [
+            39
+          ],
+          "O": [
+            18
+          ],
+          "Programmable": [
+            8
+          ],
+          "SHA-256": [
+            19,
+            62
+          ],
+          "SHA-256.": [
+            17
+          ],
+          "TLS": [
+            37
+          ],
+          "Virtex": [
+            104
+          ],
+          "Xilinx": [
+            103
+          ],
+          "a": [
+            51,
+            96
+          ],
+          "abordagem": [
+            47
+          ],
+          "agrupados": [
+            58
+          ],
+          "algoritmo": [
+            14,
+            61
+          ],
+          "alvo": [
+            101
+          ],
+          "aplicações": [
+            92
+          ],
+          "arquitetura": [
+            4
+          ],
+          "artigo": [
+            44
+          ],
+          "bastante": [
+            21
+          ],
+          "com": [
+            56
+          ],
+          "como": [
+            34,
+            99
+          ],
+          "dados": [
+            28
+          ],
+          "de": [
+            15,
+            27,
+            32,
+            68,
+            78,
+            91
+          ],
+          "desenvolvida": [
+            5
+          ],
+          "diferenciada": [
+            48
+          ],
+          "e": [
+            38,
+            75
+          ],
+          "em": [
+            6,
+            23,
+            49,
+            63,
+            76,
+            83
+          ],
+          "executando": [
+            59
+          ],
+          "grande": [
+            89
+          ],
+          "hash": [
+            16
+          ],
+          "implementação": [
+            41
+          ],
+          "implementação,": [
+            95
+          ],
+          "integridade,": [
+            33
+          ],
+          "já": [
+            54
+          ],
+          "neste": [
+            43
+          ],
+          "núcleo": [
+            74
+          ],
+          "núcleos": [
+            57,
+            82
+          ],
+          "o": [
+            13,
+            35,
+            60,
+            102
+          ],
+          "ou": [
+            30
+          ],
+          "outros": [
+            52
+          ],
+          "para": [
+            12,
+            25,
+            71,
+            80,
+            93
+          ],
+          "paralelo.": [
+            64
+          ],
+          "possibilidade": [
+            90
+          ],
+          "proposta": [
+            42
+          ],
+          "propõe": [
+            2
+          ],
+          "protocolos": [
+            24
+          ],
+          "publicados,": [
+            55
+          ],
+          "qual": [
+            97
+          ],
+          "relação": [
+            50
+          ],
+          "seguros": [
+            29
+          ],
+          "tal": [
+            94
+          ],
+          "throughput": [
+            67
+          ],
+          "torno": [
+            77
+          ],
+          "trabalho": [
+            1
+          ],
+          "trabalhos": [
+            53
+          ],
+          "transporte": [
+            26
+          ],
+          "traz": [
+            45
+          ],
+          "um": [
+            66,
+            84
+          ],
+          "uma": [
+            3,
+            46,
+            72,
+            88
+          ],
+          "usado": [
+            22
+          ],
+          "utilizou": [
+            98
+          ],
+          "verificação": [
+            31
+          ],
+          "xc6vlx240t-1ff1156.": [
+            106
+          ],
+          "é": [
+            20
+          ],
+          "único": [
+            73,
+            85
+          ]
+        },
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Carlos E. B. Santos Júnior"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Marcelo A. C. Fernandes"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.5753/sbseg.2018.4265",
+        "id": "https://doi.org/10.5753/sbseg.2018.4265",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.5753/sbseg.2018.4265"
+        },
+        "publication_date": "2018-10-25",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2018-10-25",
+        "publication_type": "conference",
+        "publication_venue": "Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais",
+        "title": "Proposta de implementação do algoritmo SHA-256 em Hardware",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Joshua Pearce"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.64628/aai.6pk5urwfq",
+        "id": "https://doi.org/10.64628/aai.6pk5urwfq",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.64628/aai.6pk5urwfq"
+        },
+        "publication_date": "2018-10-17",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2018-10-17",
+        "publication_type": "prepublication",
+        "publication_venue": "",
+        "title": "Open-source hardware could defend against the next generation of hacking",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3411,8 +3751,8 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 4832,
-  "query_index": 17,
+  "prefilter_review_overflow": 4837,
+  "query_index": 18,
   "secondary": 570,
   "skipped": 11327,
   "version": 1
