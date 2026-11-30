@@ -4048,6 +4048,14 @@
       "title": "Reverse Engineering and Systematic Evaluation of Prefetcher-Based Security Vulnerabilities in Commercial RISC-V Processors",
       "updated_at": "2026-11-02T09:08:53.633435+00:00"
     },
+    "doi:10.1007/978-3-319-93082-4_12": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "The Microarchitecture of a Multi-threaded RISC-V Compliant Processing Core Family for IoT End-Nodes",
+      "updated_at": "2026-11-30T21:36:31.055333+00:00"
+    },
     "doi:10.1007/978-3-319-93100-5_20": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -5311,6 +5319,14 @@
       "status": "rejected",
       "title": "Achieving high coverage in hardware equivalence checking via concolic verification",
       "updated_at": "2026-11-17T07:36:45.675719+00:00"
+    },
+    "doi:10.1007/s10708-018-9904-1": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 0,
+      "status": "rejected",
+      "title": "Beyond the immigrant enclave: differentiating between coethnic neighborhoods for the study of health and social problems",
+      "updated_at": "2026-11-30T21:36:40.974547+00:00"
     },
     "doi:10.1007/s10723-023-09643-4": {
       "category": "secondaire",
@@ -31560,6 +31576,14 @@
       "title": "A Spintronic True Random Number Generator Using Vortex Nano-Oscillators and Probabilistic SOT-MTJ Programming",
       "updated_at": "2026-11-01T17:15:14.069927+00:00"
     },
+    "doi:10.1109/iolts.2018.8474083": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Towards an automatic approach for hardware verification according to ISO 26262 functional safety standard",
+      "updated_at": "2026-11-30T21:38:06.147515+00:00"
+    },
     "doi:10.1109/iolts.2019.8854395": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -31959,6 +31983,14 @@
       "status": "rejected",
       "title": "Verification of Quasi Multi-rate Deadbeat Control for MMC using FPGA based hardware Controller",
       "updated_at": "2026-11-22T20:38:04.803001+00:00"
+    },
+    "doi:10.1109/ipfa.2018.8452564": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Is Hardware Security Prepared for Unexpected Discoveries?",
+      "updated_at": "2026-11-30T21:37:54.159471+00:00"
     },
     "doi:10.1109/ipfa49335.2020.9261000": {
       "category": "hors_sujet",
@@ -34112,6 +34144,30 @@
       "title": "A Static CFG Extraction Scheme for RISC-V Runtime CFI",
       "updated_at": "2026-11-13T18:36:58.084342+00:00"
     },
+    "doi:10.1109/isvlsi.2018.00036": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "Robust Timing Attack Countermeasure on Virtual Hardware",
+      "updated_at": "2026-11-30T21:37:46.784346+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00064": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "A Hardware-Efficient Implementation of CLOC for On-chip Authenticated Encryption",
+      "updated_at": "2026-11-30T21:37:46.821157+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00066": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Hardware Obfuscation Using Strong PUFs",
+      "updated_at": "2026-11-30T21:37:46.859532+00:00"
+    },
     "doi:10.1109/isvlsi.2018.00079": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -34119,6 +34175,54 @@
       "status": "rejected",
       "title": "A Highly Flexible Lightweight and High Speed True Random Number Generator on FPGA",
       "updated_at": "2026-11-16T14:14:19.075680+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00080": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "LUT-Lock: A Novel LUT-Based Logic Obfuscation for FPGA-Bitstream and ASIC-Hardware Protection",
+      "updated_at": "2026-11-30T21:37:46.681342+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00093": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Hu-Fu: Hardware and Software Collaborative Attack Framework Against Neural Networks",
+      "updated_at": "2026-11-30T21:37:46.714258+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00106": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "A Hardware Monitor to Protect Linux System Calls",
+      "updated_at": "2026-11-30T21:37:46.899439+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00107": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 49,
+      "status": "rejected",
+      "title": "Towards Dynamic Execution Environment for System Security Protection Against Hardware Flaws",
+      "updated_at": "2026-11-30T21:37:46.937388+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00122": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 68,
+      "status": "rejected",
+      "title": "On-chip Data Security Against Untrustworthy Software and Hardware IPs in Embedded Systems",
+      "updated_at": "2026-11-30T21:37:46.748371+00:00"
+    },
+    "doi:10.1109/isvlsi.2018.00139": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Run Time Mitigation of Performance Degradation Hardware Trojan Attacks in Network on Chip",
+      "updated_at": "2026-11-30T21:37:46.979559+00:00"
     },
     "doi:10.1109/isvlsi.2019.00034": {
       "category": "secondaire",
@@ -34703,6 +34807,46 @@
       "status": "rejected",
       "title": "Procedural Abstraction on RISC-V Using TP Register",
       "updated_at": "2026-11-08T22:38:01.973902+00:00"
+    },
+    "doi:10.1109/ivsw.2018.8494843": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Hardware Security Evaluation Platform for MCU-Based Connected Devices: Application to Healthcare IoT",
+      "updated_at": "2026-11-30T21:38:06.109482+00:00"
+    },
+    "doi:10.1109/ivsw.2018.8494850": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "On the Mitigation of Hardware Trojan Attacks in Embedded Processors by Exploiting a Hardware-Based Obfuscator",
+      "updated_at": "2026-11-30T21:38:05.927154+00:00"
+    },
+    "doi:10.1109/ivsw.2018.8494854": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Architectural Diversity: Bio-Inspired Hardware Security for FPGAs",
+      "updated_at": "2026-11-30T21:38:05.961110+00:00"
+    },
+    "doi:10.1109/ivsw.2018.8494856": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Physical Inspection & Attacks: New Frontier in Hardware Security",
+      "updated_at": "2026-11-30T21:38:06.002915+00:00"
+    },
+    "doi:10.1109/ivsw.2018.8494858": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Property Based Formal Security Verification for Hardware Trojan Detection",
+      "updated_at": "2026-11-30T21:38:06.037935+00:00"
     },
     "doi:10.1109/ivsw.2019.8854394": {
       "category": "secondaire",
@@ -40351,6 +40495,14 @@
       "status": "rejected",
       "title": "Adaptive Cache Memory Optimization for IoT Data Processing in Simulated RISC-V Platform",
       "updated_at": "2026-11-03T17:53:30.644941+00:00"
+    },
+    "doi:10.1109/patmos.2018.8464157": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Testing Framework for in-Hardware Verification of the Hardware Modules Generated Using HLS",
+      "updated_at": "2026-11-30T21:38:05.889752+00:00"
     },
     "doi:10.1109/patmos.2019.8862170": {
       "category": "secondaire",
@@ -52736,6 +52888,14 @@
       "title": "A comparison study of intel SGX and AMD memory encryption technology",
       "updated_at": "2026-11-16T23:13:43.588788+00:00"
     },
+    "doi:10.1145/3233245": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "S L I SCP-light",
+      "updated_at": "2026-11-30T21:37:54.123412+00:00"
+    },
     "doi:10.1145/3238147.3240485": {
       "category": "coeur",
       "decision": "examiner",
@@ -63536,6 +63696,14 @@
       "title": "The Moderating Effect of Investor Trust on the Relationship between Disclosure of Environmental, Social, and Governance Practices and Sustainable Investment",
       "updated_at": "2026-11-02T13:42:12.445696+00:00"
     },
+    "doi:10.14257/ijca.2018.11.7.08": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "The Design and Implementation of a Hardware Crypto Core for Securing Pervasive Devices",
+      "updated_at": "2026-11-30T21:37:34.668669+00:00"
+    },
     "doi:10.14293/pr2199.004115.v1": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -68624,6 +68792,14 @@
       "title": "The METASAT Hardware Platform: A High-Performance Multicore, AI SIMD and GPU RISC-V Platform for On-board Processing",
       "updated_at": "2026-11-12T15:37:05.489266+00:00"
     },
+    "doi:10.23919/eeta.2018.8493208": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 5,
+      "status": "rejected",
+      "title": "Hardware-in-the-Loop Test Case Specification for Verification of Software Safety Requirements in the Context of ISO 26262",
+      "updated_at": "2026-11-30T21:38:06.073492+00:00"
+    },
     "doi:10.23919/eleco47770.2019.8990437": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -69759,6 +69935,14 @@
       "status": "rejected",
       "title": "“Branket” Design as a Safe Deposit Box Security System using Arduino-Based Tap Sensor",
       "updated_at": "2026-11-21T04:37:17.826661+00:00"
+    },
+    "doi:10.26906/sunz.2018.3.143": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 0,
+      "status": "rejected",
+      "title": "INCREASING THE PRODUCTIVITY OF THE BRIDGE CRANE DUE TO THE INTRODUCTION OF ARDUINO'S HARDWARE AND SOFTWARE BASE IN ITS CONTROL SYSTEM",
+      "updated_at": "2026-11-30T21:37:47.020162+00:00"
     },
     "doi:10.28948/ngumuh.1836401": {
       "category": "hors_sujet",
@@ -73128,6 +73312,14 @@
       "title": "A Low Hardware Consumption Elliptic Curve Cryptographic Architecture over GF(p) in Embedded Application",
       "updated_at": "2026-11-30T19:39:57.628755+00:00"
     },
+    "doi:10.3390/electronics7070124": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Creation and Detection of Hardware Trojans Using Non-Invasive Off-The-Shelf Technologies",
+      "updated_at": "2026-11-30T21:37:34.602724+00:00"
+    },
     "doi:10.3390/electronics7090163": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -74135,6 +74327,14 @@
       "status": "rejected",
       "title": "Application of a MEMS-Based TRNG in a Chaotic Stream Cipher",
       "updated_at": "2026-11-19T08:13:37.832464+00:00"
+    },
+    "doi:10.3390/s18082429": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "A PUF- and Biometric-Based Lightweight Hardware Solution to Increase Security at Sensor Nodes",
+      "updated_at": "2026-11-30T21:37:34.637043+00:00"
     },
     "doi:10.3390/s18124444": {
       "category": "hors_sujet",
