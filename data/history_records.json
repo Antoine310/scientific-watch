@@ -6217,6 +6217,26 @@
     "venue_priority": 2,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1145/3243734.3243761": {
+    "doi": "https://doi.org/10.1145/3243734.3243761",
+    "publication_date": "2018-07-26",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "CCS '18: 2018 ACM SIGSAC Conference on Computer and Communications Security",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1807.10364v2",
+    "summary": "Cet article étudie la sécurité des prédicteurs d'adresses de retour et des tampons de pile de retour (RSB) dans l'exécution spéculative des processeurs. Les auteurs démontrent que les RSB peuvent être manipulés pour provoquer des fautes de spéculation et proposent deux nouvelles variantes d'attaque similaires à Spectre. Ils montrent qu'un attaquant local peut obtenir une exécution de code spéculatif arbitraire entre processus pour fuiter des données sensibles, et que de telles attaques restent possibles dans les environnements JIT de navigateurs malgré les contre-mesures existantes.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "ret2spec: Speculative Execution Using Return Stack Buffers",
+    "venue_landmark": "ACM CCS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3243734.3243822": {
     "doi": "https://doi.org/10.1145/3243734.3243822",
     "publication_date": "2018-10-15",
@@ -14224,6 +14244,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:adversarialsymbolicexecutionfordetectingconcurrencyrelatedcachetimingleaks": {
+    "doi": "",
+    "publication_date": "2018-07-09",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1807.03280v1",
+    "summary": "Cet article présente une méthode d'exécution symbolique contradictoire pour détecter les fuites temporelles de cache liées à la concurrence. Les auteurs démontrent que l'absence de fuite temporelle n'est pas une propriété compositionnelle, car un programme sûr en exécution isolée peut devenir vulnérable lorsqu'il est exécuté en parallèle avec d'autres threads. L'approche modélise le cache, explore les chemins et les entrelacements de programmes, et utilise un solveur SMT. Une implémentation dans LLVM et des évaluations sur des chiffrements réels démontrent son efficacité.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Adversarial Symbolic Execution for Detecting Concurrency-Related Cache Timing Leaks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:aexnstepprobabilisticinterruptcountingattacksonintelsgx": {
     "doi": "",
     "publication_date": "2025-10-16",
@@ -18446,6 +18486,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "SpectreRewind: Leaking Secrets to Past Instructions",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:speculativebufferoverflowsattacksanddefenses": {
+    "doi": "",
+    "publication_date": "2018-07-10",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 88,
+    "source": "http://arxiv.org/abs/1807.03757v1",
+    "summary": "Cette publication analyse de nouvelles vulnérabilités d'exécution spéculative, baptisées Spectre 1.1 et Spectre 1.2, qui exploitent des écritures spéculatives (speculative stores) pour contourner les contrôles d'accès, modifier des pointeurs de données et de code, et provoquer des dépassements de tampon spéculatifs.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Speculative Buffer Overflows: Attacks and Defenses",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
