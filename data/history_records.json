@@ -6117,6 +6117,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1145/3243734.3243736": {
+    "doi": "https://doi.org/10.1145/3243734.3243736",
+    "publication_date": "2018-10-15",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-10-15",
+    "publication_type": "conference",
+    "publication_venue": "CCS '18: 2018 ACM SIGSAC Conference on Computer and Communications Security",
+    "score": 90,
+    "source": "https://doi.org/10.1145/3243734.3243736",
+    "summary": "Cet article présente une nouvelle attaque microarchitecturale exploitant le mécanisme de pré-chargement matériel des données (data prefetcher) dans les processeurs Intel. Les auteurs ciblent le pré-chargeur de pas basé sur le pointeur d'instruction (IP-based stride prefetcher) pour extraire des informations sensibles, telles que des clés secrètes, d'implémentations cryptographiques basées sur des tables de correspondance (comme ECDH dans OpenSSL), démontrant ainsi une source de fuite non prise en compte par les algorithmes à temps constant.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Unveiling Hardware-based Data Prefetcher, a Hidden Source of Information Leakage",
+    "venue_landmark": "ACM CCS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3243734.3243822": {
     "doi": "https://doi.org/10.1145/3243734.3243822",
     "publication_date": "2018-10-15",
