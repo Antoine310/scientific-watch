@@ -10438,6 +10438,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.3390/app8081304": {
+    "doi": "https://doi.org/10.3390/app8081304",
+    "publication_date": "2018-08-05",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-08-05",
+    "publication_type": "revue",
+    "publication_venue": "Applied Sciences",
+    "score": 75,
+    "source": "https://doi.org/10.3390/app8081304",
+    "summary": "Cet article propose Permute-Scatter-Gather, une nouvelle méthode à temps constant pour l'exponentiation modulaire du système RSA, visant à empêcher les fuites par attaques cache. En utilisant une permutation pseudo-aléatoire pour obscurcir les accès mémoire, la méthode améliore la résistance contre les attaques cache fines par rapport aux implémentations scatter-gather existantes. L'évaluation montre une amélioration des performances allant jusqu'à 11% par rapport à la bibliothèque OpenSSL sur des processeurs Intel grand public.",
+    "themes": [
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "Fast and Secure Implementation of Modular Exponentiation for Mitigating Fine-Grained Cache Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.3390/chips5030024": {
     "publication_date": "2026-08-06",
     "publication_date_note": "",
