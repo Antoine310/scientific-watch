@@ -6123,6 +6123,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3212719": {
+    "doi": "https://doi.org/10.1145/3212719",
+    "publication_date": "2018-08-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-08-20",
+    "publication_type": "revue",
+    "publication_venue": "ACM Transactions on Design Automation of Electronic Systems",
+    "score": 88,
+    "source": "https://doi.org/10.1145/3212719",
+    "summary": "Cette étude analyse pour la première fois les composants microarchitecturaux d'un processeur RISC 32 bits en ordre afin d'identifier la source de fuites d'informations par canal auxiliaire inattendues. Les auteurs classent ces sources de fuites, identifient les points de sérialisation des données et proposent des recommandations pour générer du code assembleur résistant.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "A Comprehensive Side-Channel Information Leakage Analysis of an In-Order RISC CPU Microarchitecture",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3214292.3214294": {
     "doi": "https://doi.org/10.1145/3214292.3214294",
     "publication_date": "2018-05-25",
@@ -9175,6 +9195,26 @@
       "T01 — Root of Trust & Secure Boot"
     ],
     "title": "SECURE BOOT AND FIRMWARE PROTECTION IN AUTOMOTIVE SEMICONDUCTORS: A REVIEW OF CURRENT APPROACHES",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
+  "doi:10.12783/dtcse/ccnt2018/24682": {
+    "doi": "https://doi.org/10.12783/dtcse/ccnt2018/24682",
+    "publication_date": "2018-08-31",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-08-31",
+    "publication_type": "revue",
+    "publication_venue": "DEStech Transactions on Computer Science and Engineering",
+    "score": 78,
+    "source": "https://doi.org/10.12783/dtcse/ccnt2018/24682",
+    "summary": "Cette publication présente un système d'inspection de balises à processus complet conçu et vérifié expérienncelement sur une plateforme RISC-V. Il vise à contrer les attaques par réutilisation de code (CRA telles que ROP, JOP et COOP) tout en évitant les surcoûts élevés des contrôles logiciels de l'intégrité du flux de contrôle (CFI). L'approche repose sur l'extension des balises mémorielles, l'ajout d'instructions d'accès mémoire spécifiques et l'application de règles de sécurité matérielles.",
+    "themes": [
+      "T10 — RISC-V SoC & FPGA"
+    ],
+    "title": "A Technique Preventing Code Reuse Attacks Based on RISC Processor",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
