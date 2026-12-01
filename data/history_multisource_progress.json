@@ -1,8 +1,8 @@
 {
   "accepted": 597,
   "completed": false,
-  "cursor": "MTUzMjk3NDA4MTAwMCwxMC4xMTA5JTJGdmxzaS10c2EuMjAxOC44NDAzODA1",
-  "evaluated": 10482,
+  "cursor": "MTUyMjg2NjM1MjAwMCwxMC4xMzY0JTJGb2UuMjYuMDA5Njg2",
+  "evaluated": 10495,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1059,309 +1059,15 @@
     "monthly/2018-04/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2018-04/query-14 : résultat tronqué au plafond 12 pages",
     "monthly/2018-04/query-15 : résultat tronqué au plafond 12 pages",
-    "monthly/2018-04/query-16 : résultat tronqué au plafond 12 pages"
+    "monthly/2018-04/query-16 : résultat tronqué au plafond 12 pages",
+    "monthly/2018-04/query-18 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2018-04",
   "needs_publish": false,
-  "offset": 200,
-  "pages_done": 15472,
-  "pages_in_query": 5,
-  "pending": [
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Arvind Singh"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Nikhil Chawla"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Monodeep Kar"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Saibal Mukhopadhyay"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/hst.2018.8383906",
-        "id": "https://doi.org/10.1109/hst.2018.8383906",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/hst.2018.8383906"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "conference",
-        "publication_venue": "2018 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
-        "title": "Energy efficient and side-channel secure hardware architecture for lightweight cipher SIMON",
-        "venue_landmark": "IEEE HOST",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Kai Yang"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Jungmin Park"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Mark Tehranipoor"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Swarup Bhunia"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/hst.2018.8383908",
-        "id": "https://doi.org/10.1109/hst.2018.8383908",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/hst.2018.8383908"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "conference",
-        "publication_venue": "2018 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
-        "title": "Hardware virtualization for protection against power analysis attack",
-        "venue_landmark": "IEEE HOST",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Baibhab Chatterjee"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Debayan Das"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Shreyas Sen"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/hst.2018.8383916",
-        "id": "https://doi.org/10.1109/hst.2018.8383916",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/hst.2018.8383916"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "conference",
-        "publication_venue": "2018 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
-        "title": "RF-PUF: IoT security enhancement through authentication of wireless nodes using in-situ machine learning",
-        "venue_landmark": "IEEE HOST",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Hongxiang Gu"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Miodrag Potkonjak"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/hst.2018.8383921",
-        "id": "https://doi.org/10.1109/hst.2018.8383921",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/hst.2018.8383921"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "conference",
-        "publication_venue": "2018 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
-        "title": "Securing interconnected PUF network with reconfigurability",
-        "venue_landmark": "IEEE HOST",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": ""
-            }
-          },
-          {
-            "author": {
-              "display_name": "G.V. Komkov"
-            }
-          },
-          {
-            "author": {
-              "display_name": "V. Kopotilova"
-            }
-          },
-          {
-            "author": {
-              "display_name": ""
-            }
-          },
-          {
-            "author": {
-              "display_name": "A.N. Moiseev"
-            }
-          },
-          {
-            "author": {
-              "display_name": ""
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.24153/2079-5920-2018-8-4-121-124",
-        "id": "https://doi.org/10.24153/2079-5920-2018-8-4-121-124",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.24153/2079-5920-2018-8-4-121-124"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "revue",
-        "publication_venue": "Scientific and Technical Volga region Bulletin",
-        "title": "THE DEVELOPMENT OF A HARDWARE- SOFTWARE COMPLEX FOR ANALYZING THE SECURITY OF WIRELESS NETWORKS WI-FI",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T07 — Hardware Security Verification"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Balazs Nagy"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Peter Orosz"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Tamas Tothfalusi"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Laszlo Kovacs"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Pal Varga"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/noms.2018.8406299",
-        "id": "https://doi.org/10.1109/noms.2018.8406299",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/noms.2018.8406299"
-        },
-        "publication_date": "2018-04-01",
-        "publication_date_note": "Date source Crossref : 2018-04 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2018-04",
-        "publication_type": "conference",
-        "publication_venue": "NOMS 2018 - 2018 IEEE/IFIP Network Operations and Management Symposium",
-        "title": "Detecting DDoS attacks within milliseconds by using FPGA-based hardware acceleration",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    }
-  ],
+  "offset": 440,
+  "pages_done": 15497,
+  "pages_in_query": 11,
+  "pending": [],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3765,9 +3471,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5053,
-  "query_index": 17,
+  "prefilter_review_overflow": 5057,
+  "query_index": 19,
   "secondary": 592,
-  "skipped": 11861,
+  "skipped": 11866,
   "version": 1
 }
