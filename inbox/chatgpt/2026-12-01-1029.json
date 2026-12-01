@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/gerlach",
+      "publication_date": "2026-08",
+      "score": 90,
+      "summary": "Gerlach, Bognar, Weber, Schwarz et Van Bulck évaluent les vulnérabilités spéculatives de processeurs RISC-V commerciaux et les protections logicielles possibles. Ils constatent notamment l'absence de barrière de spéculation dédiée dans l'ISA. Intérêt : définir le modèle de menace et des critères expérimentaux pour CVA6 et les interactions avec la RoT, sans présumer que CVA6 présente les mêmes vulnérabilités.",
+      "venue": "35th USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Architectural support for attestation: Custom ISA extensions for secure IoT devices",
+      "url": "https://doi.org/10.1016/j.sysarc.2026.103973",
+      "doi": "10.1016/j.sysarc.2026.103973",
+      "publication_date": "2026",
+      "score": 88,
+      "summary": "Mehjabin, Younis et Robucci proposent des instructions privilégiées dédiées à la mesure logicielle et à la protection du condensat, ancrées dans une racine de confiance matérielle pour des microcontrôleurs à ressources contraintes. Intérêt : comparer une extension ISA RISC-V à un accélérateur externe pour les opérations de mesure et d'attestation d'enclaves ; la transposition à Keystone reste à valider.",
+      "venue": "Journal of Systems Architecture",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "UncoreBleed: AEX-Free, High-Resolution, and Low-Noise Side-Channel Attacks on SGX Enclaved Execution",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-decheng",
+      "publication_date": "2026-08",
+      "score": 83,
+      "summary": "Chen, Zhang et collaborateurs montrent que certains compteurs de performance hors cœur restent corrélés à l'exécution des enclaves SGX et compromettent leur confidentialité malgré des protections logicielles existantes. Intérêt : examiner les compteurs matériels et ressources partagées comme sources de fuite lors de la conception d'une attestation HPC sur RISC-V ; les résultats concernent Intel SGX et non CVA6.",
+      "venue": "35th USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "STALEUS: Breaking AMD SEV-SNP via Memory Incoherence",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/schlueter-2",
+      "publication_date": "2026-08",
+      "score": 82,
+      "summary": "Schlüter et Shinde montrent que la perte de cohérence mémoire entre le coprocesseur de sécurité AMD PSP et les caches x86 peut compromettre une machine virtuelle confidentielle pourtant attestée. Intérêt : examiner la cohérence mémoire et les garanties d'intégrité des échanges entre RoT et processeur hôte dans une intégration OpenTitan/RISC-V. Le mécanisme étudié n'est pas directement un canal temporel.",
+      "venue": "35th USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/daneshmand",
+      "publication_date": "2026-08",
+      "score": 71,
+      "summary": "Daneshmand et collaborateurs proposent une détection d'attaques microarchitecturales côté locataire cloud et une activation sélective de contre-mesures logicielles. Intérêt : comparer les métriques de détection, délai et surcoût avec une surveillance de la RoT ; le transfert vers les enclaves RISC-V requiert une adaptation et ne constitue pas une preuve d'isolation temporelle.",
+      "venue": "35th USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
