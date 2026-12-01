@@ -9502,6 +9502,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:probedetectmitigatepdmenablingcloudtenantstoselfdefendagainstmicroarchitecturalattacks": {
+    "publication_date": "2026-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-08",
+    "publication_type": "conference",
+    "publication_venue": "35th USENIX Security Symposium",
+    "score": 71,
+    "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/daneshmand",
+    "summary": "Daneshmand et collaborateurs proposent une détection d'attaques microarchitecturales côté locataire cloud et une activation sélective de contre-mesures logicielles. Intérêt : comparer les métriques de détection, délai et surcoût avec une surveillance de la RoT ; le transfert vers les enclaves RISC-V requiert une adaptation et ne constitue pas une preuve d'isolation temporelle.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:processorfuzzguidingprocessorfuzzingusingcontrolandstatusregisters": {
     "publication_date": "2022-09-05",
     "publication_date_note": "",

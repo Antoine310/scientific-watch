@@ -13936,6 +13936,14 @@
       "title": "SpecVerif: RTL formal verification for detecting speculative execution trigger mechanisms",
       "updated_at": "2026-11-02T15:28:03.473905+00:00"
     },
+    "doi:10.1016/j.sysarc.2026.103973": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 88,
+      "status": "imported",
+      "title": "Architectural support for attestation: Custom ISA extensions for secure IoT devices",
+      "updated_at": "2026-12-01T09:30:17.670782+00:00"
+    },
     "doi:10.1016/j.sysarc.2026.104004": {
       "category": "transfert_explicite",
       "decision": "examiner",
@@ -91640,6 +91648,14 @@
       "title": "Private, Verifiable, and Auditable AI Systems",
       "updated_at": "2026-11-04T21:27:11.945673+00:00"
     },
+    "title:probedetectmitigatepdmenablingcloudtenantstoselfdefendagainstmicroarchitecturalattacks": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 71,
+      "status": "imported",
+      "title": "PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks",
+      "updated_at": "2026-12-01T09:30:18.503092+00:00"
+    },
     "title:processeurriscvenrichiavecuneunitedemicrodecodagedynamique": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -93344,6 +93360,14 @@
       "title": "Spectre: Attack and Defense",
       "updated_at": "2026-11-15T14:14:49.820258+00:00"
     },
+    "title:spectreonriscvsiliconattacksanddefensesoncommercialoutoforderprocessors": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors",
+      "updated_at": "2026-12-01T09:30:17.313994+00:00"
+    },
     "title:spectrerewindleakingsecretstopastinstructions": {
       "category": "coeur",
       "decision": "conserver",
@@ -93471,6 +93495,14 @@
       "status": "rejected",
       "title": "SSS-PRNU: Privacy-Preserving PRNU Based Camera Attribution using Shamir Secret Sharing",
       "updated_at": "2026-11-20T21:37:28.939466+00:00"
+    },
+    "title:staleusbreakingamdsevsnpviamemoryincoherence": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 82,
+      "status": "imported",
+      "title": "STALEUS: Breaking AMD SEV-SNP via Memory Incoherence",
+      "updated_at": "2026-12-01T09:30:18.463739+00:00"
     },
     "title:standardbasedremoteattestationtheveraisonproject": {
       "category": "secondaire_technique",
@@ -94663,6 +94695,14 @@
       "status": "rejected",
       "title": "Uncertainty-Aware Hardware Trojan Detection Using Multimodal Deep Learning",
       "updated_at": "2026-11-11T03:41:48.514103+00:00"
+    },
+    "title:uncorebleedaexfreehighresolutionandlownoisesidechannelattacksonsgxenclavedexecution": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 83,
+      "status": "imported",
+      "title": "UncoreBleed: AEX-Free, High-Resolution, and Low-Noise Side-Channel Attacks on SGX Enclaved Execution",
+      "updated_at": "2026-12-01T09:30:18.138112+00:00"
     },
     "title:undermininguserprivacyonmobiledevicesusingai": {
       "category": "coeur",
