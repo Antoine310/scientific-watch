@@ -17530,6 +17530,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:pulpinnerprocessisolationbasedontheprogramcounteranddatamemoryaddress": {
+    "doi": "",
+    "publication_date": "2018-04-10",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1804.03379v1",
+    "summary": "Cet article présente PULP (Protection by User Level Partition), un nouveau système d'isolation matérielle intra-processus conçu pour prévenir les vulnérabilités liées aux accès mémoire hors limites (out of bound). En modifiant le cœur du processeur pour associer le compteur ordinal (PC) et l'adresse mémoire virtuelle, PULP partitionne le programme en fonctions primaires (fiables) et secondaires (non fiables). Un prototype basé sur RISC-V et implémenté sur FPGA démontre une prévention efficace contre des bugs intra-processus comme Heartbleed et les dépassements de tampon, avec un surcoût d'exécution quasi nul.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "PULP: Inner-process Isolation based on the Program Counter and Data Memory Address",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:raresruntimeattackresilientembeddedsystemdesignusingverifiedproofofexecution": {
     "doi": "",
     "publication_date": "2023-05-05",
