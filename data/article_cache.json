@@ -32,6 +32,14 @@
       "title": "Ethnic Enclave",
       "updated_at": "2026-11-28T14:36:39.382771+00:00"
     },
+    "doi:10.1002/9781119520795.app8": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Performing and Reporting on a SOC 2 ® Examination in Accordance With International Standards on Assurance Engagements (ISAEs) or in Accordance With Both the AICPA's Attestation Standards and the ISAEs",
+      "updated_at": "2026-12-01T19:37:49.226653+00:00"
+    },
     "doi:10.1002/9781119547921.ch8": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -895,6 +903,14 @@
       "status": "rejected",
       "title": "ESLD: An efficient and secure link discovery scheme for software‐defined networking",
       "updated_at": "2026-12-01T18:36:50.544298+00:00"
+    },
+    "doi:10.1002/dac.3575": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Efficient design and hardware implementation of a secure communication scheme for smart grid",
+      "updated_at": "2026-12-01T19:37:20.787024+00:00"
     },
     "doi:10.1002/dac.3935": {
       "category": "secondaire",
@@ -5496,6 +5512,14 @@
       "title": "Emerging tunnel FET and spintronics-based hardware-secure circuit design with ultra-low energy consumption",
       "updated_at": "2026-11-15T17:38:09.941657+00:00"
     },
+    "doi:10.1007/s10836-018-5726-9": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Machine Learning for Hardware Security: Opportunities and Risks",
+      "updated_at": "2026-12-01T19:37:20.740450+00:00"
+    },
     "doi:10.1007/s10836-019-05849-1": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -6487,6 +6511,14 @@
       "status": "rejected",
       "title": "Latency-Aware Secure Elastic Stream Processing with Homomorphic Encryption",
       "updated_at": "2026-11-27T07:37:40.977953+00:00"
+    },
+    "doi:10.1007/s41635-018-0037-2": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Surveying the Hardware Trojan Threat Landscape for the Internet-of-Things",
+      "updated_at": "2026-12-01T19:37:49.268139+00:00"
     },
     "doi:10.1007/s41635-018-0038-1": {
       "category": "hors_sujet",
@@ -16136,6 +16168,22 @@
       "title": "Hardware obfuscation-algorithmic transformation-based obfuscation for secure floorplan-driven high-level synthesis",
       "updated_at": "2026-11-09T02:36:39.117325+00:00"
     },
+    "doi:10.1049/pbse001e_ch15": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Information security algorithm on embedded hardware",
+      "updated_at": "2026-12-01T19:37:49.356845+00:00"
+    },
+    "doi:10.1049/pbse001e_ch9": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Hardware security: side-channel attacks and hardware Trojans",
+      "updated_at": "2026-12-01T19:37:49.402119+00:00"
+    },
     "doi:10.1049/pbse020e_ch8": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -25632,6 +25680,14 @@
       "title": "Design and Development of RISC-V Based Virtual Cluster using QEMU Simulator",
       "updated_at": "2026-11-02T17:13:42.198493+00:00"
     },
+    "doi:10.1109/fmec.2018.8364038": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 74,
+      "status": "rejected",
+      "title": "Cache-based side-channel attacks detection through Intel Cache Monitoring Technology and Hardware Performance Counters",
+      "updated_at": "2026-12-01T19:37:49.532360+00:00"
+    },
     "doi:10.1109/fnwf55208.2022.00111": {
       "category": "secondaire",
       "decision": "examiner",
@@ -27039,6 +27095,94 @@
       "status": "imported",
       "title": "Cache timing attacks on recent microarchitectures",
       "updated_at": "2026-11-18T23:13:40.364819+00:00"
+    },
+    "doi:10.1109/hst.2018.8383885": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Remote attestation of IoT devices via SMARM: Shuffled measurements against roving malware",
+      "updated_at": "2026-12-01T19:37:59.591046+00:00"
+    },
+    "doi:10.1109/hst.2018.8383886": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "TZSlicer: Security-aware dynamic program slicing for hardware isolation",
+      "updated_at": "2026-12-01T19:37:59.633918+00:00"
+    },
+    "doi:10.1109/hst.2018.8383890": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "B-TREPID: Batteryless tamper-resistant envelope with a PUF and integrity detection",
+      "updated_at": "2026-12-01T19:37:59.955654+00:00"
+    },
+    "doi:10.1109/hst.2018.8383898": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Secure chip odometers using intentional controlled aging",
+      "updated_at": "2026-12-01T19:37:59.685489+00:00"
+    },
+    "doi:10.1109/hst.2018.8383899": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Fresh re-keying with strong PUFs: A new approach to side-channel security",
+      "updated_at": "2026-12-01T19:38:07.321549+00:00"
+    },
+    "doi:10.1109/hst.2018.8383900": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "Large scale RO PUF analysis over slice type, evaluation time and temperature on 28nm Xilinx FPGAs",
+      "updated_at": "2026-12-01T19:38:07.366077+00:00"
+    },
+    "doi:10.1109/hst.2018.8383905": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "Delay model and machine learning exploration of a hardware-embedded delay PUF",
+      "updated_at": "2026-12-01T19:37:59.737610+00:00"
+    },
+    "doi:10.1109/hst.2018.8383907": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "FPGA-oriented moving target defense against security threats from malicious FPGA tools",
+      "updated_at": "2026-12-01T19:37:59.784303+00:00"
+    },
+    "doi:10.1109/hst.2018.8383912": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 59,
+      "status": "rejected",
+      "title": "Prefetch-guard: Leveraging hardware prefetches to defend against cache timing channels",
+      "updated_at": "2026-12-01T19:37:59.828555+00:00"
+    },
+    "doi:10.1109/hst.2018.8383915": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Repurposing SoC analog circuitry for additional COTS hardware security",
+      "updated_at": "2026-12-01T19:37:59.871845+00:00"
+    },
+    "doi:10.1109/hst.2018.8383919": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 49,
+      "status": "rejected",
+      "title": "Self-authenticating secure boot for FPGAs",
+      "updated_at": "2026-12-01T19:37:59.914319+00:00"
     },
     "doi:10.1109/hst.2019.8740832": {
       "category": "secondaire",
@@ -29111,6 +29255,14 @@
       "status": "rejected",
       "title": "Enhancing Hardware Security: A Cost-Effective ACO-Based Approach for Hardware Trojan Detection",
       "updated_at": "2026-11-05T03:26:00.096441+00:00"
+    },
+    "doi:10.1109/icdis.2018.00049": {
+      "category": "transfert_explicite",
+      "decision": "examiner",
+      "score": 50,
+      "status": "rejected",
+      "title": "Enhancing Security Against Software Attacks with Reprogrammable Hardware",
+      "updated_at": "2026-12-01T19:37:49.443676+00:00"
     },
     "doi:10.1109/icdmw69685.2025.00150": {
       "category": "secondaire",
@@ -51000,6 +51152,14 @@
       "title": "A Generic On-Board Computer based on RISC-V Architecture Processor for Low Cost Nanosatellite Applications",
       "updated_at": "2026-11-14T03:37:30.145585+00:00"
     },
+    "doi:10.1109/vlsi-dat.2018.8373271": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "A foundry's view of hardware security",
+      "updated_at": "2026-12-01T19:37:59.999237+00:00"
+    },
     "doi:10.1109/vlsi-dat49148.2020.9196271": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -51631,6 +51791,30 @@
       "status": "rejected",
       "title": "IEEE 802.11ax: On Hardware Impairments and Mitigation Schemes for OFDM Uplink Multi-User MIMO PHY",
       "updated_at": "2026-12-01T03:37:47.497929+00:00"
+    },
+    "doi:10.1109/vts.2018.8368623": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Special session: Recent developments in hardware security",
+      "updated_at": "2026-12-01T19:37:49.577081+00:00"
+    },
+    "doi:10.1109/vts.2018.8368630": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Hardware Trojan attacks in embedded memory",
+      "updated_at": "2026-12-01T19:37:49.488019+00:00"
+    },
+    "doi:10.1109/vts.2018.8368659": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Innovative practices on challenges, opportunities, and solutions to hardware security",
+      "updated_at": "2026-12-01T19:37:49.621222+00:00"
     },
     "doi:10.1109/vts.2019.8758637": {
       "category": "secondaire",
@@ -77992,6 +78176,14 @@
       "title": "Research on Cache Timing Attack Against RSA with Sliding Window Exponentiation Algorithm",
       "updated_at": "2026-11-21T02:13:38.409437+00:00"
     },
+    "doi:10.4018/ijoci.2018040103": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "Are Timing-Based Side-Channel Attacks Feasible in Shared, Modern Computing Hardware?",
+      "updated_at": "2026-12-01T19:37:36.192359+00:00"
+    },
     "doi:10.4018/ijtd.300744": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -83151,6 +83343,14 @@
       "status": "rejected",
       "title": "Delay Testing in Integrated Circuits: Methodologies for Path Delay Fault Detection and Hardware Security",
       "updated_at": "2026-11-06T21:36:48.743502+00:00"
+    },
+    "doi:10.5121/vlsic.2018.9201": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Hardware Security in Case of Scan Based Attack on Crypto Hardware",
+      "updated_at": "2026-12-01T19:37:49.312137+00:00"
     },
     "doi:10.51219/jaimld/veera-venkata-krishnarjun-rao-adabala/586": {
       "category": "hors_sujet",
