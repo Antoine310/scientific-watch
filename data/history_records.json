@@ -5234,6 +5234,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex (titre exact)"
   },
+  "doi:10.1109/tdsc.2016.2596287": {
+    "doi": "https://doi.org/10.1109/tdsc.2016.2596287",
+    "publication_date": "2018-05-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-05-01",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Transactions on Dependable and Secure Computing",
+    "score": 85,
+    "source": "https://doi.org/10.1109/tdsc.2016.2596287",
+    "summary": "Cette publication présente Iso-X, un cadre matériel flexible et à grain fin permettant de fournir un environnement d'exécution isolé pour protéger les secrets applicatifs, même en présence de logiciels système malveillants. Le système repose sur la création dynamique de compartiments logiciels isolés au niveau de la page mémoire avec une base de calcul de confiance (TCB) matérielle à faible complexité, nécessitant peu de modifications du système d'exploitation et un surcoût de performance négligeable.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "Flexible Hardware-Managed Isolated Execution: Architecture, Software Support and Applications",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/tdsc.2018.2840709": {
     "doi": "https://doi.org/10.1109/tdsc.2018.2840709",
     "publication_date": "2020-09-01",
@@ -19647,6 +19667,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "You Cannot Always Win the Race: Analyzing the LFENCE/JMP Mitigation for Branch Target Injection",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:youshallnotbypassemployingdatadependenciestopreventboundscheckbypass": {
+    "doi": "",
+    "publication_date": "2018-05-22",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1805.08506v3",
+    "summary": "Ce rapport explore des méthodes alternatives pour atténuer l'attaque microarchitecturale Spectre (variante Bounds Check Bypass) sans recourir à une sérialisation complète. Les auteurs comparent plusieurs approches de temporisation d'instructions vulnérables avec le durcissement des charges spéculatives (Speculative Load Hardening). Les résultats montrent une réduction significative des surcoûts par rapport à la sérialisation totale.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "You Shall Not Bypass: Employing data dependencies to prevent Bounds Check Bypass",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
