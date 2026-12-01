@@ -1,0 +1,55 @@
+name: ChatGPT - Refresh dedup index
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/article_cache.json'
+      - 'data/history_records.json'
+      - 'data/history_secondary_records.json'
+      - 'data/chatgpt_ingest_state.json'
+      - 'inbox/chatgpt/*.json'
+      - 'build_chatgpt_dedup_index.py'
+      - '.github/workflows/chatgpt-dedup-index.yml'
+  workflow_run:
+    workflows:
+      - 'ChatGPT — importer les publications validées'
+      - 'Veille scientifique V16'
+      - 'Google Scholar — V16.4'
+      - 'Scientific Watch - Historique multibase 2016-2026'
+      - 'Scientific Watch - Revoir dates Crossref'
+      - 'Récupération ponctuelle des articles secondaires'
+      - 'Scientific Watch - Completer les conferences (V16.8)'
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scientific-watch-chatgpt-index
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate and publish index
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 build_chatgpt_dedup_index.py
+            git add -f data/chatgpt_dedup_index.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Refresh compact ChatGPT deduplication index'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
