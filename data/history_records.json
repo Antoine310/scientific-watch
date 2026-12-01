@@ -11226,6 +11226,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.46586/tches.v2018.i2.171-191": {
+    "doi": "https://doi.org/10.46586/tches.v2018.i2.171-191",
+    "publication_date": "2018-05-08",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-05-08",
+    "publication_type": "revue",
+    "publication_venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+    "score": 90,
+    "source": "https://doi.org/10.46586/tches.v2018.i2.171-191",
+    "summary": "CacheQuote est une attaque par canal auxiliaire basée sur le cache qui cible l'implémentation du protocole d'attestation Extended Privacy ID (EPID) d'Intel SGX. L'étude démontre qu'une fuite d'informations au niveau du cache permet à un fournisseur d'attestation malveillant de compromettre la propriété d'anonymat et d'inanalysabilité (unlinkability) du protocole EPID en exploitant les preuves à divulgation nulle de connaissance (zero-knowledge proofs) à l'aide d'une approche par réseaux euclidiens (lattice-based approach).",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "CacheQuote: Efficiently Recovering Long-term Secrets of SGX EPID via Cache Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.46586/tches.v2019.i1.146-168": {
     "doi": "https://doi.org/10.46586/tches.v2019.i1.146-168",
     "publication_date": "2018-11-09",
