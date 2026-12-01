@@ -3235,6 +3235,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/lca.2018.2822705": {
+    "doi": "https://doi.org/10.1109/lca.2018.2822705",
+    "publication_date": "2018-07-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-07-01",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Computer Architecture Letters",
+    "score": 75,
+    "source": "https://doi.org/10.1109/lca.2018.2822705",
+    "summary": "Cet article présente une nouvelle méthode d'arbre d'intégrité distribué (DIT) permettant d'étendre les structures de protection de l'intégrité mémoire (habituellement utilisées pour les plateformes mono-processeur) aux environnements parallèles et distribués à mémoire partagée. L'approche permet d'assurer l'intégrité du contenu et de l'état de cohérence de la mémoire face à des attaques par rejeu, tout en maintenant un surcoût négligeable, comme le démontrent les implémentations d'un arbre de Merkle distribué, d'un arbre Bonsai distribué et du mécanisme d'Intel SGX.",
+    "themes": [
+      "T09 — Secure Memory"
+    ],
+    "title": "Distributed Memory Integrity Trees",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/lca.2019.2916328": {
     "doi": "https://doi.org/10.1109/lca.2019.2916328",
     "publication_date": "2019-07-01",
