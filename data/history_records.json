@@ -15727,6 +15727,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:eliminatingtimingsidechannelleaksusingprogramrepair": {
+    "doi": "",
+    "publication_date": "2018-06-06",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1806.02444v2",
+    "summary": "Cette publication présente une méthode basée sur l'analyse et la transformation de programmes pour éliminer les canaux cachés temporels dans les logiciels critiques. En prenant en entrée un programme et des variables secrètes, l'approche génère un code transformé, fonctionnellement équivalent, mais garanti sans fuite temporelle liée aux instructions ou au cache, validé sur des bibliothèques cryptographiques en C/C++.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Eliminating Timing Side-Channel Leaks using Program Repair",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:enablingdesignspaceexplorationforriscvsecurecomputeenvironments": {
     "doi": null,
     "publication_date": "2021-11-07",
