@@ -4595,6 +4595,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1109/tc.2017.2647955": {
+    "doi": "https://doi.org/10.1109/tc.2017.2647955",
+    "publication_date": "2018-03-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2018-03-01",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Transactions on Computers",
+    "score": 90,
+    "source": "https://doi.org/10.1109/tc.2017.2647955",
+    "summary": "Cet article analyse et compare douze architectures de calcul de confiance basées sur le matériel (provenant du milieu académique et de l'industrie) conçues pour l'isolation et l'attestation. Il définit les propriétés de sécurité offertes par ces architectures afin de protéger les utilisateurs et les parties distantes contre les attaquants logiciels sur une grande variété d'appareils, allant des objets connectés aux serveurs.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "Hardware-Based Trusted Computing Architectures for Isolation and Attestation",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/tc.2019.2958611": {
     "doi": "https://doi.org/10.1109/tc.2019.2958611",
     "publication_date": "2020-05-01",
@@ -19184,6 +19204,26 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "The Road to Trust: Building Enclaves within Confidential VMs",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:thesecuremachineefficientsecureexecutiononuntrustedplatforms": {
+    "doi": "",
+    "publication_date": "2018-03-11",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1803.03951v1",
+    "summary": "Cet article présente \"The Secure Machine\" (SeM), une extension d'architecture CPU pour le calcul sécurisé. SeM utilise un matériel additionnel sur puce pour surveiller les canaux de communication internes du processeur, garantissant la confidentialité et l'intégrité des programmes sans faire confiance aux logiciels de la plateforme ou au matériel hors puce. L'approche inclut également un outil d'instrumentation logicielle (SeM-Prepare), un algorithme de partage sécurisé de mémoire distribuée (SDSM) et des arbres d'intégrité de mémoire distribuée.",
+    "themes": [
+      "T09 — Secure Memory"
+    ],
+    "title": "The Secure Machine: Efficient Secure Execution On Untrusted Platforms",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
