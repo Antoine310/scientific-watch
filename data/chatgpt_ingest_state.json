@@ -4,7 +4,8 @@
     "inbox/chatgpt/2026-11-25-test-integration.json": "2026-11-25T09:07:36.158150+00:00",
     "inbox/chatgpt/2026-11-27-0843.json": "2026-11-27T07:43:54.004773+00:00",
     "inbox/chatgpt/2026-11-28-0842.json": "2026-11-28T07:41:58.131983+00:00",
-    "inbox/chatgpt/2026-12-01-1029.json": "2026-12-01T09:30:18.542619+00:00"
+    "inbox/chatgpt/2026-12-01-1029.json": "2026-12-01T09:30:18.542619+00:00",
+    "inbox/chatgpt/2026-12-02-0912.json": "2026-12-02T08:13:10.169627+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -300,6 +301,22 @@
       "title": "SGX-Shield: Enabling Address Space Layout Randomization for SGX Programs",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "title:shadowsincipherspacesexploitingtweakrepetitioninhardwarememoryencryption": {
+      "added_at": "2026-12-02",
+      "publication_date": "2025-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2025-08",
+      "publication_type": "conference",
+      "publication_venue": "34th USENIX Security Symposium (USENIX Security 25)",
+      "score": 70,
+      "source": "https://www.usenix.org/conference/usenixsecurity25/presentation/peng-wei",
+      "summary": "Wei Peng, Yinshuai Li et Yinqian Zhang analysent le moteur de chiffrement mémoire du TEE Hygon CSV. Ils identifient la répétition de paramètres tweak au sein de blocs de 64 octets, qui révèle certaines égalités de blocs de texte clair via les textes chiffrés. Ils démontrent les conséquences de cette faiblesse sur des applications. Intérêt scientifique : vérifier les hypothèses cryptographiques et la granularité de protection mémoire d'une architecture RoT/TEE ; transfert indirect, distinct d'un canal auxiliaire temporel du cache CPU.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "title:speclfbeliminatingcachesidechannelsinspeculativeexecutions": {
       "added_at": "2026-11-27",
       "publication_date": "2024-08-01",
@@ -346,6 +363,22 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "STALEUS: Breaking AMD SEV-SNP via Memory Incoherence",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:strongandefficientcachesidechannelprotectionusinghardwaretransactionalmemory": {
+      "added_at": "2026-12-02",
+      "publication_date": "2017-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2017-08",
+      "publication_type": "conference",
+      "publication_venue": "26th USENIX Security Symposium (USENIX Security 17)",
+      "score": 78,
+      "source": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/gruss",
+      "summary": "Daniel Gruss, Julian Lettner, Felix Schuster, Olya Ohrimenko, Istvan Haller et Manuel Costa proposent Cloak, une défense utilisant la mémoire transactionnelle matérielle pour empêcher l'observation adverse des défauts de cache associés au code et aux données sensibles. Les expériences incluent des enclaves Intel SGX. Intérêt scientifique : comparer cette approche aux protections temporelles et au partitionnement envisagés pour Keystone/CVA6 ; une adaptation matérielle serait nécessaire et les garanties ne sont pas directement établies pour RISC-V.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:tlblurcompilerassistedautomatedhardeningagainstcontrolledchannelsonofftheshelfintelsgxplatforms": {

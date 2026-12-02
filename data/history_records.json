@@ -18938,6 +18938,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:strongandefficientcachesidechannelprotectionusinghardwaretransactionalmemory": {
+    "publication_date": "2017-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2017-08",
+    "publication_type": "conference",
+    "publication_venue": "26th USENIX Security Symposium (USENIX Security 17)",
+    "score": 78,
+    "source": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/gruss",
+    "summary": "Daniel Gruss, Julian Lettner, Felix Schuster, Olya Ohrimenko, Istvan Haller et Manuel Costa proposent Cloak, une défense utilisant la mémoire transactionnelle matérielle pour empêcher l'observation adverse des défauts de cache associés au code et aux données sensibles. Les expériences incluent des enclaves Intel SGX. Intérêt scientifique : comparer cette approche aux protections temporelles et au partitionnement envisagés pour Keystone/CVA6 ; une adaptation matérielle serait nécessaire et les garanties ne sont pas directement établies pour RISC-V.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:supportingsecuredintegrationofmicroarchitecturaldefenses": {
     "doi": "",
     "publication_date": "2026-01-08",

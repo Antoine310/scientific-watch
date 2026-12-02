@@ -9915,6 +9915,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:shadowsincipherspacesexploitingtweakrepetitioninhardwarememoryencryption": {
+    "publication_date": "2025-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2025-08",
+    "publication_type": "conference",
+    "publication_venue": "34th USENIX Security Symposium (USENIX Security 25)",
+    "score": 70,
+    "source": "https://www.usenix.org/conference/usenixsecurity25/presentation/peng-wei",
+    "summary": "Wei Peng, Yinshuai Li et Yinqian Zhang analysent le moteur de chiffrement mémoire du TEE Hygon CSV. Ils identifient la répétition de paramètres tweak au sein de blocs de 64 octets, qui révèle certaines égalités de blocs de texte clair via les textes chiffrés. Ils démontrent les conséquences de cette faiblesse sur des applications. Intérêt scientifique : vérifier les hypothèses cryptographiques et la granularité de protection mémoire d'une architecture RoT/TEE ; transfert indirect, distinct d'un canal auxiliaire temporel du cache CPU.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:sharingiscaringattestableandtrustedworkflowsoutofdistrustfulcomponents": {
     "publication_date": "2026-03-03",
     "publication_date_note": "",
