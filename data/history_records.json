@@ -16781,6 +16781,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:meltdownprimeandspectreprimeautomaticallysynthesizedattacksexploitinginvalidationbasedcoherenceprotocols": {
+    "doi": "",
+    "publication_date": "2018-02-11",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1802.03802v1",
+    "summary": "Cet article présente un outil de synthèse automatique de programmes exploitant des vulnérabilités microarchitecturales, permettant de générer de nouveaux variants d'attaques basés sur les protocoles de cohérence de cache, nommés MeltdownPrime et SpectrePrime.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "MeltdownPrime and SpectrePrime: Automatically-Synthesized Attacks Exploiting Invalidation-Based Coherence Protocols",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:methodicallydefeatingnintendoswitchsecurity": {
     "doi": "",
     "publication_date": "2019-05-18",
@@ -18858,6 +18878,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "SPOILER: Speculative Load Hazards Boost Rowhammer and Cache Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:spongebasedcontrolflowprotectionforiotdevices": {
+    "doi": "",
+    "publication_date": "2018-02-19",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1802.06691v1",
+    "summary": "Cet article présente SCFP (Sponge-based Control Flow Protection), un mécanisme matériel et logiciel basé sur une structure d'éponge pour assurer la confidentialité de la propriété intellectuelle logicielle et son exécution authentique sur les appareils IoT. Il utilise un chiffrement et une authentification au niveau des instructions avec une extension matérielle entre les étages de lecture et de décodage d'un cœur RISC-V.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Sponge-Based Control-Flow Protection for IoT Devices",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
