@@ -5712,6 +5712,14 @@
       "title": "Covert Timing Channels Exploiting Cache Coherence Hardware: Characterization and Defense",
       "updated_at": "2026-11-29T21:36:34.944258+00:00"
     },
+    "doi:10.1007/s10766-018-0611-9": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "MemJam: A False Dependency Attack against Constant-Time Crypto Implementations",
+      "updated_at": "2026-12-03T16:38:46.969262+00:00"
+    },
     "doi:10.1007/s10766-026-00823-9": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -11768,6 +11776,14 @@
       "title": "Feasibility of Physical Unclonable Functions from Pre-stressed Organic Thin Film Transistors for Secure Microelectronics",
       "updated_at": "2026-11-03T18:39:45.214499+00:00"
     },
+    "doi:10.1016/j.mejo.2017.09.010": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "System level fault-tolerance core mapping and FPGA-based verification of NoC",
+      "updated_at": "2026-12-03T16:36:55.318077+00:00"
+    },
     "doi:10.1016/j.mejo.2019.05.020": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -16295,6 +16311,14 @@
       "status": "rejected",
       "title": "Auto‐correlation‐based Islanding detection technique verified through hardware‐in‐loop testing",
       "updated_at": "2026-11-27T12:39:11.345250+00:00"
+    },
+    "doi:10.1049/iet-ifs.2016.0556": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Memory attestation of wireless sensor nodes through trusted remote agents",
+      "updated_at": "2026-12-03T16:40:06.246227+00:00"
     },
     "doi:10.1049/iet-ifs.2017.0079": {
       "category": "hors_sujet",
@@ -37896,6 +37920,14 @@
       "title": "Robust, Private and Secure Cache-Aided Scalar Linear Function Retrieval From Coded Servers",
       "updated_at": "2026-11-18T00:37:06.164372+00:00"
     },
+    "doi:10.1109/jsen.2017.2756876": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Multi-Level Security Embedded With Surveillance System",
+      "updated_at": "2026-12-03T16:40:20.453050+00:00"
+    },
     "doi:10.1109/jsen.2020.3028872": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -47888,6 +47920,14 @@
       "title": "Hyper-Parallel Superscalar Asynchronous RISC-V Processor Based on Event-Driven Logic",
       "updated_at": "2026-11-03T12:51:28.250099+00:00"
     },
+    "doi:10.1109/tcsvt.2016.2589622": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Mitigating Silent Data Corruptions in Integer Matrix Products: Toward Reliable Multimedia Computing on Unreliable Hardware",
+      "updated_at": "2026-12-03T16:39:57.625702+00:00"
+    },
     "doi:10.1109/tcsvt.2017.2703946": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -55319,6 +55359,46 @@
       "status": "rejected",
       "title": "Secure and Efficient Software-based Attestation for Industrial Control Devices with ARM Processors",
       "updated_at": "2026-12-03T11:37:41.903086+00:00"
+    },
+    "doi:10.1145/3139324": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Proceedings of the 2017 Workshop on Attacks and Solutions in Hardware Security",
+      "updated_at": "2026-12-03T16:40:33.805891+00:00"
+    },
+    "doi:10.1145/3139324.3139325": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Secure Hardware and Cryptography",
+      "updated_at": "2026-12-03T16:40:33.861647+00:00"
+    },
+    "doi:10.1145/3139324.3139326": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Hardware-Assisted Security",
+      "updated_at": "2026-12-03T16:40:33.915395+00:00"
+    },
+    "doi:10.1145/3139324.3139327": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Data-driven Software Security and its Hardware Support",
+      "updated_at": "2026-12-03T16:40:33.969417+00:00"
+    },
+    "doi:10.1145/3139324.3139328": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "EM Side-Channel Analysis of BCH-based Error Correction for PUF-based Key Generation",
+      "updated_at": "2026-12-03T16:40:34.023515+00:00"
     },
     "doi:10.1145/3140659.3080222": {
       "category": "coeur",
@@ -89528,6 +89608,14 @@
       "title": "AutoCAT: Reinforcement Learning for Automated Exploration of Cache-Timing Attacks",
       "updated_at": "2026-11-16T12:38:02.212572+00:00"
     },
+    "title:automateddetectionexploitationandeliminationofdoublefetchbugsusingmoderncpufeatures": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 75,
+      "status": "imported",
+      "title": "Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features",
+      "updated_at": "2026-12-03T16:37:59.461452+00:00"
+    },
     "title:automatedhardwarelogicobfuscationframeworkusinggpt": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -96423,6 +96511,14 @@
       "status": "imported",
       "title": "Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory",
       "updated_at": "2026-12-02T08:13:10.092444+00:00"
+    },
+    "title:stronglysecureandefficientdatashuffleonhardwareenclaves": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 75,
+      "status": "imported",
+      "title": "Strongly Secure and Efficient Data Shuffle On Hardware Enclaves",
+      "updated_at": "2026-12-03T16:38:39.965051+00:00"
     },
     "title:studyingempulseeffectsonsuperscalarmicroarchitecturesatisalevel": {
       "category": "hors_sujet",

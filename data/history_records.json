@@ -124,6 +124,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1007/s10766-018-0611-9": {
+    "doi": "https://doi.org/10.1007/s10766-018-0611-9",
+    "publication_date": "2017-11-21",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "revue",
+    "publication_venue": "International Journal of Parallel Programming",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1711.08002v1",
+    "summary": "MemJam est une attaque par canal auxiliaire exploitant la fausse dépendance des accès mémoire (lecture après écriture) pour contourner les contre-mesures à temps constant. Les auteurs démontrent la récupération de clés cryptographiques sur AES et SM4 dans des bibliothèques logicielles ainsi que sur des enclaves SGX.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "MemJam: A False Dependency Attack against Constant-Time Crypto Implementations",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1007/s13369-025-10215-9": {
     "doi": "https://doi.org/10.1007/s13369-025-10215-9",
     "publication_date": "2025-05-21",
@@ -14820,6 +14840,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:automateddetectionexploitationandeliminationofdoublefetchbugsusingmoderncpufeatures": {
+    "doi": "",
+    "publication_date": "2017-11-03",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1711.01254v1",
+    "summary": "Cet article propose des techniques novatrices pour détecter, exploiter et éliminer de manière automatisée les vulnérabilités de type double-fetch, qui sont des conditions de course où un thread non privilégié modifie une mémoire entre sa vérification et son utilisation par un thread privilégié. Les auteurs combinent des attaques par cache et du fuzzing du noyau pour automatiser l'identification et l'exploitation, atteignant un taux de succès de 97 %. Ils présentent également une technique générique basée sur la mémoire transactionnelle matérielle pour éliminer ces bugs de façon transparente, avec un surcoût de performance inférieur à 1 %.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:automatedsidechannelanalysisofmediasoftwarewithmanifoldlearning": {
     "doi": "",
     "publication_date": "2021-12-09",
@@ -19092,6 +19132,26 @@
     ],
     "title": "Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory",
     "venue_provenance": "Vérification ChatGPT"
+  },
+  "title:stronglysecureandefficientdatashuffleonhardwareenclaves": {
+    "doi": "",
+    "publication_date": "2017-11-12",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1711.04243v1",
+    "summary": "Cet article propose une approche pour mitiger les attaques par canal auxiliaire axées sur les accès mémoire au sein des enclaves matérielles Intel SGX. L'objectif est d'atteindre l'indivulgation des défauts de cache (cache-miss obliviousness) lors du calcul d'un mélange de données (data shuffle). Les auteurs adaptent l'algorithme de mélange de Melbourne en utilisant les extensions Intel TSX pour détecter les défauts de cache, tout en introduisant des techniques de préchargement logiciel pour contrer les attaques physiques par observation de bus.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Strongly Secure and Efficient Data Shuffle On Hardware Enclaves",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
   },
   "title:supportingsecuredintegrationofmicroarchitecturaldefenses": {
     "doi": "",
