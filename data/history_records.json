@@ -6132,6 +6132,26 @@
     "venue_priority": 1,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3122785": {
+    "doi": "https://doi.org/10.1145/3122785",
+    "publication_date": "2017-12-07",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-12-07",
+    "publication_type": "revue",
+    "publication_venue": "ACM Transactions on Embedded Computing Systems",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3122785",
+    "summary": "Cet article présente un modèle de sécurité formel à l'exécution pour les systèmes embarqués connectés, combinant le suivi de la séquence d'exécution et du timing temporel. Utilisant le port de trace matériel pour une surveillance non intrusive, la méthode sélectionne des cibles de surveillance via trois métriques pour respecter les contraintes matérielles, et est évaluée sur un benchmark de stimulateur cardiaque.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Time and Sequence Integrated Runtime Anomaly Detection for Embedded Systems",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3133956.3134029": {
     "doi": "https://doi.org/10.1145/3133956.3134029",
     "publication_date": "2017-10-27",
