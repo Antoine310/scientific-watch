@@ -11072,6 +11072,14 @@
       "title": "No 383 – Dépistage, diagnostic et prise en charge des troubles du spectre du placenta accreta",
       "updated_at": "2026-11-27T22:37:09.417400+00:00"
     },
+    "doi:10.1016/j.jpdc.2017.06.014": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Mitigation of Hardware Trojan based Denial-of-Service attack for secure NoCs",
+      "updated_at": "2026-12-03T03:39:03.495172+00:00"
+    },
     "doi:10.1016/j.jpdc.2018.02.015": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -15968,6 +15976,14 @@
       "title": "Auto‐correlation‐based Islanding detection technique verified through hardware‐in‐loop testing",
       "updated_at": "2026-11-27T12:39:11.345250+00:00"
     },
+    "doi:10.1049/iet-ifs.2017.0079": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 0,
+      "status": "rejected",
+      "title": "Mining malicious behavioural patterns",
+      "updated_at": "2026-12-03T03:39:03.440565+00:00"
+    },
     "doi:10.1049/iet-ifs.2017.0459": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -16039,6 +16055,14 @@
       "status": "rejected",
       "title": "Ring oscillator as confusion – diffusion agent: a complete TRNG drove image security",
       "updated_at": "2026-11-22T23:39:30.198150+00:00"
+    },
+    "doi:10.1049/iet-map.2017.0486": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Low‐cost and compact RF switching system for wearable microwave head imaging with performance verification on artificial head phantom",
+      "updated_at": "2026-12-03T03:36:28.724942+00:00"
     },
     "doi:10.1049/iet-map.2018.5103": {
       "category": "hors_sujet",
@@ -90144,6 +90168,14 @@
       "title": "Enabling SSI-Compliant Use of EUDI Wallet Credentials through Trusted Execution Environment and Zero-Knowledge Proof",
       "updated_at": "2026-11-03T18:11:38.921642+00:00"
     },
+    "title:enablingstrongdatabaseintegrityusingtrustedexecutionenvironments": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Enabling Strong Database Integrity using Trusted Execution Environments",
+      "updated_at": "2026-12-03T03:37:20.820172+00:00"
+    },
     "title:enablingtrustworthyfederatedlearningviaremoteattestationformitigatingbyzantinethreats": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -90191,6 +90223,14 @@
       "status": "rejected",
       "title": "EnclaveX: End-to-End Confidential AI with CPU/GPU TEEs",
       "updated_at": "2026-11-03T07:47:41.104725+00:00"
+    },
+    "title:encryptflipflopanovellogicencryptiontechniqueforsequentialcircuits": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Encrypt Flip-Flop: A Novel Logic Encryption Technique For Sequential Circuits",
+      "updated_at": "2026-12-03T03:36:41.226159+00:00"
     },
     "title:enforcingattestableworkflowsacrossuntrustednetworks": {
       "category": "coeur",
@@ -90255,6 +90295,14 @@
       "status": "rejected",
       "title": "ERIC: An Efficient and Practical Software Obfuscation Framework",
       "updated_at": "2026-11-16T19:38:02.136269+00:00"
+    },
+    "title:erimsecureefficientinprocessisolationwithmemoryprotectionkeysmpk": {
+      "category": "transfert_explicite",
+      "decision": "examiner",
+      "score": 75,
+      "status": "imported",
+      "title": "ERIM: Secure, Efficient In-process Isolation with Memory Protection Keys (MPK)",
+      "updated_at": "2026-12-03T03:38:46.936622+00:00"
     },
     "title:establishingcyberresilienceinembeddedsystemsforsecuringnextgenerationcriticalinfrastructure": {
       "category": "secondaire_technique",
@@ -91456,6 +91504,14 @@
       "title": "Integrating OpenTitan as a Security Controller for Cryptographic Tasks in RISC-V SoCs",
       "updated_at": "2026-10-30T09:42:42.256440+00:00"
     },
+    "title:integratingremoteattestationwithtransportlayersecurity": {
+      "category": "coeur",
+      "decision": "examiner",
+      "score": 75,
+      "status": "imported",
+      "title": "Integrating Remote Attestation with Transport Layer Security",
+      "updated_at": "2026-12-03T03:37:45.479436+00:00"
+    },
     "title:integrationofpostquantumcryptographyinthekeylimeagentforquantumsaferemoteattestation": {
       "category": "transfert_explicite",
       "decision": "conserver",
@@ -91991,6 +92047,14 @@
       "status": "rejected",
       "title": "Media Integrity and Authentication: Status, Directions, and Futures",
       "updated_at": "2026-11-03T16:31:31.402753+00:00"
+    },
+    "title:meltdown": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 95,
+      "status": "imported",
+      "title": "Meltdown",
+      "updated_at": "2026-12-03T03:38:21.180666+00:00"
     },
     "title:meltdownprimeandspectreprimeautomaticallysynthesizedattacksexploitinginvalidationbasedcoherenceprotocols": {
       "category": "coeur",
@@ -96479,6 +96543,14 @@
       "status": "rejected",
       "title": "Validation of GPU Computation in Decentralized, Trustless Networks",
       "updated_at": "2026-11-07T07:37:48.596893+00:00"
+    },
+    "title:validationofhardwaresecurityandtrustasurvey": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Validation of Hardware Security and Trust: A Survey",
+      "updated_at": "2026-12-03T03:36:41.168563+00:00"
     },
     "title:varysprotectingsgxenclavesfrompracticalsidechannelattacks": {
       "category": "coeur",

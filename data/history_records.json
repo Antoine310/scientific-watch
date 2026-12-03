@@ -15931,6 +15931,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:erimsecureefficientinprocessisolationwithmemoryprotectionkeysmpk": {
+    "doi": "",
+    "publication_date": "2018-01-21",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1801.06822v5",
+    "summary": "Cet article présente ERIM, une technique novatrice d'isolation intraprocessus offrant une sécurité matérielle à faible coût sur les processeurs x86. L'approche combine les clés de protection mémoire (MPK) permettant des basculements de domaine en espace utilisateur et l'inspection binaire pour empêcher tout contournement, maintenant un surcoût inférieur à 1 % pour 100 000 basculements par seconde.",
+    "themes": [
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "ERIM: Secure, Efficient In-process Isolation with Memory Protection Keys (MPK)",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:exploitinginaccuratebranchhistoryinsidechannelattacks": {
     "doi": "",
     "publication_date": "2025-06-08",
@@ -16538,6 +16558,26 @@
     ],
     "title": "Integrating OpenTitan as a Security Controller for Cryptographic Tasks in RISC-V SoCs"
   },
+  "title:integratingremoteattestationwithtransportlayersecurity": {
+    "doi": "",
+    "publication_date": "2018-01-17",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1801.05863v2",
+    "summary": "Cet article propose de combiner l'attestation à distance d'Intel SGX avec l'établissement d'une connexion TLS standard, réalisée pendant la phase de configuration de la connexion. Les auteurs intègrent cette approche dans trois bibliothèques TLS open-source (OpenSSL, wolfSSL et mbedTLS) sans modifier ni le protocole TLS ni ses implémentations existantes.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Integrating Remote Attestation with Transport Layer Security",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:interposerbasedrootoftrust": {
     "doi": null,
     "publication_date": "2021-05-06",
@@ -16776,6 +16816,26 @@
       "T01 — Root of Trust & Secure Boot"
     ],
     "title": "MAD-EN: Microarchitectural Attack Detection through System-wide Energy Consumption",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:meltdown": {
+    "doi": "",
+    "publication_date": "2018-01-03",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 95,
+    "source": "http://arxiv.org/abs/1801.01207v1",
+    "summary": "Meltdown est une faille matérielle qui exploite les effets secondaires de l'exécution dans le désordre sur les processeurs modernes pour contourner l'isolation de la mémoire et lire arbitrairement la mémoire du noyau, les mots de passe ou des données personnelles sans aucun privilège. L'attaque touche de nombreuses microarchitectures Intel et compromet tous les mécanismes de sécurité basés sur l'isolation des espaces d'adresses, y compris dans le cloud. Le mécanisme de défense KAISER s'avère efficace pour l'atténuer.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Meltdown",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
