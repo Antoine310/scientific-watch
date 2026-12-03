@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "STEALTHMEM: System-Level Protection Against Cache-Based Side Channel Attacks in the Cloud",
+      "url": "https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/kim",
+      "publication_date": "2012-08",
+      "score": 73,
+      "summary": "Taesoo Kim, Marcus Peinado et Gloria Mainar-Ruiz proposent de réserver des lignes de cache non évincées pour les données sensibles de machines virtuelles. Le prototype présente un surcoût de 5,9 % sur SPEC CPU2006 et de 2 à 5 % pour les primitives cryptographiques évaluées. Intérêt : comparer le verrouillage sélectif de lignes avec l'isolation des données de mesure et des secrets de la RoT sur CVA6. La transposition nécessite de vérifier les propriétés du cache cible et ne garantit pas la protection des autres ressources partagées.",
+      "venue": "21st USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Scheduler-based Defenses against Cross-VM Side-channels",
+      "url": "https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/varadarajan",
+      "publication_date": "2014-08",
+      "score": 68,
+      "summary": "Venkatanathan Varadarajan, Thomas Ristenpart et Michael Swift étudient une isolation temporelle souple fondée sur une durée minimale d'exécution des CPU virtuels et un nettoyage sélectif de l'état microarchitectural lors des changements de contexte. Les expériences montrent une réduction de l'efficacité des attaques Prime+Probe inter-VM étudiées avec un coût limité. Intérêt : comparer les politiques de transition du moniteur de sécurité Keystone et les mécanismes de nettoyage du cache, en complément de l'obfuscation temporelle. Le résultat ne constitue pas une garantie générale contre les canaux auxiliaires sur RISC-V.",
+      "venue": "23rd USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
