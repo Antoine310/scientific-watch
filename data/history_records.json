@@ -9856,6 +9856,26 @@
     "venue_priority": 2,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1561/1000000052": {
+    "doi": "https://doi.org/10.1561/1000000052",
+    "publication_date": "2017-07-13",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-07-13",
+    "publication_type": "revue",
+    "publication_venue": "Foundations and Trends® in Electronic Design Automation",
+    "score": 90,
+    "source": "https://doi.org/10.1561/1000000052",
+    "summary": "Cet article analyse la sécurité d'Intel SGX et présente l'architecture MIT Sanctum, un processeur sécurisé conçu pour offrir de meilleures garanties de sécurité, faciliter la vérification formelle et proposer un modèle de menace plus complet que SGX avec un modèle de programmation équivalent.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "Secure Processors Part II: Intel SGX Security Analysis and MIT Sanctum Architecture",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1587/elex.18.20210041": {
     "doi": "https://doi.org/10.1587/elex.18.20210041",
     "publication_date": "2021-01-01",
@@ -11049,6 +11069,26 @@
       "T04 — Runtime Attestation"
     ],
     "title": "RAFALE: Runtime Attestation for Secure and Trustworthy Federated Learning on Edge Devices",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
+  "doi:10.3390/electronics6030052": {
+    "doi": "https://doi.org/10.3390/electronics6030052",
+    "publication_date": "2017-07-13",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-07-13",
+    "publication_type": "revue",
+    "publication_venue": "Electronics",
+    "score": 75,
+    "source": "https://doi.org/10.3390/electronics6030052",
+    "summary": "Cet article propose une étude générale (survey) sur les vulnérabilités matérielles et les attaques microarchitecturales ciblant les systèmes embarqués et les systèmes cyber-physiques. L'étude aborde notamment les attaques par canaux cachés sur les caches et les attaques par injection de fautes de type Rowhammer, ainsi que les directives de menaces et les contre-mesures associées.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "Exploiting Hardware Vulnerabilities to Attack Embedded System Devices: a Survey of Potent Microarchitectural Attacks",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
