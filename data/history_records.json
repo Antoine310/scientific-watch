@@ -6835,6 +6835,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3359789.3359809": {
+    "doi": "https://doi.org/10.1145/3359789.3359809",
+    "publication_date": "2017-09-28",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "ACSAC '19: 2019 Annual Computer Security Applications Conference",
+    "score": 82,
+    "source": "http://arxiv.org/abs/1709.09917v2",
+    "summary": "DR.SGX est un outil basé sur un compilateur qui protège les enclaves Intel SGX contre les attaques par canal auxiliaire sur les caches en randomisant l'emplacement des données et en ré-randomisant périodiquement ces données pour casser le lien entre les observations mémoire et les accès réels.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "DR.SGX: Hardening SGX Enclaves against Cache Attacks with Data Location Randomization",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3373376.3378526": {
     "doi": "https://doi.org/10.1145/3373376.3378526",
     "publication_date": "2020-03-09",
@@ -15724,6 +15744,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Detecting time-fragmented cache attacks against AES using Performance Monitoring Counters",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:didwelearnfromllcsidechannelattacksacacheleakagedetectiontoolforcryptolibraries": {
+    "doi": "",
+    "publication_date": "2017-09-05",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1709.01552v1",
+    "summary": "Cet article présente un nouvel outil pour vérifier la correction des implémentations cryptographiques face aux attaques par canal caché sur le cache de dernier niveau (LLC). La méthodologie combine l'identification de la mémoire dépendante du secret, des évictions forcées et une analyse par information mutuelle pour détecter des fuites exploitables. Les tests menés sur huit bibliothèques cryptographiques populaires révèlent que 50% des implémentations par défaut analysées présentent des fuites permettant l'extraction de clés.",
+    "themes": [
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "Did we learn from LLC Side Channel Attacks? A Cache Leakage Detection Tool for Crypto Libraries",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
