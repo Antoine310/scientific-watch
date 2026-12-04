@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Memclave: Secure In-Memory Enclave for Untrusted Hosts",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/choudhari",
+      "publication_date": "2026-08",
+      "score": 74,
+      "summary": "Amit Choudhari, Fabian van Rissenbeck et Christian Rossow proposent une protection logicielle pour les dispositifs de calcul en mémoire UPMEM. Un hyperviseur attesté par TPM isole le plan de contrôle au démarrage ; un chargeur de confiance authentifie les noyaux de calcul et établit un canal protégé par session. Le prototype présente un chargement authentifié initial de 100 ms. Intérêt : comparer la séparation du plan de contrôle et l'amortissement du coût de mesure au lancement d'enclaves RISC-V. La plateforme PIM diffère de CVA6.",
+      "venue": "35th USENIX Security Symposium",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Limitations and Opportunities of Modern Hardware Isolation Mechanisms",
+      "url": "https://www.usenix.org/conference/atc24/presentation/chen-xiangdong",
+      "publication_date": "2024-07",
+      "score": 65,
+      "summary": "Xiangdong Chen, Zhaofeng Li, Tirth Jain, Vikram Narayanan et Anton Burtsev analysent les mécanismes matériels modernes d'isolation, dont MPK, PAC, MTE et Morello, sous des contraintes fortes de performance. Ils identifient des limites relatives au coût des frontières d'isolation, aux échanges sans copie et à la révocation des droits. Intérêt : critères de conception pour les transitions entre domaines de confiance et les échanges entre CVA6 et RoT. Ne démontre pas une protection contre les canaux temporels.",
+      "venue": "2024 USENIX Annual Technical Conference",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
