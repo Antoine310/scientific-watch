@@ -6212,6 +6212,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1145/3133956.3134016": {
+    "doi": "https://doi.org/10.1145/3133956.3134016",
+    "publication_date": "2017-07-11",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "CCS '17: 2017 ACM SIGSAC Conference on Computer and Communications Security",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1707.03473v2",
+    "summary": "Cet article présente Stacco, un cadre d'analyse différentielle dynamique conçu pour détecter des vulnérabilités par canaux cachés (attaques par inférence de flux de contrôle) dans les implémentations du protocole SSL/TLS exécutées au sein de secure enclaves de type Intel SGX. Les auteurs démontrent que le noyau OS malveillant peut exploiter ces failles pour mener des attaques d'oracle de déchiffrement (type Bleichenbacher et CBC padding) contre des bibliothèques majeures comme OpenSSL, GnuTLS et mbedTLS.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Stacco: Differentially Analyzing Side-Channel Traces for Detecting SSL/TLS Vulnerabilities in Secure Enclaves",
+    "venue_landmark": "ACM CCS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3133956.3134029": {
     "doi": "https://doi.org/10.1145/3133956.3134029",
     "publication_date": "2017-10-27",
@@ -15839,6 +15859,26 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "DOVE: A Data-Oblivious Virtual Environment",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:downgradeattackontrustzone": {
+    "doi": "",
+    "publication_date": "2017-07-17",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1707.05082v2",
+    "summary": "Cette publication étudie une attaque par rétrogradation (downgrade) ciblant les environnements d'exécution de confiance (TEEs), et plus particulièrement la technologie ARM TrustZone. L'étude démontre que l'absence de protection anti-rollback et la réutilisation de clés de vérification permettent à un attaquant de charger des versions logicielles antérieures vulnérables afin de compromettre des systèmes récents sur des appareils grand public.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Downgrade Attack on TrustZone",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,

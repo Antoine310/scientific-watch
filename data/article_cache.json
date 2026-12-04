@@ -25216,6 +25216,14 @@
       "title": "Hardware-Secured Configuration and Two-Layer Attestation Architecture for Smart Sensors",
       "updated_at": "2026-12-04T19:37:16.689301+00:00"
     },
+    "doi:10.1109/dsd.2017.28": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "System-Aware Performance Monitoring Unit for RISC-V Architectures",
+      "updated_at": "2026-12-04T22:36:37.637971+00:00"
+    },
     "doi:10.1109/dsd.2018.00036": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -56559,6 +56567,14 @@
       "status": "rejected",
       "title": "From Information Security Awareness to Reasoned Compliant Action",
       "updated_at": "2026-12-04T17:40:47.069193+00:00"
+    },
+    "doi:10.1145/3133956.3134016": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "Stacco: Differentially Analyzing Side-Channel Traces for Detecting SSL/TLS Vulnerabilities in Secure Enclaves",
+      "updated_at": "2026-12-04T22:38:22.468027+00:00"
     },
     "doi:10.1145/3133956.3134029": {
       "category": "coeur",
@@ -92624,6 +92640,14 @@
       "title": "DOVE: A Data-Oblivious Virtual Environment",
       "updated_at": "2026-11-21T21:37:01.505220+00:00"
     },
+    "title:downgradeattackontrustzone": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "Downgrade Attack on TrustZone",
+      "updated_at": "2026-12-04T22:37:59.750398+00:00"
+    },
     "title:doyouevenliftstrengtheningcompilersecurityguaranteesagainstspectreattacks": {
       "category": "coeur",
       "decision": "conserver",
@@ -98351,6 +98375,14 @@
       "status": "rejected",
       "title": "TEE-BFT: Pricing the Security of Data Center Execution Assurance",
       "updated_at": "2026-11-04T13:48:28.882799+00:00"
+    },
+    "title:teechainasecurepaymentnetworkwithasynchronousblockchainaccess": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Teechain: A Secure Payment Network with Asynchronous Blockchain Access",
+      "updated_at": "2026-12-04T22:37:59.809167+00:00"
     },
     "title:teedaoadecentralizedautonomousorganizationforheterogeneoustees": {
       "category": "secondaire",
