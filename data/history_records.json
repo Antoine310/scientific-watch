@@ -3980,6 +3980,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/mwscas.2017.8053051": {
+    "doi": "https://doi.org/10.1109/MWSCAS.2017.8053051",
+    "publication_date": "2017-10-25",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "2017 IEEE 60th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1710.09039v1",
+    "summary": "Cet article présente Janus, une nouvelle architecture de cache conçue pour lutter contre les attaques par canal auxiliaire en introduisant de la randomisation et de l'incertitude dans le comportement temporel et le profil de consommation électrique des systèmes cryptographiques. L'architecture utilise un drapeau d'activation/désactivation par bloc de données contrôlé par deux instructions spécifiques et a été évaluée sur un cœur de processeur ARM-7.",
+    "themes": [
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "Janus: An Uncertain Cache Architecture to Cope with Side Channel Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/mwscas67364.2026.11680855": {
     "publication_date": "2026-08-01",
     "publication_type": "conference",
@@ -14667,6 +14687,26 @@
       "T07 — Hardware Security Verification"
     ],
     "title": "An Investigation of Hardware Security Bug Characteristics in Open-Source Projects",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:anotherflipinthewallofrowhammerdefenses": {
+    "doi": "",
+    "publication_date": "2017-10-02",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1710.00551v2",
+    "summary": "Cet article analyse l'efficacité des contre-mesures contre la vulnérabilité Rowhammer en présentant de nouvelles primitives d'attaque et d'exploitation. Les auteurs démontrent que la combinaison des défenses existantes est inefficace, introduisant notamment le \"one-location hammering\", l'\"opcode flipping\", la technique \"memory waylaying\" et l'utilisation d'Intel SGX pour masquer l'attaque.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Another Flip in the Wall of Rowhammer Defenses",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
