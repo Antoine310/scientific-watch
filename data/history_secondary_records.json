@@ -9493,6 +9493,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:limitationsandopportunitiesofmodernhardwareisolationmechanisms": {
+    "publication_date": "2024-07-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2024-07",
+    "publication_type": "conference",
+    "publication_venue": "2024 USENIX Annual Technical Conference",
+    "score": 65,
+    "source": "https://www.usenix.org/conference/atc24/presentation/chen-xiangdong",
+    "summary": "Xiangdong Chen, Zhaofeng Li, Tirth Jain, Vikram Narayanan et Anton Burtsev analysent les mécanismes matériels modernes d'isolation, dont MPK, PAC, MTE et Morello, sous des contraintes fortes de performance. Ils identifient des limites relatives au coût des frontières d'isolation, aux échanges sans copie et à la révocation des droits. Intérêt : critères de conception pour les transitions entre domaines de confiance et les échanges entre CVA6 et RoT. Ne démontre pas une protection contre les canaux temporels.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Limitations and Opportunities of Modern Hardware Isolation Mechanisms",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:liteattapeertopeerselfattestationframeworkandhandshakeprotocolforconnectediotdevices": {
     "publication_date": "2026-03-20",
     "publication_date_note": "",
@@ -9567,6 +9582,21 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "arXiv"
+  },
+  "title:memclavesecureinmemoryenclaveforuntrustedhosts": {
+    "publication_date": "2026-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-08",
+    "publication_type": "conference",
+    "publication_venue": "35th USENIX Security Symposium",
+    "score": 74,
+    "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/choudhari",
+    "summary": "Amit Choudhari, Fabian van Rissenbeck et Christian Rossow proposent une protection logicielle pour les dispositifs de calcul en mémoire UPMEM. Un hyperviseur attesté par TPM isole le plan de contrôle au démarrage ; un chargeur de confiance authentifie les noyaux de calcul et établit un canal protégé par session. Le prototype présente un chargement authentifié initial de 100 ms. Intérêt : comparer la séparation du plan de contrôle et l'amortissement du coût de mesure au lancement d'enclaves RISC-V. La plateforme PIM diffère de CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Memclave: Secure In-Memory Enclave for Untrusted Hosts",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "title:memoryrangerpreventshijackingfileobjectstructuresinwindowskernel": {
     "publication_date": "2019-05-23",
