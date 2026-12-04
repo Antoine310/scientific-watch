@@ -6172,6 +6172,26 @@
     "venue_priority": 1,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3098954.3098971": {
+    "doi": "https://doi.org/10.1145/3098954.3098971",
+    "publication_date": "2017-08-29",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-08-29",
+    "publication_type": "conference",
+    "publication_venue": "ARES '17: International Conference on Availability, Reliability and Security",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3098954.3098971",
+    "summary": "Cet article analyse l'utilisation des environnements d'exécution de confiance (TEEs) par rapport aux modules de plateforme sécurisée (TPMs) pour les dispositifs de télédétection. Les auteurs proposent un protocole de canal sécurisé et de confiance réalisant une attestation distante mutuelle en une seule exécution pour les petits appareils dotés de TEEs, évalué sur des cartes ARM et analysé formellement avec Scyther.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Establishing Mutually Trusted Channels for Remote Sensing Devices with Trusted Execution Environments",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3122785": {
     "doi": "https://doi.org/10.1145/3122785",
     "publication_date": "2017-12-07",
