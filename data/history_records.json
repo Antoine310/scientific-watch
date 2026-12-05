@@ -6289,6 +6289,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3133956.3134038": {
+    "doi": "https://doi.org/10.1145/3133956.3134038",
+    "publication_date": "2017-05-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "conference",
+    "publication_venue": "CCS '17: 2017 ACM SIGSAC Conference on Computer and Communications Security",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1705.07289v2",
+    "summary": "Cette étude analyse les risques de canaux cachés liés à la gestion de la mémoire dans les enclaves SGX d'Intel. Les auteurs identifient 8 vecteurs d'attaque potentiels, allant du TLB aux modules DRAM, et démontrent que les défenses existantes basées sur les attaques par défaut de page sont insuffisantes, révélant un décalage entre la recherche actuelle et les vulnérabilités réelles.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Leaky Cauldron on the Dark Land: Understanding Memory Side-Channel Hazards in SGX",
+    "venue_landmark": "ACM CCS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3133956.3134098": {
     "doi": "https://doi.org/10.1145/3133956.3134098",
     "publication_date": "2017-10-27",
@@ -16680,6 +16700,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Hardening Trusted Execution Environments Against Microarchitectural Side-Channel Attacks: A Constructive Approach"
+  },
+  "title:hardscopethwartingdopwithhardwareassistedruntimescopeenforcement": {
+    "doi": "",
+    "publication_date": "2017-05-29",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1705.10295v2",
+    "summary": "HardScope est une approche matérielle pour l'application des règles de portée à l'exécution (RSE) sur l'architecture RISC-V, visant à contrer les attaques de programmation orientée données (DOP) tout en maintenant un faible surcoût de performance.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "HardScope: Thwarting DOP with Hardware-assisted Run-time Scope Enforcement",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
   },
   "title:hardwarerootoftrustensistemesriscvanalysisandevaluationofopensourceapproaches": {
     "publication_date": "2026-01-01",

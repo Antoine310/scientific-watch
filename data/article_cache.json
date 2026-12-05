@@ -40120,6 +40120,14 @@
       "title": "Dual-Mode PUFs Based on Spin Orbit Torque Devices Enabling Secure Key Switching Between Private and Public Clouds",
       "updated_at": "2026-11-03T08:41:37.870419+00:00"
     },
+    "doi:10.1109/les.2016.2626980": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "HybridVerifier: A Cross-Platform Verification Framework for Instruction Set Simulators",
+      "updated_at": "2026-12-05T12:36:56.606028+00:00"
+    },
     "doi:10.1109/les.2017.2672858": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -55456,6 +55464,14 @@
       "title": "A Digital Twin Framework for Computer Hardware Design and Assembly: A Risk-Prioritized Approach",
       "updated_at": "2026-11-05T23:39:21.053657+00:00"
     },
+    "doi:10.11159/eee17.110": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "A 3-wire SPI Protocol Chip Design with Application-Specific Integrated Circuit (ASIC) and FPGA Verification",
+      "updated_at": "2026-12-05T12:37:06.234846+00:00"
+    },
     "doi:10.1117/1.jei.31.3.033012": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -57087,6 +57103,14 @@
       "status": "imported",
       "title": "May the Fourth Be With You: A Microarchitectural Side Channel Attack on Several Real-World Applications of Curve25519",
       "updated_at": "2026-11-18T02:14:00.596415+00:00"
+    },
+    "doi:10.1145/3133956.3134038": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "Leaky Cauldron on the Dark Land: Understanding Memory Side-Channel Hazards in SGX",
+      "updated_at": "2026-12-05T12:38:27.423660+00:00"
     },
     "doi:10.1145/3133956.3134098": {
       "category": "coeur",
@@ -72479,6 +72503,22 @@
       "status": "rejected",
       "title": "Low Power True Random Number Generator through Ring Oscillator for IoT and Smart Card Applications",
       "updated_at": "2026-11-10T08:16:21.427642+00:00"
+    },
+    "doi:10.2210/pdb5xs4/pdb": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Structure of Coxsackievirus A6 (CVA6) virus A-particle",
+      "updated_at": "2026-12-05T12:36:46.508647+00:00"
+    },
+    "doi:10.2210/pdb5xs5/pdb": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Structure of Coxsackievirus A6 (CVA6) virus procapsid particle",
+      "updated_at": "2026-12-05T12:36:46.550408+00:00"
     },
     "doi:10.2210/pdb5xs7/pdb": {
       "category": "hors_sujet",
@@ -93528,6 +93568,14 @@
       "title": "EIM-TRNG: Obfuscating Deep Neural Network Weights with Encoding-in-Memory True Random Number Generator via RowHammer",
       "updated_at": "2026-11-05T00:50:07.588199+00:00"
     },
+    "title:elasticandsecureenergyforecastingincloudenvironments": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Elastic and Secure Energy Forecasting in Cloud Environments",
+      "updated_at": "2026-12-05T12:38:13.530031+00:00"
+    },
     "title:elephantsdonotforgetdifferentialprivacywithstatecontinuityforprivacybudget": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -94512,6 +94560,14 @@
       "title": "Hardening Trusted Execution Environments Against Microarchitectural Side-Channel Attacks: A Constructive Approach",
       "updated_at": "2026-10-30T17:13:45.362068+00:00"
     },
+    "title:hardscopethwartingdopwithhardwareassistedruntimescopeenforcement": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "HardScope: Thwarting DOP with Hardware-assisted Run-time Scope Enforcement",
+      "updated_at": "2026-12-05T12:37:59.577504+00:00"
+    },
     "title:hardwarebasedstackbufferoverflowattackdetectiononriscvarchitectures": {
       "category": "coeur",
       "decision": "examiner",
@@ -95311,6 +95367,14 @@
       "status": "imported",
       "title": "Leveraging gem5 and Machine Learning for End-to-End Detection of Cache-based Side-Channel Attack Patterns",
       "updated_at": "2026-10-31T08:14:21.666947+00:00"
+    },
+    "title:leveragingintelsgxtocreateanondisclosurecryptographiclibrary": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "Leveraging Intel SGX to Create a Nondisclosure Cryptographic library",
+      "updated_at": "2026-12-05T12:38:13.486710+00:00"
     },
     "title:libtrapstandardcelllibraryhardwaretrojanriskassessmentandprevention": {
       "category": "hors_sujet",
