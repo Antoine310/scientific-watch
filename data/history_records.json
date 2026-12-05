@@ -14464,6 +14464,26 @@
     ],
     "title": "Future-proofing Trusted Execution Environments Against the Emerging Threats of Speculative Execution"
   },
+  "doi:10.8080/1020160175040": {
+    "doi": "https://doi.org/10.8080/1020160175040",
+    "publication_date": "2017-05-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 78,
+    "source": "http://arxiv.org/abs/1705.08279v1",
+    "summary": "Ce papier introduit des contre-mesures contre les attaques par canal auxiliaire dans la mémoire partagée de TrustZone. Il propose une mémoire cache sans contention ou une politique entre le REE et le TEE contre les attaques TruSpy, l'égalisation des délais de chemin de données pour contrer les attaques temporelles, ainsi qu'un contrôle de flux d'information basé sur le modèle de Clark-Wilson implémenté via l'Authentication Tokenization Program (ATP) pour améliorer l'intégrité sur dispositifs mobiles.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Countermeasure against Side-Channel Attack in Shared Memory of TrustZone",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:abstractinterpretationunderspeculativeexecution": {
     "doi": "",
     "publication_date": "2019-04-25",
