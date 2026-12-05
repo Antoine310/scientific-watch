@@ -6155,6 +6155,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3037697.3037739": {
+    "doi": "https://doi.org/10.1145/3037697.3037739",
+    "publication_date": "2017-04-04",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-04-04",
+    "publication_type": "conference",
+    "publication_venue": "ASPLOS '17: Architectural Support for Programming Languages and Operating Systems",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3037697.3037739",
+    "summary": "Cet article présente une méthode de vérification formelle pour valider les mécanismes matériels d'isolation logicielle. En utilisant un langage de description de matériel (HDL) typé pour la sécurité et basé sur l'analyse statique des flux d'information, les auteurs démontrent l'efficacité de leur approche à travers l'implémentation et la vérification d'un prototype multi-cœur de type ARM TrustZone.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Verification of a Practical Hardware Security Architecture Through Static Information Flow Analysis",
+    "venue_landmark": "ASPLOS",
+    "venue_note": "",
+    "venue_priority": 2,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3052973.3052985": {
     "doi": "https://doi.org/10.1145/3052973.3052985",
     "publication_date": "2017-04-02",
