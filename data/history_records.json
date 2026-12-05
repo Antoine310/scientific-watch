@@ -6172,6 +6172,26 @@
     "venue_priority": 1,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3081333.3081349": {
+    "doi": "https://doi.org/10.1145/3081333.3081349",
+    "publication_date": "2017-06-16",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-06-16",
+    "publication_type": "conference",
+    "publication_venue": "MobiSys'17: The 15th Annual International Conference on Mobile Systems, Applications, and Services",
+    "score": 82,
+    "source": "https://doi.org/10.1145/3081333.3081349",
+    "summary": "Cet article présente TrustShadow, un système conçu pour protéger des applications existantes non modifiées contre des systèmes d'exploitation non fiables en exploitant la technologie ARM TrustZone. TrustShadow isole les applications critiques dans un environnement d'exécution sécurisé dans le monde sécurisé, géré par un système d'exécution léger qui relaie et vérifie les services système auprès de l'OS standard du monde normal. Les évaluations sur une carte réelle montrent un surcoût négligeable pour les applications du monde réel.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "TrustShadow: Secure Execution of Unmodified Applications with ARM TrustZone",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3098954.3098971": {
     "doi": "https://doi.org/10.1145/3098954.3098971",
     "publication_date": "2017-08-29",
