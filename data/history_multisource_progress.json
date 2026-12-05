@@ -1,8 +1,8 @@
 {
   "accepted": 619,
   "completed": false,
-  "cursor": "MTQ4OTcwNTM2NDAwMCwxMC4xMDE2JTJGai5jb21wZW52dXJic3lzLjIwMTcuMDIuMDAz",
-  "evaluated": 10976,
+  "cursor": "*",
+  "evaluated": 10995,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1150,13 +1150,15 @@
     "monthly/2017-08/query-24 : résultat tronqué au plafond 12 pages",
     "monthly/2017-07/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2017-07/query-14 : résultat tronqué au plafond 12 pages",
-    "monthly/2017-07/query-15 : résultat tronqué au plafond 12 pages"
+    "monthly/2017-07/query-15 : résultat tronqué au plafond 12 pages",
+    "monthly/2017-07/query-16 : résultat tronqué au plafond 12 pages",
+    "monthly/2017-07/query-18 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2017-07",
   "needs_publish": false,
-  "offset": 280,
-  "pages_done": 16783,
-  "pages_in_query": 7,
+  "offset": 0,
+  "pages_done": 16808,
+  "pages_in_query": 0,
   "pending": [],
   "phase": "monthly",
   "prefilter_review": [
@@ -3561,9 +3563,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5298,
-  "query_index": 16,
-  "secondary": 616,
-  "skipped": 12502,
+  "prefilter_review_overflow": 5302,
+  "query_index": 19,
+  "secondary": 618,
+  "skipped": 12510,
   "version": 1
 }
