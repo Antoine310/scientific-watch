@@ -6212,6 +6212,26 @@
     "venue_priority": 1,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3065913.3065915": {
+    "doi": "https://doi.org/10.1145/3065913.3065915",
+    "publication_date": "2017-04-23",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-04-23",
+    "publication_type": "conference",
+    "publication_venue": "EuroSys '17: Twelfth EuroSys Conference 2017",
+    "score": 90,
+    "source": "https://doi.org/10.1145/3065913.3065915",
+    "summary": "Cet article démontre pour la première fois la vulnérabilité pratique des enclaves Intel SGX face aux attaques temporelles sur le cache. Les auteurs réalisent une attaque par accès et timing sur une implémentation d'AES exécutée au sein d'une enclave SGX. En exploitant la méthode d'élimination de Neve et Seifert ainsi que les compteurs de performance matériels Intel PMC, ils parviennent à extraire la clé secrète en moins de 10 secondes à partir de 480 blocs chiffrés en moyenne. L'attaque est menée avec des privilèges root sur le même hôte, montrant qu'Intel SGX ne parvient pas à contrer ce modèle d'attaquant vis-à-vis des canaux auxiliaires.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Cache Attacks on Intel SGX",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3081333.3081349": {
     "doi": "https://doi.org/10.1145/3081333.3081349",
     "publication_date": "2017-06-16",
