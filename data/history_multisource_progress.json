@@ -1,8 +1,8 @@
 {
   "accepted": 619,
   "completed": false,
-  "cursor": "MTUwMTUzMzQ5NjAwMCwxMC4xMTA5JTJGYXNhcC4yMDE3Ljc5OTUyNjA=",
-  "evaluated": 11003,
+  "cursor": "*",
+  "evaluated": 11006,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1156,14 +1156,599 @@
     "monthly/2017-07/query-19 : résultat tronqué au plafond 12 pages",
     "monthly/2017-07/query-20 : résultat tronqué au plafond 12 pages",
     "monthly/2017-07/query-21 : résultat tronqué au plafond 12 pages",
-    "monthly/2017-07/query-22 : résultat tronqué au plafond 12 pages"
+    "monthly/2017-07/query-22 : résultat tronqué au plafond 12 pages",
+    "monthly/2017-07/query-24 : résultat tronqué au plafond 12 pages"
   ],
-  "month": "2017-07",
+  "month": "2017-06",
   "needs_publish": false,
-  "offset": 80,
-  "pages_done": 16858,
-  "pages_in_query": 2,
-  "pending": [],
+  "offset": 0,
+  "pages_done": 16876,
+  "pages_in_query": 0,
+  "pending": [
+    {
+      "paper": {
+        "abstract_inverted_index": {
+          "(CRPs)": [
+            34
+          ],
+          "(ES)": [
+            186
+          ],
+          "(PUFs),": [
+            3
+          ],
+          "A": [
+            134
+          ],
+          "APUFs": [
+            48
+          ],
+          "Arbiter": [
+            24
+          ],
+          "As": [
+            171
+          ],
+          "CRP": [
+            97
+          ],
+          "CRPs": [
+            92
+          ],
+          "Evaluation": [
+            184
+          ],
+          "However,": [
+            40
+          ],
+          "In": [
+            69
+          ],
+          "OB-PUF": [
+            175
+          ],
+          "OB-PUF's": [
+            204
+          ],
+          "OB-PUF,": [
+            84
+          ],
+          "One": [
+            16
+          ],
+          "PUF": [
+            25,
+            80,
+            91
+          ],
+          "PUF-oriented": [
+            55
+          ],
+          "Physical": [
+            0
+          ],
+          "Strategy": [
+            185
+          ],
+          "The": [
+            104,
+            203
+          ],
+          "a": [
+            74,
+            96,
+            120,
+            172,
+            201
+          ],
+          "act": [
+            156
+          ],
+          "adversary": [
+            123
+          ],
+          "also": [
+            155,
+            210
+          ],
+          "and": [
+            36,
+            110,
+            132,
+            141,
+            168,
+            196,
+            206
+          ],
+          "application---lightweight": [
+            56
+          ],
+          "are": [
+            50,
+            150,
+            161,
+            209
+          ],
+          "around": [
+            167
+          ],
+          "as": [
+            4,
+            83,
+            157
+          ],
+          "attacks": [
+            43,
+            189
+          ],
+          "attributing": [
+            26
+          ],
+          "authentication": [
+            94,
+            166,
+            216
+          ],
+          "authentication---without": [
+            57
+          ],
+          "based": [
+            23,
+            65,
+            187
+          ],
+          "between": [
+            114,
+            130,
+            194
+          ],
+          "bit": [
+            135
+          ],
+          "building": [
+            42,
+            122
+          ],
+          "but": [
+            154
+          ],
+          "by": [
+            106,
+            214
+          ],
+          "capability": [
+            217
+          ],
+          "capable": [
+            117
+          ],
+          "challenge": [
+            31,
+            195
+          ],
+          "challenge-response": [
+            115
+          ],
+          "challenges": [
+            131
+          ],
+          "coined": [
+            82
+          ],
+          "compact": [
+            38
+          ],
+          "consequence,": [
+            173
+          ],
+          "construction,": [
+            81
+          ],
+          "cryptographic": [
+            67
+          ],
+          "demand,": [
+            144
+          ],
+          "demonstrates": [
+            176
+          ],
+          "digital": [
+            63
+          ],
+          "direct": [
+            192
+          ],
+          "discarded.": [
+            170
+          ],
+          "distorts": [
+            111
+          ],
+          "elementary": [
+            90
+          ],
+          "employed": [
+            52,
+            163
+          ],
+          "enabled": [
+            93
+          ],
+          "endowed": [
+            79
+          ],
+          "evaluations.": [
+            218
+          ],
+          "even": [
+            199
+          ],
+          "exact": [
+            128
+          ],
+          "exploit": [
+            8
+          ],
+          "extract": [
+            12
+          ],
+          "followed": [
+            213
+          ],
+          "for": [
+            53
+          ],
+          "formal": [
+            215
+          ],
+          "functions": [
+            2
+          ],
+          "further,": [
+            136
+          ],
+          "hardware": [
+            5,
+            13
+          ],
+          "hidden": [
+            140
+          ],
+          "in": [
+            145
+          ],
+          "instance-specific": [
+            14
+          ],
+          "investigate": [
+            73
+          ],
+          "invisible": [
+            153
+          ],
+          "is": [
+            21,
+            98,
+            139,
+            198
+          ],
+          "its": [
+            37
+          ],
+          "know": [
+            126
+          ],
+          "large": [
+            28
+          ],
+          "latent": [
+            76
+          ],
+          "maintain": [
+            86
+          ],
+          "manufacturing": [
+            9
+          ],
+          "metrics": [
+            208
+          ],
+          "model": [
+            121
+          ],
+          "modeling": [
+            41,
+            188
+          ],
+          "more": [
+            101
+          ],
+          "most": [
+            18,
+            45
+          ],
+          "must.": [
+            202
+          ],
+          "needing": [
+            124
+          ],
+          "never": [
+            99
+          ],
+          "not": [
+            151,
+            200
+          ],
+          "number": [
+            29
+          ],
+          "obfuscation": [
+            77,
+            138
+          ],
+          "obfuscation---determined": [
+            105
+          ],
+          "of": [
+            17,
+            30,
+            47,
+            89,
+            118
+          ],
+          "on": [
+            59,
+            143
+          ],
+          "once": [
+            164
+          ],
+          "once.": [
+            103
+          ],
+          "one-time": [
+            158
+          ],
+          "only": [
+            152,
+            162
+          ],
+          "other": [
+            146
+          ],
+          "pads": [
+            159
+          ],
+          "pairs": [
+            33,
+            116
+          ],
+          "paper,": [
+            71
+          ],
+          "patterns": [
+            149
+          ],
+          "patterns---conceals": [
+            109
+          ],
+          "per": [
+            165
+          ],
+          "popular": [
+            19
+          ],
+          "powerful": [
+            183
+          ],
+          "primitives,": [
+            7
+          ],
+          "protocols.": [
+            68
+          ],
+          "random": [
+            108
+          ],
+          "randomness": [
+            10
+          ],
+          "realization.": [
+            39
+          ],
+          "recent": [
+            181
+          ],
+          "reconfigurable": [
+            75
+          ],
+          "reconfigured": [
+            142
+          ],
+          "relationship": [
+            113,
+            129,
+            193
+          ],
+          "reliability": [
+            207
+          ],
+          "reliance": [
+            58
+          ],
+          "resistance": [
+            178
+          ],
+          "response": [
+            32,
+            197
+          ],
+          "responses.": [
+            133
+          ],
+          "revealed": [
+            182
+          ],
+          "said": [
+            107
+          ],
+          "secrets": [
+            64
+          ],
+          "secrets.": [
+            15
+          ],
+          "securely": [
+            61
+          ],
+          "security": [
+            6,
+            88
+          ],
+          "significant": [
+            177
+          ],
+          "standard": [
+            66
+          ],
+          "stored": [
+            62
+          ],
+          "strong": [
+            54
+          ],
+          "structures": [
+            20
+          ],
+          "studied": [
+            212
+          ],
+          "systematically": [
+            211
+          ],
+          "technique": [
+            78
+          ],
+          "than": [
+            102
+          ],
+          "that": [
+            49,
+            160
+          ],
+          "the": [
+            60,
+            87,
+            112,
+            127,
+            137,
+            148,
+            174,
+            180,
+            191
+          ],
+          "then": [
+            169
+          ],
+          "this": [
+            70
+          ],
+          "threaten": [
+            44
+          ],
+          "thwarting": [
+            119
+          ],
+          "time-delay": [
+            22
+          ],
+          "to": [
+            11,
+            27,
+            85,
+            125,
+            179
+          ],
+          "unclonable": [
+            1
+          ],
+          "uniqueness": [
+            205
+          ],
+          "used": [
+            100
+          ],
+          "usually": [
+            51
+          ],
+          "variants": [
+            46
+          ],
+          "we": [
+            72
+          ],
+          "where": [
+            95,
+            190
+          ],
+          "words,": [
+            147
+          ],
+          "yielded": [
+            35
+          ]
+        },
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Yansong Gao"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Said F. Al-Sarawi"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Derek Abbott"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Ahmad-Reza Sadeghi"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Damith C. Ranasinghe"
+            }
+          }
+        ],
+        "doi": "",
+        "id": "http://arxiv.org/abs/1706.06232v1",
+        "primary_location": {
+          "landing_page_url": "http://arxiv.org/abs/1706.06232v1"
+        },
+        "publication_date": "2017-06-20",
+        "publication_type": "prepublication",
+        "publication_venue": "",
+        "title": "Modeling Attack Resilient Reconfigurable Latent Obfuscation Technique for PUF based Lightweight Authentication",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "arXiv"
+      },
+      "sources": [
+        "arXiv"
+      ],
+      "themes": [
+        "T01 — Root of Trust & Secure Boot"
+      ]
+    }
+  ],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3567,9 +4152,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5309,
-  "query_index": 23,
+  "prefilter_review_overflow": 5312,
+  "query_index": 1,
   "secondary": 618,
-  "skipped": 12529,
+  "skipped": 12546,
   "version": 1
 }
