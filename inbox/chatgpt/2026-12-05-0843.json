@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "PULSAR-V: I/O-Aware Post-Update Attestation for RISC-V",
+      "url": "https://arxiv.org/abs/2611.24135",
+      "publication_date": "2026-11-18",
+      "score": 91,
+      "summary": "Niccolò Lentini, Stefano Di Carlo et Alessandro Savino proposent de lier l'attestation après mise à jour aux permissions effectives et à leur immutabilité côté CPU et DMA. Le prototype CV32E40S sur ZCU102 mémorise matériellement la politique I/O au moment de la validation de l'image. Les auteurs rapportent 436 LUT supplémentaires pour le mécanisme de protection et 43 100 cycles de collecte de preuves, soit un coût 41 fois inférieur au recalcul du hachage de 16 Kio. Intérêt : réutiliser une mesure cryptographique uniquement lorsque la continuité de la protection mémoire est attestée, et couvrir les accès des maîtres externes à une RoT. Prépublication ; ne démontre pas l'isolation temporelle ni l'accélération du lancement Keystone sur CVA6.",
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ]
+}
