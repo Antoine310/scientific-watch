@@ -6366,6 +6366,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3140607.3050767": {
+    "doi": "https://doi.org/10.1145/3140607.3050767",
+    "publication_date": "2017-04-08",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2017-04-08",
+    "publication_type": "revue",
+    "publication_venue": "ACM SIGPLAN Notices",
+    "score": 75,
+    "source": "https://doi.org/10.1145/3140607.3050767",
+    "summary": "Ce papier propose HA-VMSI, une approche matérielle légère d'isolation de machines virtuelles (VM) pour l'architecture ARM, visant à protéger la mémoire des VM invitées contre un hyperviseur compromis. La solution s'appuie sur le monde sécurisé ARM TrustZone en y intégrant un moniteur de sécurité minimaliste (TCB) qui contrôle et valide les modifications des tables de pages de niveau 2 (Stage-2) effectuées par l'hyperviseur.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "HA-VMSI",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3140659.3080222": {
     "doi": "https://doi.org/10.1145/3140659.3080222",
     "publication_date": "2017-06-24",
