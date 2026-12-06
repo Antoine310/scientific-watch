@@ -6138,6 +6138,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3007788.3007794": {
+    "doi": "https://doi.org/10.1145/3007788.3007794",
+    "publication_date": "2016-12-12",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2016-12-12",
+    "publication_type": "conference",
+    "publication_venue": "Middleware '16: 17th International Middleware Conference",
+    "score": 88,
+    "source": "https://doi.org/10.1145/3007788.3007794",
+    "summary": "Ce travail réexamine le mécanisme de préemption différée (DP) pour empêcher les attaques par fuite d'information et de synchronisation ciblant les enclaves sécurisées (comme Intel SGX), en proposant une implémentation logicielle pour hyperviseurs et une extension matérielle, ainsi qu'une analyse statique associée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Avoiding Leakage and Synchronization Attacks through Enclave-Side Preemption Control",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1145/3020078.3021802": {
     "doi": "https://doi.org/10.1145/3020078.3021802",
     "publication_date": "2017-02-02",
