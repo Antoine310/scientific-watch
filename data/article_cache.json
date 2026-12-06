@@ -15592,6 +15592,14 @@
       "title": "A microfluidic cell chip for virus isolation via rapid screening for permissive cells",
       "updated_at": "2026-11-16T17:37:56.842220+00:00"
     },
+    "doi:10.1016/j.vlsi.2016.06.008": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "A hardened network-on-chip design using runtime hardware Trojan mitigation methods",
+      "updated_at": "2026-12-06T12:38:41.014848+00:00"
+    },
     "doi:10.1016/j.vlsi.2016.08.007": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -16879,6 +16887,14 @@
       "status": "rejected",
       "title": "High‐Throughput Area‐Efficient Processor for Cryptography",
       "updated_at": "2026-12-05T17:37:19.086905+00:00"
+    },
+    "doi:10.1049/el.2016.3982": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Highly optimised reconfigurable hardware architecture of 64 bit block ciphers MISTY1 and KASUMI",
+      "updated_at": "2026-12-06T12:39:21.409550+00:00"
     },
     "doi:10.1049/el.2017.1460": {
       "category": "hors_sujet",
@@ -51856,6 +51872,14 @@
       "title": "Physical Design Obfuscation of Hardware: A Comprehensive Investigation of Device- and Logic-Level Techniques",
       "updated_at": "2026-11-27T00:36:39.971086+00:00"
     },
+    "doi:10.1109/tifs.2016.2603974": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "An Efficient Elliptic Curve Cryptography Signature Server With GPU Acceleration",
+      "updated_at": "2026-12-06T12:38:51.008460+00:00"
+    },
     "doi:10.1109/tifs.2016.2612638": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -57832,6 +57856,14 @@
       "title": "C-FLAT: Control-Flow Attestation for Embedded Systems Software",
       "updated_at": "2026-11-20T02:13:37.338565+00:00"
     },
+    "doi:10.1145/2988336.2988346": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 49,
+      "status": "rejected",
+      "title": "Secure Content-Based Routing Using Intel Software Guard Extensions",
+      "updated_at": "2026-12-06T12:37:06.991505+00:00"
+    },
     "doi:10.1145/3007788.3007790": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -57887,6 +57919,14 @@
       "status": "imported",
       "title": "Cache Timing Attacks from The SoCFPGA Coherency Port (Abstract Only)",
       "updated_at": "2026-11-19T11:13:40.037387+00:00"
+    },
+    "doi:10.1145/3029806.3029822": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "SGXIO: Generic Trusted I/O Path for Intel SGX",
+      "updated_at": "2026-12-06T12:37:16.719646+00:00"
     },
     "doi:10.1145/3037697.3037724": {
       "category": "secondaire",
@@ -83640,6 +83680,22 @@
       "title": "Design of Cluster Supply Chain Network Security Monitoring System Based on System Dynamics Simulation",
       "updated_at": "2026-11-02T13:48:02.123701+00:00"
     },
+    "doi:10.4018/ijisp.2017010102": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "A New Meta-Heuristics for Intrusion Detection System Inspired from the Protection System of Social Bees",
+      "updated_at": "2026-12-06T12:39:11.904746+00:00"
+    },
+    "doi:10.4018/ijisp.2017010104": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "A TPM-based Secure Multi-Cloud Storage Architecture grounded on Erasure Codes",
+      "updated_at": "2026-12-06T12:39:11.959701+00:00"
+    },
     "doi:10.4018/ijisp.2017100101": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -99000,6 +99056,14 @@
       "title": "Rollbaccine : Herd Immunity against Storage Rollback Attacks in TEEs [Technical Report]",
       "updated_at": "2026-11-06T03:36:31.813263+00:00"
     },
+    "title:rollbackandforkingdetectionfortrustedexecutionenvironmentsusinglightweightcollectivememory": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 49,
+      "status": "rejected",
+      "title": "Rollback and Forking Detection for Trusted Execution Environments using Lightweight Collective Memory",
+      "updated_at": "2026-12-06T12:37:06.937431+00:00"
+    },
     "title:rorqualspeedingupnarwhalwithtees": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -99527,6 +99591,14 @@
       "status": "imported",
       "title": "Security Analysis Framework of Transient Execution Attacks on Out-of-Order Processors",
       "updated_at": "2026-11-23T09:14:08.882554+00:00"
+    },
+    "title:securityanalysisofcachereplacementpolicies": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "Security Analysis of Cache Replacement Policies",
+      "updated_at": "2026-12-06T12:37:54.812817+00:00"
     },
     "title:securityanalysisofdeepneuralnetworksoperatinginthepresenceofcachesidechannelattacks": {
       "category": "coeur",
