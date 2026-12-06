@@ -17321,6 +17321,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:malwareguardextensionusingsgxtoconcealcacheattacks": {
+    "doi": "",
+    "publication_date": "2017-02-28",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1702.08719v3",
+    "summary": "Cet article démontre la faisabilité d'attaques par canal auxiliaire de type cache (Prime+Probe) menées depuis une enclave Intel SGX malveillante ciblant une autre enclave co-localisée, en contournant les restrictions matérielles (absence de timers, de grandes pages, d'adresses physiques et de mémoire partagée). L'attaque permet d'extraire la clé privée RSA complète à partir de plusieurs traces en quelques minutes.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Malware Guard Extension: Using SGX to Conceal Cache Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:meltdown": {
     "doi": "",
     "publication_date": "2018-01-03",
@@ -19108,6 +19128,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Software-based Microarchitectural Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:softwaregrandexposuresgxcacheattacksarepractical": {
+    "doi": "",
+    "publication_date": "2017-02-24",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1702.07521v1",
+    "summary": "Cet article démontre la criticité et la faisabilité des attaques par canal cache contre les enclaves Intel SGX. Les auteurs proposent de nouvelles techniques d'attaque sans interruption de l'exécution pour contourner les défenses existantes, et illustrent leur efficacité par l'extraction d'une clé RSA-2048 et la détection de séquences génomiques.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Software Grand Exposure: SGX Cache Attacks Are Practical",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,

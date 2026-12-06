@@ -11024,6 +11024,14 @@
       "title": "Structural integrity assessment of plates containing embedded cracks - Part II: Developing guidance on using the limit load solutions",
       "updated_at": "2026-11-19T04:36:51.452916+00:00"
     },
+    "doi:10.1016/j.ijrobp.2016.12.005": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 0,
+      "status": "rejected",
+      "title": "Real-Time Verification of a High-Dose-Rate Iridium 192 Source Position Using a Modified C-Arm Fluoroscope",
+      "updated_at": "2026-12-06T06:36:32.688186+00:00"
+    },
     "doi:10.1016/j.inffus.2021.01.003": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -51703,6 +51711,14 @@
       "status": "rejected",
       "title": "Physical Design Obfuscation of Hardware: A Comprehensive Investigation of Device- and Logic-Level Techniques",
       "updated_at": "2026-11-27T00:36:39.971086+00:00"
+    },
+    "doi:10.1109/tifs.2016.2612638": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Exploration of Benes Network in Cryptographic Processors: A Random Infection Countermeasure for Block Ciphers Against Fault Attacks",
+      "updated_at": "2026-12-06T06:39:02.337887+00:00"
     },
     "doi:10.1109/tifs.2017.2658544": {
       "category": "secondaire_technique",
@@ -96776,6 +96792,14 @@
       "title": "Malware Detection at the Microarchitecture Level using Machine Learning Techniques",
       "updated_at": "2026-11-25T01:39:36.336490+00:00"
     },
+    "title:malwareguardextensionusingsgxtoconcealcacheattacks": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "Malware Guard Extension: Using SGX to Conceal Cache Attacks",
+      "updated_at": "2026-12-06T06:37:59.462321+00:00"
+    },
     "title:marvelmultiagentrtlvulnerabilityextractionusinglargelanguagemodels": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -99704,6 +99728,14 @@
       "title": "Software-based security approach for networked embedded devices",
       "updated_at": "2026-11-14T14:37:38.195663+00:00"
     },
+    "title:softwaregrandexposuresgxcacheattacksarepractical": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "Software Grand Exposure: SGX Cache Attacks Are Practical",
+      "updated_at": "2026-12-06T06:37:49.499799+00:00"
+    },
     "title:softwarerootoftrustforagnssreceiver": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -101087,6 +101119,14 @@
       "status": "rejected",
       "title": "TrojanWhisper: Evaluating Pre-trained LLMs to Detect and Localize Hardware Trojans",
       "updated_at": "2026-11-07T15:36:57.818997+00:00"
+    },
+    "title:trusdnbootstrappingtrustincloudnetworkinfrastructure": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 65,
+      "status": "rejected",
+      "title": "TruSDN: Bootstrapping Trust in Cloud Network Infrastructure",
+      "updated_at": "2026-12-06T06:37:36.789561+00:00"
     },
     "title:trustbutvalidatetheinstrumentauditingaigeneratedrtlverificationplansonauthoredsecurityregressionproxies": {
       "category": "secondaire",
