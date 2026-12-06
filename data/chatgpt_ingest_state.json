@@ -8,7 +8,8 @@
     "inbox/chatgpt/2026-12-02-0912.json": "2026-12-02T08:13:10.169627+00:00",
     "inbox/chatgpt/2026-12-03-0838.json": "2026-12-03T07:39:24.160596+00:00",
     "inbox/chatgpt/2026-12-04-0845.json": "2026-12-04T07:46:39.385611+00:00",
-    "inbox/chatgpt/2026-12-05-0843.json": "2026-12-05T07:43:50.347115+00:00"
+    "inbox/chatgpt/2026-12-05-0843.json": "2026-12-05T07:43:50.347115+00:00",
+    "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -128,6 +129,22 @@
       "title": "Composable Cachelets: Protecting Enclaves from Cache Side-Channel Attacks",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "title:diceaformallyverifiedimplementationofdicemeasuredboot": {
+      "added_at": "2026-12-06",
+      "publication_date": "2021-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2021-08",
+      "publication_type": "conference",
+      "publication_venue": "30th USENIX Security Symposium",
+      "score": 95,
+      "source": "https://www.usenix.org/conference/usenixsecurity21/presentation/tao",
+      "summary": "Tao, Rastogi, Gupta, Vaswani et Thakur formalisent et vérifient les composants portables du démarrage mesuré DICE, notamment la dérivation des identités et la génération de certificats. Leur implémentation évite les branches et accès mémoire dépendants des secrets dans le modèle considéré et présente un coût de démarrage comparable à une implémentation non vérifiée sur STM32H753ZI. Intérêt : spécifier les garanties de la chaîne de confiance OpenTitan/CVA6 et distinguer les preuves logicielles des garanties microarchitecturales ; la spéculation est hors modèle.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "DICE*: A Formally Verified Implementation of DICE Measured Boot",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "title:donkydomainkeysefficientinprocessisolationforriscvandx86": {
       "added_at": "2026-11-25",
       "publication_date": "2020-08-01",
@@ -208,6 +225,22 @@
       "title": "On Bridging the Gap between Control Flow Integrity and Attestation Schemes",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "title:pististrustedcomputingarchitectureforlowendembeddedsystems": {
+      "added_at": "2026-12-06",
+      "publication_date": "2022-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2022-08",
+      "publication_type": "conference",
+      "publication_venue": "31st USENIX Security Symposium",
+      "score": 68,
+      "source": "https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi",
+      "summary": "Grisafi, Ammar, Roveri et Crispo proposent une architecture logicielle vérifiée pour isolation mémoire, attestation et mise à jour sécurisée, compatible avec interruptions et DMA, évaluée sur MSP430. Intérêt : référence comparative pour les garanties de protection mémoire et le coût d'une RoT logicielle face à une solution matérielle ; ne traite pas directement les caches CVA6.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "PISTIS: Trusted Computing Architecture for Low-end Embedded Systems",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "title:probedetectmitigatepdmenablingcloudtenantstoselfdefendagainstmicroarchitecturalattacks": {
       "added_at": "2026-12-01",
       "publication_date": "2026-08-01",
@@ -271,6 +304,22 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "Sanctum: Minimal Hardware Extensions for Strong Software Isolation",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:sancuslowcosttrustworthyextensiblenetworkeddeviceswithazerosoftwaretrustedcomputingbase": {
+      "added_at": "2026-12-06",
+      "publication_date": "2013-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2013-08",
+      "publication_type": "conference",
+      "publication_venue": "22nd USENIX Security Symposium",
+      "score": 78,
+      "source": "https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/noorman",
+      "summary": "Noorman et al. proposent une architecture d'isolation et d'attestation de modules logiciels dont la base de confiance est matérielle. Un prototype FPGA étend MSP430 avec des contrôles mémoire et des fonctions cryptographiques. Intérêt : comparer le placement des mécanismes de mesure et de contrôle d'accès avec une RoT couplée à CVA6 ; la plateforme ne démontre pas une isolation temporelle sur CVA6.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Sancus: Low-cost Trustworthy Extensible Networked Devices with a Zero-software Trusted Computing Base",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:scalablememoryprotectioninthepenglaienclave": {

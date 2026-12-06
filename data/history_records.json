@@ -16049,6 +16049,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:diceaformallyverifiedimplementationofdicemeasuredboot": {
+    "publication_date": "2021-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2021-08",
+    "publication_type": "conference",
+    "publication_venue": "30th USENIX Security Symposium",
+    "score": 95,
+    "source": "https://www.usenix.org/conference/usenixsecurity21/presentation/tao",
+    "summary": "Tao, Rastogi, Gupta, Vaswani et Thakur formalisent et vérifient les composants portables du démarrage mesuré DICE, notamment la dérivation des identités et la génération de certificats. Leur implémentation évite les branches et accès mémoire dépendants des secrets dans le modèle considéré et présente un coût de démarrage comparable à une implémentation non vérifiée sur STM32H753ZI. Intérêt : spécifier les garanties de la chaîne de confiance OpenTitan/CVA6 et distinguer les preuves logicielles des garanties microarchitecturales ; la spéculation est hors modèle.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "DICE*: A Formally Verified Implementation of DICE Measured Boot",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:didwelearnfromllcsidechannelattacksacacheleakagedetectiontoolforcryptolibraries": {
     "doi": "",
     "publication_date": "2017-09-05",
@@ -18596,6 +18611,21 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "Sanctum: Minimal Hardware Extensions for Strong Software Isolation",
+    "venue_provenance": "Vérification ChatGPT"
+  },
+  "title:sancuslowcosttrustworthyextensiblenetworkeddeviceswithazerosoftwaretrustedcomputingbase": {
+    "publication_date": "2013-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2013-08",
+    "publication_type": "conference",
+    "publication_venue": "22nd USENIX Security Symposium",
+    "score": 78,
+    "source": "https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/noorman",
+    "summary": "Noorman et al. proposent une architecture d'isolation et d'attestation de modules logiciels dont la base de confiance est matérielle. Un prototype FPGA étend MSP430 avec des contrôles mémoire et des fonctions cryptographiques. Intérêt : comparer le placement des mécanismes de mesure et de contrôle d'accès avec une RoT couplée à CVA6 ; la plateforme ne démontre pas une isolation temporelle sur CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Sancus: Low-cost Trustworthy Extensible Networked Devices with a Zero-software Trusted Computing Base",
     "venue_provenance": "Vérification ChatGPT"
   },
   "title:scalableattestationofvirtualizedexecutionenvironmentsinhybridandmulticloud": {

@@ -10012,6 +10012,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:pististrustedcomputingarchitectureforlowendembeddedsystems": {
+    "publication_date": "2022-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2022-08",
+    "publication_type": "conference",
+    "publication_venue": "31st USENIX Security Symposium",
+    "score": 68,
+    "source": "https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi",
+    "summary": "Grisafi, Ammar, Roveri et Crispo proposent une architecture logicielle vérifiée pour isolation mémoire, attestation et mise à jour sécurisée, compatible avec interruptions et DMA, évaluée sur MSP430. Intérêt : référence comparative pour les garanties de protection mémoire et le coût d'une RoT logicielle face à une solution matérielle ; ne traite pas directement les caches CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "PISTIS: Trusted Computing Architecture for Low-end Embedded Systems",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:poisoncapefficienthierarchicaltemporalsafetyforcheri": {
     "publication_date": "2026-05-13",
     "publication_date_note": "",
