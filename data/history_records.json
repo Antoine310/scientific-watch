@@ -15396,6 +15396,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "title:cachezoomhowsgxamplifiesthepowerofcacheattacks": {
+    "doi": "",
+    "publication_date": "2017-03-20",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 88,
+    "source": "http://arxiv.org/abs/1703.06986v2",
+    "summary": "CacheZoom est une attaque par canal auxiliaire sur le cache démontrant que l'environnement d'exécution de confiance Intel SGX n'isole pas suffisamment les données des enclaves. L'outil permet de suivre les accès mémoire avec une haute précision spatiale et temporelle, récupérant des clés AES en un nombre minimal de mesures, même sur des implémentations jugées résistantes.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "CacheZoom: How SGX Amplifies The Power of Cache Attacks",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:capstoneacapabilitybasedfoundationfortrustlesssecurememoryaccessextendedversion": {
     "doi": "",
     "publication_date": "2023-02-27",
@@ -16903,6 +16923,26 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Hot Pixels: Frequency, Power, and Temperature Attacks on GPUs and ARM SoCs",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:hydrahybriddesignforremoteattestationusingaformallyverifiedmicrokernel": {
+    "doi": "",
+    "publication_date": "2017-03-08",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1703.02688v2",
+    "summary": "Ce papier présente HYDRA, la première conception d'attestation à distance (RA) hybride s'appuyant sur un micro-noyau formellement vérifié, en l'occurrence seL4, pour assurer l'isolation mémoire et le contrôle d'accès. Évitant de lourdes modifications matérielles, HYDRA est évalué sur deux plateformes et démontre la capacité d'attester 10 Mo de mémoire en moins de 500 ms grâce à un code d'authentification de message basé sur Speck.",
+    "themes": [
+      "T01 — Root of Trust & Secure Boot"
+    ],
+    "title": "HYDRA: HYbrid Design for Remote Attestation (Using a Formally Verified Microkernel)",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
