@@ -15160,6 +15160,26 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:autolockwhycacheattacksonarmareharderthanyouthink": {
+    "doi": "",
+    "publication_date": "2017-03-28",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1703.09763v1",
+    "summary": "Cette publication examine la complexité des attaques par canal auxiliaire sur les caches des processeurs ARM, en mettant en lumière le mécanisme interne AutoLock présent dans les niveaux de cache inclusifs. Ce mécanisme non documenté perturbe les attaques de type Evict+Time, Prime+Probe et Evict+Reload, montrant que la sécurité d'ARM face à ces menaces est plus robuste que ne le laissait supposer la littérature précédente.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "AutoLock: Why Cache Attacks on ARM Are Harder Than You Think",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:automateddetectionexploitationandeliminationofdoublefetchbugsusingmoderncpufeatures": {
     "doi": "",
     "publication_date": "2017-11-03",
@@ -17819,6 +17839,27 @@
       "T06 — Microarchitectural Side Channels"
     ],
     "title": "Oreo: Protecting ASLR Against Microarchitectural Attacks (Extended Version)",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
+  "title:ozoneefficientexecutionwithzerotimingleakageformodernmicroarchitectures": {
+    "doi": "",
+    "publication_date": "2017-03-10",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1703.07706v1",
+    "summary": "Cet article présente Ozone, une ressource d'exécution matérielle visant à éliminer totalement les fuites temporelles sur les microarchitectures modernes. Les auteurs démontrent que les techniques actuelles d'atténuation restent vulnérables et proposent Ozone, qui utilise un thread matériel spécial avec un accès exclusif aux ressources d'un cœur pour un nombre de cycles fixe et ininterrompu, associé à une mémoire scratchpad non mise en cache et à un état microarchitectural initial fixe.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels",
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Ozone: Efficient Execution with Zero Timing Leakage for Modern Microarchitectures",
     "venue_landmark": "",
     "venue_note": "",
     "venue_priority": 0,
