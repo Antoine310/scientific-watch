@@ -1,8 +1,8 @@
 {
   "accepted": 638,
   "completed": false,
-  "cursor": "MTQ3MTg4NTA1MTAwMCwxMC4xMDE2JTJGai5hdG1vc2Vudi4yMDE2LjA4LjAzNA==",
-  "evaluated": 11341,
+  "cursor": "MTQ5MjEzNjM5OTAwMCwxMC43NDcxJTJGaWtlZWUuMjAxNi4yMC40LjM1MQ==",
+  "evaluated": 11366,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1221,14 +1221,60 @@
     "monthly/2017-01/query-24 : résultat tronqué au plafond 12 pages",
     "monthly/2016-12/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2016-12/query-14 : résultat tronqué au plafond 12 pages",
-    "monthly/2016-12/query-15 : résultat tronqué au plafond 12 pages"
+    "monthly/2016-12/query-15 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-12/query-16 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2016-12",
   "needs_publish": false,
-  "offset": 440,
-  "pages_done": 17806,
-  "pages_in_query": 11,
-  "pending": [],
+  "offset": 200,
+  "pages_done": 17812,
+  "pages_in_query": 5,
+  "pending": [
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Sang-Hyeong Lee"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Dong-Hyun Kim"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Hae-Yeoun Lee"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.5370/kiee.2016.65.12.2232",
+        "id": "https://doi.org/10.5370/kiee.2016.65.12.2232",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.5370/kiee.2016.65.12.2232"
+        },
+        "publication_date": "2016-12-01",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2016-12-01",
+        "publication_type": "revue",
+        "publication_venue": "The Transactions of The Korean Institute of Electrical Engineers",
+        "title": "Smart IoT Hardware Control System using Secure Mobile Messenger",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3632,9 +3678,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5520,
-  "query_index": 16,
+  "prefilter_review_overflow": 5521,
+  "query_index": 17,
   "secondary": 630,
-  "skipped": 12940,
+  "skipped": 12948,
   "version": 1
 }
