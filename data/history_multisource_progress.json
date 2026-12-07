@@ -1,8 +1,8 @@
 {
   "accepted": 640,
   "completed": false,
-  "cursor": "MTQ3MDk5MjA3ODAwMCwxMC4xMDAyJTJGcHJvLjMwMTE=",
-  "evaluated": 11460,
+  "cursor": "MTQ3NTQ5NzgzMjAwMCwxMC40MDE4JTJGaWplaG1jLjIwMTYxMDAxMDI=",
+  "evaluated": 11466,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1242,13 +1242,15 @@
     "monthly/2016-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2016-10/query-14 : résultat tronqué au plafond 12 pages",
     "monthly/2016-10/query-15 : résultat tronqué au plafond 12 pages",
-    "monthly/2016-10/query-16 : résultat tronqué au plafond 12 pages"
+    "monthly/2016-10/query-16 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-10/query-18 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-10/query-19 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2016-10",
   "needs_publish": false,
-  "offset": 280,
-  "pages_done": 18112,
-  "pages_in_query": 7,
+  "offset": 320,
+  "pages_done": 18137,
+  "pages_in_query": 8,
   "pending": [],
   "phase": "monthly",
   "prefilter_review": [
@@ -3654,8 +3656,8 @@
     }
   ],
   "prefilter_review_overflow": 5557,
-  "query_index": 18,
+  "query_index": 20,
   "secondary": 631,
-  "skipped": 13084,
+  "skipped": 13087,
   "version": 1
 }
