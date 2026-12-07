@@ -9,7 +9,8 @@
     "inbox/chatgpt/2026-12-03-0838.json": "2026-12-03T07:39:24.160596+00:00",
     "inbox/chatgpt/2026-12-04-0845.json": "2026-12-04T07:46:39.385611+00:00",
     "inbox/chatgpt/2026-12-05-0843.json": "2026-12-05T07:43:50.347115+00:00",
-    "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00"
+    "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00",
+    "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -28,6 +29,40 @@
         "T04 — Runtime Attestation"
       ],
       "title": "Architectural support for attestation: Custom ISA extensions for secure IoT devices",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/les.2026.3726619": {
+      "added_at": "2026-12-07",
+      "doi": "https://doi.org/10.1109/LES.2026.3726619",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2026",
+      "publication_type": "journal",
+      "publication_venue": "IEEE Embedded Systems Letters",
+      "score": 89,
+      "source": "https://doi.org/10.1109/LES.2026.3726619",
+      "summary": "Mahreen Khan, Gaétan Bois-Baumann, Maria Mushtaq, Renaud Pacalet et Ludovic Apvrille évaluent des attaques microarchitecturales sur le T-Head C910 malgré la restriction du compteur rdcycle. Ils rapportent jusqu'à 93 % de réussite moyenne avec des sources temporelles alternatives dans les configurations étudiées et examinent des contre-mesures ainsi que des indicateurs de défauts de cache. Intérêt : évaluer la robustesse de l'obfuscation temporelle et des restrictions de compteurs sur CVA6, sans extrapoler directement les résultats du C910. Article accepté, sous presse selon le portail institutionnel.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "RISC‐V Microarchitectural Attacks: No Timer, No Problem?",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/sp63933.2026.00192": {
+      "added_at": "2026-12-07",
+      "doi": "https://doi.org/10.1109/SP63933.2026.00192",
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2026-05",
+      "publication_type": "conference",
+      "publication_venue": "IEEE Symposium on Security and Privacy",
+      "score": 92,
+      "source": "https://doi.org/10.1109/SP63933.2026.00192",
+      "summary": "Fabian Thomas et Michael Schwarz étudient les fuites architecturales liées à l'incohérence des caches d'instructions et de données sur RISC-V, ARM et LoongArch. Douze des dix-huit microarchitectures évaluées sont affectées. L'étude montre que la suppression des sources temporelles ne suffit pas à garantir l'isolation des caches. Intérêt : compléter le modèle de menace de CVA6 et vérifier si les protections temporelles de la RoT doivent être associées à des garanties de cohérence et d'isolation architecturale. La vulnérabilité de CVA6 n'est pas établie par le résumé.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.14722/ndss.2019.23420": {
