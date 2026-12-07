@@ -3649,6 +3649,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/mm.2016.83": {
+    "doi": "https://doi.org/10.1109/mm.2016.83",
+    "publication_date": "2016-09-01",
+    "publication_date_note": "Date source Crossref : 2016-09 (jour inconnu ; 01 utilisé pour classer).",
+    "publication_date_precision": "month",
+    "publication_date_source": "2016-09",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Micro",
+    "score": 75,
+    "source": "https://doi.org/10.1109/mm.2016.83",
+    "summary": "Cette publication traite de la sécurité de l'information face aux canaux cachés temporels (covert timing channels), qui permettent à deux parties de communiquer secrètement en modulant les temps d'accès aux ressources partagées sans laisser de traces forensiques. Les auteurs proposent un cadre au niveau microarchitectural pour détecter ces canaux sur le matériel partagé.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Detecting Hardware Covert Timing Channels",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/mm.2019.2897677": {
     "doi": "https://doi.org/10.1109/mm.2019.2897677",
     "publication_date": "2019-03-01",
