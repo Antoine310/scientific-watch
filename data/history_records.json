@@ -4635,6 +4635,26 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1109/tc.2016.2538218": {
+    "doi": "https://doi.org/10.1109/tc.2016.2538218",
+    "publication_date": "2016-11-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2016-11-01",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Transactions on Computers",
+    "score": 82,
+    "source": "https://doi.org/10.1109/tc.2016.2538218",
+    "summary": "Cet article étudie l'impact de la bande passante mémoire limitée sur les processeurs multicœurs sécurisés et propose trois techniques (cache combiné, ordonnancement/mappage mémoire et insertion de cache sensible au type) pour réduire la surcharge de performance liée au chiffrement et au contrôle d'intégrité hors-puce.",
+    "themes": [
+      "T07 — Hardware Security Verification"
+    ],
+    "title": "Reducing the Memory Bandwidth Overheads of Hardware Security Support for Multi-Core Processors",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/tc.2017.2647955": {
     "doi": "https://doi.org/10.1109/tc.2017.2647955",
     "publication_date": "2018-03-01",
@@ -18261,6 +18281,26 @@
     ],
     "title": "PULSAR-V: I/O-Aware Post-Update Attestation for RISC-V",
     "venue_provenance": "Vérification ChatGPT"
+  },
+  "title:quantifyingtheinformationleakincacheattacksthroughsymbolicexecution": {
+    "doi": "",
+    "publication_date": "2016-11-14",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 90,
+    "source": "http://arxiv.org/abs/1611.04426v1",
+    "summary": "Cet article présente CHALICE, un framework basé sur l'exécution symbolique pour quantifier les fuites d'informations par canaux auxiliaires liés au cache (cache timing attacks). L'outil analyse un programme, un modèle de cache et une entrée pour évaluer les fuites sur du code binaire arbitraire, et montre par exemple qu'une attaque sur une implémentation AES-128 sous Linux peut fuiter jusqu'à 127 bits sur 128 de la clé.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Quantifying the Information Leak in Cache Attacks through Symbolic Execution",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
   },
   "title:raresruntimeattackresilientembeddedsystemdesignusingverifiedproofofexecution": {
     "doi": "",
