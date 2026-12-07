@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence",
+      "url": "https://doi.org/10.1109/SP63933.2026.00192",
+      "doi": "10.1109/SP63933.2026.00192",
+      "publication_date": "2026-05",
+      "score": 92,
+      "summary": "Fabian Thomas et Michael Schwarz étudient les fuites architecturales liées à l'incohérence des caches d'instructions et de données sur RISC-V, ARM et LoongArch. Douze des dix-huit microarchitectures évaluées sont affectées. L'étude montre que la suppression des sources temporelles ne suffit pas à garantir l'isolation des caches. Intérêt : compléter le modèle de menace de CVA6 et vérifier si les protections temporelles de la RoT doivent être associées à des garanties de cohérence et d'isolation architecturale. La vulnérabilité de CVA6 n'est pas établie par le résumé.",
+      "venue": "IEEE Symposium on Security and Privacy",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "RISC‐V Microarchitectural Attacks: No Timer, No Problem?",
+      "url": "https://doi.org/10.1109/LES.2026.3726619",
+      "doi": "10.1109/LES.2026.3726619",
+      "publication_date": "2026",
+      "score": 89,
+      "summary": "Mahreen Khan, Gaétan Bois-Baumann, Maria Mushtaq, Renaud Pacalet et Ludovic Apvrille évaluent des attaques microarchitecturales sur le T-Head C910 malgré la restriction du compteur rdcycle. Ils rapportent jusqu'à 93 % de réussite moyenne avec des sources temporelles alternatives dans les configurations étudiées et examinent des contre-mesures ainsi que des indicateurs de défauts de cache. Intérêt : évaluer la robustesse de l'obfuscation temporelle et des restrictions de compteurs sur CVA6, sans extrapoler directement les résultats du C910. Article accepté, sous presse selon le portail institutionnel.",
+      "venue": "IEEE Embedded Systems Letters",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
