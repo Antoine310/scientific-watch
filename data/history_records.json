@@ -5729,6 +5729,26 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/tmscs.2016.2550438": {
+    "doi": "https://doi.org/10.1109/tmscs.2016.2550438",
+    "publication_date": "2016-07-01",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "2016-07-01",
+    "publication_type": "revue",
+    "publication_venue": "IEEE Transactions on Multi-Scale Computing Systems",
+    "score": 90,
+    "source": "https://doi.org/10.1109/tmscs.2016.2550438",
+    "summary": "Cette publication étudie l'efficacité des attaques par canal auxiliaire basées sur le cache (Flush+Reload et Prime+Probe) contre une implémentation logicielle populaire d'AES dans un contexte de virtualisation (cross-VM). L'étude démontre la récupération de clés de chiffrement complètes entre machines virtuelles co-localisées, notamment sur le cloud Amazon EC2, et préconise l'utilisation d'implémentations matérielles à temps constant.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Cross-VM Cache Attacks on AES",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "Crossref"
+  },
   "doi:10.1109/tps-isa67132.2025.00028": {
     "doi": "https://doi.org/10.1109/tps-isa67132.2025.00028",
     "publication_date": "2025-11-12",
