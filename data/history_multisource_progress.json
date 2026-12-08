@@ -1,8 +1,8 @@
 {
   "accepted": 644,
   "completed": false,
-  "cursor": "MTQ0Njc4MjY5MTAwMCwxMC4xNzcwNiUyRmpjcC4xMS4zLjIwMS0yMDY=",
-  "evaluated": 11626,
+  "cursor": "*",
+  "evaluated": 11651,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1285,14 +1285,236 @@
     "monthly/2016-06/query-22 : résultat tronqué au plafond 12 pages",
     "monthly/2016-05/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2016-05/query-14 : résultat tronqué au plafond 12 pages",
-    "monthly/2016-05/query-15 : résultat tronqué au plafond 12 pages"
+    "monthly/2016-05/query-15 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-05/query-16 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2016-05",
   "needs_publish": false,
-  "offset": 40,
-  "pages_done": 18781,
-  "pages_in_query": 1,
-  "pending": [],
+  "offset": 0,
+  "pages_done": 18799,
+  "pages_in_query": 0,
+  "pending": [
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Travis Meade"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Yier Jin"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Mark Tehranipoor"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Shaojie Zhang"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1109/iscas.2016.7527495",
+        "id": "https://doi.org/10.1109/iscas.2016.7527495",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1109/iscas.2016.7527495"
+        },
+        "publication_date": "2016-05-01",
+        "publication_date_note": "Date source Crossref : 2016-05 (jour inconnu ; 01 utilisé pour classer).",
+        "publication_date_precision": "month",
+        "publication_date_source": "2016-05",
+        "publication_type": "conference",
+        "publication_venue": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "title": "Gate-level netlist reverse engineering for hardware security: Control logic register identification",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T07 — Hardware Security Verification"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Ankit Mehta"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Darius Saif"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Rashid Rashidzadeh"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1109/iscas.2016.7538894",
+        "id": "https://doi.org/10.1109/iscas.2016.7538894",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1109/iscas.2016.7538894"
+        },
+        "publication_date": "2016-05-01",
+        "publication_date_note": "Date source Crossref : 2016-05 (jour inconnu ; 01 utilisé pour classer).",
+        "publication_date_precision": "month",
+        "publication_date_source": "2016-05",
+        "publication_type": "conference",
+        "publication_venue": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "title": "A hardware security solution against scan-based attacks",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T07 — Hardware Security Verification"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Jaya Dofe"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Jonathan Frey"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Qiaoyan Yu"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1109/iscas.2016.7538981",
+        "id": "https://doi.org/10.1109/iscas.2016.7538981",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1109/iscas.2016.7538981"
+        },
+        "publication_date": "2016-05-01",
+        "publication_date_note": "Date source Crossref : 2016-05 (jour inconnu ; 01 utilisé pour classer).",
+        "publication_date_precision": "month",
+        "publication_date_source": "2016-05",
+        "publication_type": "conference",
+        "publication_venue": "2016 IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "title": "Hardware security assurance in emerging IoT applications",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T07 — Hardware Security Verification"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "FABIAN VARGAS"
+            }
+          },
+          {
+            "author": {
+              "display_name": "LETICIA BOLZANI"
+            }
+          },
+          {
+            "author": {
+              "display_name": "RAPHAEL SEGABINAZZI"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.15224/978-1-63248-095-8-05",
+        "id": "https://doi.org/10.15224/978-1-63248-095-8-05",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.15224/978-1-63248-095-8-05"
+        },
+        "publication_date": "2016-05-08",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2016-05-08",
+        "publication_type": "conference",
+        "publication_venue": "Fourth International Conference on Advances In Computing, Control And Networking - ACCN 2016",
+        "title": "Hardware Based Stack Smashing Attack Detection Preliminaries on Recovery Procedure",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "paper": {
+        "abstract_inverted_index": {},
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Ajay Joshi"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Gang Qu"
+            }
+          }
+        ],
+        "doi": "https://doi.org/10.1145/3250852",
+        "id": "https://doi.org/10.1145/3250852",
+        "primary_location": {
+          "landing_page_url": "https://doi.org/10.1145/3250852"
+        },
+        "publication_date": "2016-05-18",
+        "publication_date_note": "",
+        "publication_date_precision": "day",
+        "publication_date_source": "2016-05-18",
+        "publication_type": "conference",
+        "publication_venue": "GLSVLSI '16: Great Lakes Symposium on VLSI 2016",
+        "title": "Session details: Special Session 4: Emerging Frontiers in Hardware Security",
+        "venue_landmark": "",
+        "venue_note": "",
+        "venue_priority": 0,
+        "venue_provenance": "Crossref"
+      },
+      "sources": [
+        "Crossref"
+      ],
+      "themes": [
+        "T07 — Hardware Security Verification"
+      ]
+    }
+  ],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3696,9 +3918,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5666,
-  "query_index": 16,
+  "prefilter_review_overflow": 5668,
+  "query_index": 18,
   "secondary": 638,
-  "skipped": 13325,
+  "skipped": 13336,
   "version": 1
 }

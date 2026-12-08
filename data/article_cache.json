@@ -28848,6 +28848,14 @@
       "title": "Segmented BIST: An Efficient Methodology For Online Testing of RISC-V Processors",
       "updated_at": "2026-11-03T21:52:05.233559+00:00"
     },
+    "doi:10.1109/ewme.2016.7496483": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Hardware security: From concept to application",
+      "updated_at": "2026-12-08T16:37:52.183034+00:00"
+    },
     "doi:10.1109/ewme.2018.8629483": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -29623,6 +29631,14 @@
       "status": "rejected",
       "title": "Information Flow Tracking in RISC-V",
       "updated_at": "2026-11-27T05:38:00.769223+00:00"
+    },
+    "doi:10.1109/host38130.2016": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "2016 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
+      "updated_at": "2026-12-08T16:38:25.842816+00:00"
     },
     "doi:10.1109/host40616.2017": {
       "category": "hors_sujet",
@@ -30568,6 +30584,30 @@
       "title": "Decentralizing DDoS Protection via Efficient Hardware Offloading",
       "updated_at": "2026-11-09T10:38:00.728669+00:00"
     },
+    "doi:10.1109/hst.2016.7495549": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "A highly reliable and tamper-resistant RRAM PUF: Design and experimental validation",
+      "updated_at": "2026-12-08T16:37:34.821106+00:00"
+    },
+    "doi:10.1109/hst.2016.7495550": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "Machine learning resistant strong PUF: Possible or a pipe dream?",
+      "updated_at": "2026-12-08T16:37:34.878774+00:00"
+    },
+    "doi:10.1109/hst.2016.7495551": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "LEDPUF: Stability-guaranteed physical unclonable functions through locally enhanced defectivity",
+      "updated_at": "2026-12-08T16:37:51.859971+00:00"
+    },
     "doi:10.1109/hst.2016.7495561": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -30575,6 +30615,78 @@
       "status": "rejected",
       "title": "Robust hardware true random number generators using DRAM remanence effects",
       "updated_at": "2026-11-20T23:13:36.021698+00:00"
+    },
+    "doi:10.1109/hst.2016.7495563": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Trust games: How game theory can guide the development of hardware Trojan detection methods",
+      "updated_at": "2026-12-08T16:37:34.936826+00:00"
+    },
+    "doi:10.1109/hst.2016.7495564": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "ACBuilder: A tool for hardware architecture security evaluation",
+      "updated_at": "2026-12-08T16:37:34.993200+00:00"
+    },
+    "doi:10.1109/hst.2016.7495565": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "On the problems of realizing reliable and efficient ring oscillator PUFs on FPGAs",
+      "updated_at": "2026-12-08T16:37:35.049976+00:00"
+    },
+    "doi:10.1109/hst.2016.7495566": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 40,
+      "status": "rejected",
+      "title": "Model checking to find vulnerabilities in an instruction set architecture",
+      "updated_at": "2026-12-08T16:37:51.914013+00:00"
+    },
+    "doi:10.1109/hst.2016.7495569": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 45,
+      "status": "rejected",
+      "title": "Scalable SoC trust verification using integrated theorem proving and model checking",
+      "updated_at": "2026-12-08T16:37:35.106589+00:00"
+    },
+    "doi:10.1109/hst.2016.7495578": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 45,
+      "status": "rejected",
+      "title": "A key-centric processor architecture for secure computing",
+      "updated_at": "2026-12-08T16:37:51.966940+00:00"
+    },
+    "doi:10.1109/hst.2016.7495579": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Hardware security risk assessment: A case study",
+      "updated_at": "2026-12-08T16:37:52.020005+00:00"
+    },
+    "doi:10.1109/hst.2016.7495582": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Redirecting DRAM memory pages: Examining the threat of system memory Hardware Trojans",
+      "updated_at": "2026-12-08T16:37:52.074391+00:00"
+    },
+    "doi:10.1109/hst.2016.7495586": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 40,
+      "status": "rejected",
+      "title": "A separation and protection scheme for on-chip memory blocks in FPGAs",
+      "updated_at": "2026-12-08T16:37:52.129064+00:00"
     },
     "doi:10.1109/hst.2017.7951729": {
       "category": "secondaire",
@@ -33047,6 +33159,14 @@
       "status": "rejected",
       "title": "Large-Scale Private Computation for Real-World Applications via Trusted Hardware and Obliviousness",
       "updated_at": "2026-11-06T07:37:51.852854+00:00"
+    },
+    "doi:10.1109/icdew.2016.7495632": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "HyPer beyond software: Exploiting modern hardware for main-memory database systems",
+      "updated_at": "2026-12-08T16:37:52.237114+00:00"
     },
     "doi:10.1109/icdici66477.2025.11135219": {
       "category": "secondaire",
@@ -36584,6 +36704,14 @@
       "title": "Accelerating TensorFlow Lite Micro on Embedded RISC-V Platforms via Multi-Hart Execution",
       "updated_at": "2026-11-04T12:49:17.284790+00:00"
     },
+    "doi:10.1109/ipdps.2016.59": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Mitigation of Denial of Service Attack with Hardware Trojans in NoC Architectures",
+      "updated_at": "2026-12-08T16:38:06.404642+00:00"
+    },
     "doi:10.1109/ipdps49936.2021.00054": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -36703,6 +36831,14 @@
       "status": "rejected",
       "title": "Secure Firmware Update Architecture for IoT Devices using Blockchain and PUF",
       "updated_at": "2026-11-12T23:36:46.762600+00:00"
+    },
+    "doi:10.1109/iraniancee.2016.7585676": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 40,
+      "status": "rejected",
+      "title": "Soft IP protection: An active approach based on hardware authentication",
+      "updated_at": "2026-12-08T16:38:18.594396+00:00"
     },
     "doi:10.1109/iraset68627.2026.11538534": {
       "category": "hors_sujet",
@@ -36895,6 +37031,22 @@
       "status": "rejected",
       "title": "Real-Time Pipeline Tracking System on a RISC-V Embedded System Platform",
       "updated_at": "2026-11-10T05:36:39.193478+00:00"
+    },
+    "doi:10.1109/iscas.2016.7527491": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Hardware security meets biometrics for the age of IoT",
+      "updated_at": "2026-12-08T16:38:25.897927+00:00"
+    },
+    "doi:10.1109/iscas.2016.7539050": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "Design of a reliable RRAM-based PUF for compact hardware security primitives",
+      "updated_at": "2026-12-08T16:38:18.648970+00:00"
     },
     "doi:10.1109/iscas.2017.8050566": {
       "category": "hors_sujet",
@@ -38279,6 +38431,14 @@
       "status": "rejected",
       "title": "Optimizing TinyEngine for the RISC-V Vector Extension",
       "updated_at": "2026-11-05T00:26:14.700562+00:00"
+    },
+    "doi:10.1109/ismvl.2016.15": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "On Constructing Secure and Hardware-Efficient Invertible Mappings",
+      "updated_at": "2026-12-08T16:38:06.459221+00:00"
     },
     "doi:10.1109/ismvl51352.2021.00034": {
       "category": "secondaire",
@@ -39775,6 +39935,14 @@
       "status": "rejected",
       "title": "Analysis of Lightweight Cryptographic Algorithms on IoT Hardware Platforms",
       "updated_at": "2026-11-15T18:36:41.258870+00:00"
+    },
+    "doi:10.1109/itnec.2016.7560451": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Leakage aware hardware architecture and stochastic power gating for mobile devices",
+      "updated_at": "2026-12-08T16:38:18.485661+00:00"
     },
     "doi:10.1109/itnec48623.2020.9085024": {
       "category": "hors_sujet",
@@ -47592,6 +47760,14 @@
       "title": "Investigation of Operating System Influence on Single Event Functional Interrupts Using Fault Injection and Hardware Error Detection in ARM Microcontroller",
       "updated_at": "2026-11-21T05:38:34.308779+00:00"
     },
+    "doi:10.1109/sies.2016.7509425": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Hardware runtime verification of embedded software in SoPC",
+      "updated_at": "2026-12-08T16:38:06.349675+00:00"
+    },
     "doi:10.1109/sigtelcom.2018.8325783": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -48327,6 +48503,14 @@
       "status": "rejected",
       "title": "Hybrid RISC-V Coprocessor Architecture for Convolutional Neural-Network Inferencing",
       "updated_at": "2026-11-03T17:53:51.164174+00:00"
+    },
+    "doi:10.1109/sp.2016.9": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 49,
+      "status": "rejected",
+      "title": "HDFI: Hardware-Assisted Data-Flow Isolation",
+      "updated_at": "2026-12-08T16:38:18.430922+00:00"
     },
     "doi:10.1109/sp.2018.00066": {
       "category": "secondaire",
@@ -60072,6 +60256,14 @@
       "title": "Leveraging 3D Technologies for Hardware Security",
       "updated_at": "2026-12-08T14:42:02.856084+00:00"
     },
+    "doi:10.1145/2906147": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 15,
+      "status": "rejected",
+      "title": "Hardware Trojans",
+      "updated_at": "2026-12-08T16:37:16.068167+00:00"
+    },
     "doi:10.1145/2926697.2926705": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -71751,6 +71943,14 @@
       "status": "rejected",
       "title": "Hardware Assisted Protection for Data Validation at Run-Time on Embedded Processors",
       "updated_at": "2026-12-07T03:38:32.020177+00:00"
+    },
+    "doi:10.12785/ijcds/050302": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "Dynamic FPGA Detection and Protection of Hardware Trojan: A Comparative Analysis",
+      "updated_at": "2026-12-08T16:38:18.539441+00:00"
     },
     "doi:10.12785/ijcds/150122": {
       "category": "hors_sujet",
