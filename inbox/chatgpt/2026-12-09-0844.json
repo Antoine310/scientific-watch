@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting",
+      "url": "https://doi.org/10.1109/VLSI-SoC62099.2024.10767821",
+      "doi": "10.1109/VLSI-SoC62099.2024.10767821",
+      "publication_date": "2024-12-03",
+      "score": 93,
+      "summary": "Sajeed Mohammad et Farimah Farahmandi proposent un cadre de démarrage sécurisé combinant génération dynamique de clés, liaison mutuelle firmware-matériel, protection anti-rollback et attestation dynamique du code. Leur implémentation sur OpenTitan est directement pertinente pour concevoir la chaîne de confiance d'un SoC CVA6 et étudier la continuité de l'intégrité après le démarrage. Le résumé ne démontre pas de protection temporelle des caches ni d'intégration Keystone.",
+      "venue": "2024 IFIP/IEEE 32nd International Conference on Very Large Scale Integration (VLSI-SoC)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ]
+}
