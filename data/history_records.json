@@ -15215,6 +15215,26 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "title:asoftwareapproachtodefeatingsidechannelsinlastlevelcaches": {
+    "doi": "",
+    "publication_date": "2016-03-17",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 85,
+    "source": "http://arxiv.org/abs/1603.05615v1",
+    "summary": "Cette publication présente CacheBar, une approche logicielle intégrée au noyau Linux pour contrer les attaques par canaux cachés basées sur les derniers niveaux de cache (LLC) partagés. En gérant dynamiquement le partage des pages physiques et leur cacheabilité, CacheBar empêche les attaques de type Flush-Reload et Prime-Probe entre domaines de sécurité, notamment dans les environnements cloud par conteneurs.",
+    "themes": [
+      "T08 — Cache & Temporal Isolation"
+    ],
+    "title": "A software approach to defeating side channels in last-level caches",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
+  },
   "title:asurveyofpublishedattacksonintelsgx": {
     "doi": "",
     "publication_date": "2020-06-24",
@@ -19195,6 +19215,26 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
+  },
+  "title:sidechannelattacksonsttramandlowoverheadcountermeasures": {
+    "doi": "",
+    "publication_date": "2016-03-22",
+    "publication_date_note": "",
+    "publication_date_precision": "day",
+    "publication_date_source": "",
+    "publication_type": "prepublication",
+    "publication_venue": "",
+    "score": 75,
+    "source": "http://arxiv.org/abs/1603.06675v1",
+    "summary": "Cet article étudie les vulnérabilités de la mémoire STT-RAM utilisée comme cache de dernier niveau face aux attaques par canal auxiliaire, en exploitant la dépendance de la latence et du courant d'écriture à la polarité des données. Il propose un modèle d'attaque par surveillance du courant d'alimentation et introduit des contre-mesures à faible coût, incluant l'utilisation de STT-RAM à rétention courte, la parité 1 bit, l'écriture aléatoire multi-bit et un circuit de pilotage à courant constant pour masquer les signatures de courant.",
+    "themes": [
+      "T06 — Microarchitectural Side Channels"
+    ],
+    "title": "Side Channel Attacks on STTRAM and Low-Overhead Countermeasures",
+    "venue_landmark": "",
+    "venue_note": "",
+    "venue_priority": 0,
+    "venue_provenance": "arXiv"
   },
   "title:sigybreakingintelsgxenclaveswithmaliciousexceptionssignals": {
     "doi": "",
