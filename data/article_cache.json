@@ -4520,6 +4520,30 @@
       "title": "Implementation of Delay-Based PUFs on Altera FPGAs",
       "updated_at": "2026-12-06T13:37:24.789269+00:00"
     },
+    "doi:10.1007/978-3-319-44817-6_12": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Supporting Cyber-Security Based on Hardware-Software Interface Definition",
+      "updated_at": "2026-12-09T17:39:15.377238+00:00"
+    },
+    "doi:10.1007/978-3-319-45572-3_4": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 40,
+      "status": "rejected",
+      "title": "Runtime Integrity Checking for Exploit Mitigation on Lightweight Embedded Devices",
+      "updated_at": "2026-12-09T17:39:15.333416+00:00"
+    },
+    "doi:10.1007/978-3-319-45719-2_2": {
+      "category": "secondaire",
+      "decision": "examiner",
+      "score": 45,
+      "status": "rejected",
+      "title": "Taming Transactions: Towards Hardware-Assisted Control Flow Integrity Using Transactional Memory",
+      "updated_at": "2026-12-09T17:39:15.417439+00:00"
+    },
     "doi:10.1007/978-3-319-49019-9": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -5047,6 +5071,94 @@
       "status": "rejected",
       "title": "Hardware-Enforced Protection Against Buffer Overflow Using Masked Program Counter",
       "updated_at": "2026-12-09T16:38:04.777775+00:00"
+    },
+    "doi:10.1007/978-3-662-53008-5_11": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 20,
+      "status": "rejected",
+      "title": "ParTI – Towards Combined Hardware Countermeasures Against Side-Channel and Fault-Injection Attacks",
+      "updated_at": "2026-12-09T17:36:35.848361+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Cryptographic Hardware and Embedded Systems – CHES 2016",
+      "updated_at": "2026-12-09T17:39:15.281651+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_12": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 35,
+      "status": "rejected",
+      "title": "Antikernel: A Decentralized Secure Hardware-Software Operating System Architecture",
+      "updated_at": "2026-12-09T17:36:52.427617+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_16": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 59,
+      "status": "rejected",
+      "title": "Flush, Gauss, and Reload – A Cache Attack on the BLISS Lattice-Based Signature Scheme",
+      "updated_at": "2026-12-09T17:36:52.462232+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_17": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 59,
+      "status": "rejected",
+      "title": "CacheBleed: A Timing Attack on OpenSSL Constant Time RSA",
+      "updated_at": "2026-12-09T17:36:52.497240+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_18": {
+      "category": "secondaire_technique",
+      "decision": "examiner",
+      "score": 59,
+      "status": "rejected",
+      "title": "Cache Attacks Enable Bulk Key Recovery on the Cloud",
+      "updated_at": "2026-12-09T17:36:52.547387+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_19": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Strong Machine Learning Attack Against PUFs with No Mathematical Model",
+      "updated_at": "2026-12-09T17:36:52.612913+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_20": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Efficient Fuzzy Extraction of PUF-Induced Secrets: Theory and Applications",
+      "updated_at": "2026-12-09T17:36:52.645514+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_21": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 30,
+      "status": "rejected",
+      "title": "Run-Time Accessible DRAM PUFs in Commodity Devices",
+      "updated_at": "2026-12-09T17:36:52.678277+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_25": {
+      "category": "secondaire",
+      "decision": "rejeter",
+      "score": 25,
+      "status": "rejected",
+      "title": "Four$$\\mathbb {Q}$$ on FPGA: New Hardware Speed Records for Elliptic Curve Cryptography over Large Prime Characteristic Fields",
+      "updated_at": "2026-12-09T17:36:52.710944+00:00"
+    },
+    "doi:10.1007/978-3-662-53140-2_27": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 10,
+      "status": "rejected",
+      "title": "Efficient High-Speed WPA2 Brute Force Attacks Using Scalable Low-Cost FPGA Clustering",
+      "updated_at": "2026-12-09T17:36:52.749435+00:00"
     },
     "doi:10.1007/978-3-662-54388-7_15": {
       "category": "secondaire",
@@ -11399,6 +11511,14 @@
       "status": "rejected",
       "title": "Enclave or integration? Mining boom’s impacts on urbanization in Sub-Saharan Africa",
       "updated_at": "2026-11-02T16:05:20.824094+00:00"
+    },
+    "doi:10.1016/j.expthermflusci.2015.09.024": {
+      "category": "hors_sujet",
+      "decision": "rejeter",
+      "score": 0,
+      "status": "rejected",
+      "title": "Pressure drop for two-phase mixtures combining in a tee junction with wavy flow in the combined side",
+      "updated_at": "2026-12-09T17:39:43.295469+00:00"
     },
     "doi:10.1016/j.fm.2018.12.005": {
       "category": "hors_sujet",

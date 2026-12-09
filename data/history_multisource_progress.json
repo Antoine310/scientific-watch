@@ -1,8 +1,8 @@
 {
   "accepted": 647,
   "completed": false,
-  "cursor": "MTQ2OTU0MzE4OTAwMCwxMC4xMDE2JTJGai5pZmFjb2wuMjAxNi4wNy4xMDc=",
-  "evaluated": 11802,
+  "cursor": "MTQ0NTUyODI5NTAwMCwxMC4xMDE2JTJGYjk3OC0wLTQ0NC01MzcxNy0xLjAxNDQ2LTM=",
+  "evaluated": 11817,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1325,59 +1325,16 @@
     "monthly/2016-02/query-24 : résultat tronqué au plafond 12 pages",
     "monthly/2016-01/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2016-01/query-15 : résultat tronqué au plafond 12 pages",
-    "monthly/2016-01/query-16 : résultat tronqué au plafond 12 pages"
+    "monthly/2016-01/query-16 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-01/query-17 : résultat tronqué au plafond 12 pages",
+    "monthly/2016-01/query-18 : résultat tronqué au plafond 12 pages"
   ],
   "month": "2016-01",
   "needs_publish": false,
-  "offset": 360,
-  "pages_done": 19362,
-  "pages_in_query": 9,
-  "pending": [
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Tobias Schneider"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Amir Moradi"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Tim Güneysu"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1007/978-3-662-53008-5_11",
-        "id": "https://doi.org/10.1007/978-3-662-53008-5_11",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1007/978-3-662-53008-5_11"
-        },
-        "publication_date": "2016-07-21",
-        "publication_date_note": "",
-        "publication_date_precision": "day",
-        "publication_date_source": "2016-07-21",
-        "publication_type": "inconnu",
-        "publication_venue": "Lecture Notes in Computer Science",
-        "title": "ParTI – Towards Combined Hardware Countermeasures Against Side-Channel and Fault-Injection Attacks",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    }
-  ],
+  "offset": 400,
+  "pages_done": 19387,
+  "pages_in_query": 10,
+  "pending": [],
   "phase": "monthly",
   "prefilter_review": [
     {
@@ -3781,9 +3738,9 @@
       "title": "AI-Driven Adaptive Encryption Framework for a Modular Hardware-Based Data Security Device: Conceptual Architecture, Formal Foundations, and Security Analysis"
     }
   ],
-  "prefilter_review_overflow": 5735,
-  "query_index": 17,
+  "prefilter_review_overflow": 5736,
+  "query_index": 19,
   "secondary": 641,
-  "skipped": 13552,
+  "skipped": 13558,
   "version": 1
 }
