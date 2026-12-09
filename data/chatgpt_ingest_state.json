@@ -10,7 +10,8 @@
     "inbox/chatgpt/2026-12-04-0845.json": "2026-12-04T07:46:39.385611+00:00",
     "inbox/chatgpt/2026-12-05-0843.json": "2026-12-05T07:43:50.347115+00:00",
     "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00",
-    "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00"
+    "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00",
+    "inbox/chatgpt/2026-12-09-0844.json": "2026-12-09T07:45:05.015983+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -63,6 +64,24 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/vlsi-soc62099.2024.10767821": {
+      "added_at": "2026-12-09",
+      "doi": "https://doi.org/10.1109/VLSI-SoC62099.2024.10767821",
+      "publication_date": "2024-12-03",
+      "publication_date_precision": "day",
+      "publication_date_source": "2024-12-03",
+      "publication_type": "conference",
+      "publication_venue": "2024 IFIP/IEEE 32nd International Conference on Very Large Scale Integration (VLSI-SoC)",
+      "score": 93,
+      "source": "https://doi.org/10.1109/VLSI-SoC62099.2024.10767821",
+      "summary": "Sajeed Mohammad et Farimah Farahmandi proposent un cadre de démarrage sécurisé combinant génération dynamique de clés, liaison mutuelle firmware-matériel, protection anti-rollback et attestation dynamique du code. Leur implémentation sur OpenTitan est directement pertinente pour concevoir la chaîne de confiance d'un SoC CVA6 et étudier la continuité de l'intégrité après le démarrage. Le résumé ne démontre pas de protection temporelle des caches ni d'intégration Keystone.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.14722/ndss.2019.23420": {
