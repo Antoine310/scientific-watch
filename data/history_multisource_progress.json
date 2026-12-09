@@ -1,8 +1,8 @@
 {
   "accepted": 647,
   "completed": false,
-  "cursor": "MTQ1ODI0NjU0NzAwMCwxMC4xMTA5JTJGdmxzaWQuMjAxNi4xNA==",
-  "evaluated": 11777,
+  "cursor": "MTQ2OTU0MzE4OTAwMCwxMC4xMDE2JTJGai5pZmFjb2wuMjAxNi4wNy4xMDc=",
+  "evaluated": 11802,
   "incomplete_queries": [
     "monthly/2026-10/query-13 : résultat tronqué au plafond 12 pages",
     "monthly/2026-10/query-14 : résultat tronqué au plafond 12 pages",
@@ -1329,9 +1329,9 @@
   ],
   "month": "2016-01",
   "needs_publish": false,
-  "offset": 160,
-  "pages_done": 19357,
-  "pages_in_query": 4,
+  "offset": 360,
+  "pages_done": 19362,
+  "pages_in_query": 9,
   "pending": [
     {
       "paper": {
@@ -1339,257 +1339,32 @@
         "authorships": [
           {
             "author": {
-              "display_name": "Chen Liu"
+              "display_name": "Tobias Schneider"
             }
           },
           {
             "author": {
-              "display_name": "Patrick Cronin"
+              "display_name": "Amir Moradi"
             }
           },
           {
             "author": {
-              "display_name": "Chengmo Yang"
+              "display_name": "Tim Güneysu"
             }
           }
         ],
-        "doi": "https://doi.org/10.1109/aspdac.2016.7427991",
-        "id": "https://doi.org/10.1109/aspdac.2016.7427991",
+        "doi": "https://doi.org/10.1007/978-3-662-53008-5_11",
+        "id": "https://doi.org/10.1007/978-3-662-53008-5_11",
         "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/aspdac.2016.7427991"
+          "landing_page_url": "https://doi.org/10.1007/978-3-662-53008-5_11"
         },
-        "publication_date": "2016-01-01",
-        "publication_date_note": "Date source Crossref : 2016-01 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2016-01",
-        "publication_type": "conference",
-        "publication_venue": "2016 21st Asia and South Pacific Design Automation Conference (ASP-DAC)",
-        "title": "A mutual auditing framework to protect IoT against hardware Trojans",
-        "venue_landmark": "DAC",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Anastasis Keliris"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Charalambos Konstantinou"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Nektarios Georgios Tsoutsos"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Raghad Baiad"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Michail Maniatakos"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/aspdac.2016.7428063",
-        "id": "https://doi.org/10.1109/aspdac.2016.7428063",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/aspdac.2016.7428063"
-        },
-        "publication_date": "2016-01-01",
-        "publication_date_note": "Date source Crossref : 2016-01 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2016-01",
-        "publication_type": "conference",
-        "publication_venue": "2016 21st Asia and South Pacific Design Automation Conference (ASP-DAC)",
-        "title": "Enabling multi-layer cyber-security assessment of Industrial Control Systems through Hardware-In-The-Loop testbeds",
-        "venue_landmark": "DAC",
-        "venue_note": "",
-        "venue_priority": 1,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T07 — Hardware Security Verification"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "俊杰 钱"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.12677/jee.2016.41005",
-        "id": "https://doi.org/10.12677/jee.2016.41005",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.12677/jee.2016.41005"
-        },
-        "publication_date": "2016-01-01",
-        "publication_date_note": "Date source Crossref : 2016 seulement ; classement indicatif en 2016-01.",
-        "publication_date_precision": "year",
-        "publication_date_source": "2016",
-        "publication_type": "revue",
-        "publication_venue": "Journal of Electrical Engineering",
-        "title": "Study on the Real-Time Simulation of Transformer Protection with the Hardware in the Loop",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Karim M. Abdellatif"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Christian Cornesse"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Jacques Fournier"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Bruno Robisson"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1007/978-3-319-30481-6_14",
-        "id": "https://doi.org/10.1007/978-3-319-30481-6_14",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1007/978-3-319-30481-6_14"
-        },
-        "publication_date": "2016-03-13",
+        "publication_date": "2016-07-21",
         "publication_date_note": "",
         "publication_date_precision": "day",
-        "publication_date_source": "2016-03-13",
+        "publication_date_source": "2016-07-21",
         "publication_type": "inconnu",
         "publication_venue": "Lecture Notes in Computer Science",
-        "title": "New Partitioning Approach for Hardware Trojan Detection Using Side-Channel Measurements",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T04 — Runtime Attestation"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Jungmin Park"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Akhilesh Tyagi"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/vlsid.2016.43",
-        "id": "https://doi.org/10.1109/vlsid.2016.43",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/vlsid.2016.43"
-        },
-        "publication_date": "2016-01-01",
-        "publication_date_note": "Date source Crossref : 2016-01 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2016-01",
-        "publication_type": "conference",
-        "publication_venue": "2016 29th International Conference on VLSI Design and 2016 15th International Conference on Embedded Systems (VLSID)",
-        "title": "Security Metrics for Power Based SCA Resistant Hardware Implementation",
-        "venue_landmark": "",
-        "venue_note": "",
-        "venue_priority": 0,
-        "venue_provenance": "Crossref"
-      },
-      "sources": [
-        "Crossref"
-      ],
-      "themes": [
-        "T07 — Hardware Security Verification"
-      ]
-    },
-    {
-      "paper": {
-        "abstract_inverted_index": {},
-        "authorships": [
-          {
-            "author": {
-              "display_name": "Vinayaka Jyothi"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Xueyang Wang"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Sateesh K. Addepalli"
-            }
-          },
-          {
-            "author": {
-              "display_name": "Ramesh Karri"
-            }
-          }
-        ],
-        "doi": "https://doi.org/10.1109/vlsid.2016.115",
-        "id": "https://doi.org/10.1109/vlsid.2016.115",
-        "primary_location": {
-          "landing_page_url": "https://doi.org/10.1109/vlsid.2016.115"
-        },
-        "publication_date": "2016-01-01",
-        "publication_date_note": "Date source Crossref : 2016-01 (jour inconnu ; 01 utilisé pour classer).",
-        "publication_date_precision": "month",
-        "publication_date_source": "2016-01",
-        "publication_type": "conference",
-        "publication_venue": "2016 29th International Conference on VLSI Design and 2016 15th International Conference on Embedded Systems (VLSID)",
-        "title": "BRAIN: BehavioR Based Adaptive Intrusion Detection in Networks: Using Hardware Performance Counters to Detect DDoS Attacks",
+        "title": "ParTI – Towards Combined Hardware Countermeasures Against Side-Channel and Fault-Injection Attacks",
         "venue_landmark": "",
         "venue_note": "",
         "venue_priority": 0,
@@ -4009,6 +3784,6 @@
   "prefilter_review_overflow": 5735,
   "query_index": 17,
   "secondary": 641,
-  "skipped": 13551,
+  "skipped": 13552,
   "version": 1
 }
