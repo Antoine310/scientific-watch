@@ -11,7 +11,8 @@
     "inbox/chatgpt/2026-12-05-0843.json": "2026-12-05T07:43:50.347115+00:00",
     "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00",
     "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00",
-    "inbox/chatgpt/2026-12-09-0844.json": "2026-12-09T07:45:05.015983+00:00"
+    "inbox/chatgpt/2026-12-09-0844.json": "2026-12-09T07:45:05.015983+00:00",
+    "inbox/chatgpt/2026-12-12-0844.json": "2026-12-12T07:44:39.723874+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -326,6 +327,22 @@
         "T04 — Runtime Attestation"
       ],
       "title": "PULSAR-V: I/O-Aware Post-Update Attestation for RISC-V",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:randomizedcachesinhardwarechallengesandtradeoffs": {
+      "added_at": "2026-12-12",
+      "publication_date": "2026-10-30",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-10-30",
+      "publication_type": "preprint",
+      "publication_venue": "arXiv",
+      "score": 94,
+      "source": "https://arxiv.org/abs/2611.00282",
+      "summary": "Prépublication arXiv de Xinrui Wang, Pascal Kosak, Christof Paar, Daniel Genkin, Yuval Yarom et Anirban Chakraborty. Comparaison matérielle de CEASER-S, ScatterCache, SassCache et MIRAGE dans le cache de dernier niveau d'un SoC RISC-V multicœur à exécution désordonnée. Les auteurs évaluent les implémentations FPGA sur SPEC CPU 2017 rate et GAPBS et analysent les chemins critiques, la latence et les coûts FPGA/ASIC. Intérêt pour la thèse : comparer les coûts réels des contre-mesures de randomisation aux protections temporelles et au partitionnement des caches autour d'une RoT ; le transfert vers CVA6 et les enclaves reste à démontrer.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Randomized Caches in Hardware: Challenges and Trade-offs",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:reusableenclavesforconfidentialserverlesscomputing": {
