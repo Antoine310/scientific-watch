@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Randomized Caches in Hardware: Challenges and Trade-offs",
+      "url": "https://arxiv.org/abs/2611.00282",
+      "publication_date": "2026-10-30",
+      "score": 94,
+      "summary": "Prépublication arXiv de Xinrui Wang, Pascal Kosak, Christof Paar, Daniel Genkin, Yuval Yarom et Anirban Chakraborty. Comparaison matérielle de CEASER-S, ScatterCache, SassCache et MIRAGE dans le cache de dernier niveau d'un SoC RISC-V multicœur à exécution désordonnée. Les auteurs évaluent les implémentations FPGA sur SPEC CPU 2017 rate et GAPBS et analysent les chemins critiques, la latence et les coûts FPGA/ASIC. Intérêt pour la thèse : comparer les coûts réels des contre-mesures de randomisation aux protections temporelles et au partitionnement des caches autour d'une RoT ; le transfert vers CVA6 et les enclaves reste à démontrer.",
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
