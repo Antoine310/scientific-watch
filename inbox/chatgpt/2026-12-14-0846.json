@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors",
+      "url": "https://doi.org/10.32604/cmc.2026.089833",
+      "doi": "10.32604/cmc.2026.089833",
+      "publication_date": "2026-12-09",
+      "score": 76,
+      "summary": "Jianxin Wang, Zixuan Wang, Runze Zhou, Chaoen Xiao et Lei Zhang proposent une revue des contre-mesures matérielles RISC-V aux niveaux microarchitecture, ISA et circuits. La synthèse couvre notamment le partitionnement et la randomisation des caches, les protections contre la spéculation et les extensions cryptographiques. Intérêt : organiser la comparaison des protections temporelles et identifier les garanties complémentaires nécessaires pour une RoT. Il s'agit d'une revue, non d'une nouvelle validation expérimentale sur CVA6 ; son tableau architectural classe à tort CVA6 comme out-of-order, ce qui impose de vérifier les affirmations auprès des sources primaires.",
+      "venue": "Computers, Materials & Continua",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
