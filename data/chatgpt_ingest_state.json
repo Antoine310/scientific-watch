@@ -12,7 +12,8 @@
     "inbox/chatgpt/2026-12-06-0838.json": "2026-12-06T07:39:15.796897+00:00",
     "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00",
     "inbox/chatgpt/2026-12-09-0844.json": "2026-12-09T07:45:05.015983+00:00",
-    "inbox/chatgpt/2026-12-12-0844.json": "2026-12-12T07:44:39.723874+00:00"
+    "inbox/chatgpt/2026-12-12-0844.json": "2026-12-12T07:44:39.723874+00:00",
+    "inbox/chatgpt/2026-12-14-0846.json": "2026-12-14T07:47:04.726065+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -134,6 +135,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "LatticeBox: A Hardware-Software Co-Designed Framework for Scalable and Low-Latency Compartmentalization",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.32604/cmc.2026.089833": {
+      "added_at": "2026-12-14",
+      "doi": "https://doi.org/10.32604/cmc.2026.089833",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-12-09",
+      "publication_type": "journal",
+      "publication_venue": "Computers, Materials & Continua",
+      "score": 76,
+      "source": "https://doi.org/10.32604/cmc.2026.089833",
+      "summary": "Jianxin Wang, Zixuan Wang, Runze Zhou, Chaoen Xiao et Lei Zhang proposent une revue des contre-mesures matérielles RISC-V aux niveaux microarchitecture, ISA et circuits. La synthèse couvre notamment le partitionnement et la randomisation des caches, les protections contre la spéculation et les extensions cryptographiques. Intérêt : organiser la comparaison des protections temporelles et identifier les garanties complémentaires nécessaires pour une RoT. Il s'agit d'une revue, non d'une nouvelle validation expérimentale sur CVA6 ; son tableau architectural classe à tort CVA6 comme out-of-order, ce qui impose de vérifier les affirmations auprès des sources primaires.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:ahardwaresoftwarecodesignforefficientintraenclaveisolation": {
