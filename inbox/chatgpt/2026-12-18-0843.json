@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Slice & Dice: Privacy-Preserving Layered Attestation via Active Memory Introspection",
+      "url": "https://doi.org/10.5220/0015082200004103",
+      "doi": "10.5220/0015082200004103",
+      "publication_date": "2026-07",
+      "score": 94,
+      "summary": "Nikolaos Varvitsiotis, Stefanos Vasileiadis, Sofia Anna Menesidou, Thrasyvoulos Iliadis, Konstantinos Nikas, Nectarios Koziris et Thanassis Giannetsos proposent une attestation en trois couches : un firmware minimal privilégié inspecte dynamiquement les segments ELF du gestionnaire de payload non fiable pendant son exécution. Des preuves à divulgation nulle de connaissance fondées sur des justificatifs anonymes BBS complètent la vérification à distance. Le prototype cible Keystone/RISC-V. Intérêt central : remplacer ou compléter les mesures statiques de lancement par des vérifications ciblées à l'exécution, réduire le périmètre de confiance et étudier la composition des preuves. Ne démontre pas à lui seul une accélération du lancement ni l'intégration de TCG DICE ; le nom Slice & Dice désigne l'architecture proposée.",
+      "venue": "23rd International Conference on Security and Cryptography (SECRYPT 2026)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
+      "url": "https://doi.org/10.1109/HOST68814.2026.11604823",
+      "doi": "10.1109/HOST68814.2026.11604823",
+      "publication_date": "2026-05",
+      "score": 72,
+      "summary": "Kejun Chen, Zhaowen Chen, Huifeng Zhu, Xuan Zhang, Yuntao Liu, Xiaolong Guo et Xianglong Feng proposent une surveillance d'anomalies à l'exécution fondée sur le réseau de distribution électrique du processeur. Des capteurs temporels matériels recueillent des traces de consommation, analysées par un réseau neuronal EchoDropNet. Les auteurs évaluent RISC-V, ARM et MicroBlaze sur 25 benchmarks BEEBS et des charges libres ; ils rapportent une exactitude de détection de 96,85 %. Transfert explicite vers la comparaison des observables matériels de confiance (traces physiques et compteurs HPC) et leurs coûts pour la surveillance d'une RoT. Il s'agit de détection statistique, non d'une attestation cryptographique de flot de contrôle, et aucune protection de cache ou intégration Keystone n'est établie.",
+      "venue": "2026 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
+      "publication_type": "conference",
+      "themes": [
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ]
+}
