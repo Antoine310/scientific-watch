@@ -16,6 +16,7 @@ import re
 import socket
 import sqlite3
 import sys
+import tempfile
 import time
 import unicodedata
 import uuid
@@ -28,10 +29,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 NOTION = "https://api.notion.com/v1"
 ZOTERO = "https://api.zotero.org"
 MAX_PDF = 50 * 1024 * 1024
-SCOPE = ["https://www.googleapis.com/auth/drive.file"]
 AUTO_TAG = "veille-pdf-auto"
-FOLDER_MIME = "application/vnd.google-apps.folder"
-FIELDS = "id,name,md5Checksum,size,webViewLink,appProperties,mimeType"
 DEFAULT_STATE = Path.home() / ".veille-pdf"
 
 
@@ -47,6 +45,10 @@ class ApiError(PipelineError):
 
 class Ambiguous(PipelineError):
     pass
+
+
+class LocalDriveError(PipelineError):
+    """Disk or synchronization-folder problem: stop to avoid repeated failures."""
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -94,12 +96,17 @@ def compatible_year(a, b):
 
 def write_atomic(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_name(path.name + ".tmp")
-    with temp.open("wb") as stream:
-        if os.name != "nt":
-            os.chmod(temp, 0o600)
-        stream.write(data)
-    os.replace(temp, path)
+    fd, name = tempfile.mkstemp(prefix=".veille-", suffix=".tmp", dir=path.parent)
+    temp = Path(name)
+    try:
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(data)
+        os.replace(temp, path)
+    finally:
+        try:
+            temp.unlink(missing_ok=True)
+        except OSError:
+            pass
 
 
 def secret(name, prompt, required=True):
@@ -528,7 +535,7 @@ class State:
                 p = Paper(**json.loads(phase["payload"]))
                 url = "https://doi.org/" + p.doi if p.doi else p.url
                 values = [phase["status"], p.title, p.doi, p.date, " ; ".join(p.themes), url, p.notion_url,
-                          phase["source"], ("https://drive.google.com/open?id=" + phase["drive_id"]) if phase["drive_id"] else "",
+                          phase["source"], phase["drive_id"],
                           phase["zotero_item"], phase["zotero_attachment"], phase["detail"], p.filename]
                 w.writerow(["'" + str(v) if str(v).startswith(("=", "+", "-", "@")) else v for v in values])
             return stream.getvalue().encode("utf-8-sig")
@@ -797,160 +804,142 @@ class ZoteroClient:
 
 
 class DriveClient:
-    def __init__(self, client_file, root, folder_name):
+    """Archive in a folder synchronized by Google Drive for desktop.
+
+    Only local writes and readback are verified. The desktop app handles cloud
+    synchronization separately, and this program cannot inspect sharing or upload status.
+    """
+    def __init__(self, base, folder_name):
+        self.base = base.expanduser().resolve()
+        if not self.base.is_dir():
+            raise LocalDriveError("Le dossier Google Drive sélectionné n'existe pas. Ouvrir Google Drive pour ordinateur, puis vérifier le chemin.")
+        if not folder_name or Path(folder_name).name != folder_name or folder_name in {".", ".."} or any(c in folder_name for c in "/\\:"):
+            raise LocalDriveError("Le nom du dossier de veille doit être un nom simple.")
+        self.root = self.base / folder_name
+        repo = Path(__file__).resolve().parent.parent
+        if self.root.is_relative_to(repo):
+            raise LocalDriveError("Le dossier PDF ne doit pas se trouver dans le dépôt Git.")
+        self.pdf_folder = self.root / "PDF"
+        self.manual_folder = self.root / "À traiter manuellement"
+        self.root_id = "local:" + str(self.root)
         try:
-            from google.auth.transport.requests import Request as GoogleRequest
-            from google.oauth2.credentials import Credentials
-            from google_auth_oauthlib.flow import InstalledAppFlow
-            from googleapiclient.discovery import build
-            from googleapiclient.http import MediaIoBaseUpload
-            from google.auth.exceptions import RefreshError
-        except ImportError:
-            raise PipelineError("Installe les dépendances : python -m pip install -r requirements.txt") from None
-        self.MediaIoBaseUpload = MediaIoBaseUpload
-        token_path = root / "google-token.json"
-        creds = None
-        if token_path.exists():
-            creds = Credentials.from_authorized_user_file(str(token_path), SCOPE)
-        if creds and creds.expired and creds.refresh_token:
-            try:
-                creds.refresh(GoogleRequest())
-            except RefreshError:
-                creds = None
-        if not creds or not creds.valid or not creds.has_scopes(SCOPE):
-            if not client_file.is_file():
-                raise PipelineError("Fichier OAuth Google Desktop absent : " + str(client_file))
-            flow = InstalledAppFlow.from_client_secrets_file(str(client_file), SCOPE)
-            creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
-        write_atomic(token_path, creds.to_json().encode())
-        self.service = build("drive", "v3", credentials=creds, cache_discovery=False)
-        self.files = self.service.files()
-        self.root_id = self.folder("root", folder_name, None)
-        self.pdf_folder = self.folder("pdf", "PDF", self.root_id)
-        self.manual_folder = self.folder("manual", "À traiter manuellement", self.root_id)
-        self.existing = {}
+            for folder in (self.root, self.pdf_folder, self.manual_folder):
+                if folder.is_symlink():
+                    raise LocalDriveError("Le dossier de veille ne doit pas être un lien symbolique.")
+                folder.mkdir(exist_ok=True)
+        except OSError as exc:
+            raise LocalDriveError("Impossible de créer les dossiers Google Drive (" + type(exc).__name__ + ").") from None
         self.refresh()
 
-    def execute(self, req, read=False):
-        try:
-            return req.execute(num_retries=2 if read else 0)
-        except Exception as exc:
-            status = getattr(getattr(exc, "resp", None), "status", None)
-            if status:
-                raise ApiError("Google Drive", int(status)) from None
-            raise PipelineError("Google Drive : requête interrompue (aucune relance aveugle).") from None
-
-    def list(self, q):
-        page = None
-        while True:
-            result = self.execute(self.files.list(q=q, spaces="drive", pageSize=100,
-                       fields="nextPageToken,files(" + FIELDS + ",shared,trashed)", pageToken=page), read=True)
-            yield from result.get("files", [])
-            page = result.get("nextPageToken")
-            if not page:
-                break
-
-    @staticmethod
-    def safe_id(value):
-        if not re.fullmatch(r"[A-Za-z0-9_-]+", str(value)):
-            raise PipelineError("Identifiant Google Drive invalide.")
-        return value
-
-    def folder(self, role, name, parent):
-        q = "trashed = false and mimeType = '" + FOLDER_MIME + "' and appProperties has { key='veilleRole' and value='" + role + "' }"
-        if parent:
-            q += f" and '{self.safe_id(parent)}' in parents"
-        matches = list(self.list(q))
-        if len(matches) > 1:
-            raise PipelineError("Google Drive : plusieurs dossiers gérés identiques. Vérification requise.")
-        if matches:
-            if matches[0].get("shared"):
-                raise PipelineError("Le dossier Google Drive de veille est partagé. Utiliser un dossier privé.")
-            return self.safe_id(matches[0]["id"])
-        body = {"name":name, "mimeType":FOLDER_MIME, "parents":[parent or "root"],
-                "appProperties":{"veilleRole":role}}
-        file = self.execute(self.files.create(body=body, fields="id,shared"))
-        if file.get("shared"):
-            raise PipelineError("Le dossier de destination hérite d'un partage. Arrêt.")
-        return self.safe_id(file["id"])
+    def check_dirs(self):
+        for folder in (self.base, self.root, self.pdf_folder, self.manual_folder):
+            if not folder.is_dir() or folder.is_symlink():
+                raise LocalDriveError("Le dossier Google Drive est indisponible : vérifier que l'application est ouverte et reconnectée.")
 
     def refresh(self):
-        self.existing = {}
-        for file in self.list(f"trashed = false and '{self.pdf_folder}' in parents"):
-            prop = file.get("appProperties", {})
-            if "paperKey" in prop:
-                self.existing.setdefault(prop["paperKey"], []).append(file)
+        self.check_dirs()
+        self.by_id = {}
+        self.by_stem = {}
+        try:
+            for path in self.pdf_folder.iterdir():
+                match = re.fullmatch(r"(.+) - ([0-9a-f]{10})\.pdf", path.name, re.I)
+                if match:
+                    self.by_id.setdefault(match[2].lower(), []).append(path)
+                    self.by_stem.setdefault(match[1].casefold(), []).append(path)
+        except OSError as exc:
+            raise LocalDriveError("Impossible de lire le dossier Google Drive (" + type(exc).__name__ + ").") from None
 
-    @staticmethod
-    def title_key(paper):
-        return digest((compact(paper.title) + ":" + paper.year).encode())[:32]
-
-    @staticmethod
-    def doi_hash(paper):
-        return digest(paper.doi.encode())[:32] if paper.doi else ""
+    def info(self, path):
+        self.check_dirs()
+        if path.parent != self.pdf_folder or path.is_symlink() or not path.is_file():
+            raise LocalDriveError("Le PDF de destination n'est pas un fichier ordinaire.")
+        try:
+            with path.open("rb") as stream:
+                data = stream.read(MAX_PDF + 1)
+        except OSError as exc:
+            raise LocalDriveError("PDF local illisible (" + type(exc).__name__ + ").") from None
+        if len(data) > MAX_PDF:
+            raise PipelineError("Le PDF présent dans Google Drive dépasse 50 Mio.")
+        return {"id": "PDF/" + path.name, "name": path.name, "md5Checksum": md5(data), "size": len(data)}
 
     def match(self, paper):
-        matches = self.existing.get(paper.pid, [])
-        if not matches:
-            matches = [f for files in self.existing.values() for f in files
-                       if f.get("appProperties", {}).get("titleKey") == self.title_key(paper)]
-            matches = [f for f in matches if not (self.doi_hash(paper)
-                       and f["appProperties"].get("doiHash") and f["appProperties"]["doiHash"] != self.doi_hash(paper))]
+        self.check_dirs()
+        ids = {paper.pid[:10]}
+        # A reference without DOI can later acquire one in Notion.
+        if paper.doi:
+            old = Paper(**asdict(paper))
+            old.doi = ""
+            ids.add(old.pid[:10])
+        matches = {path for key in ids for path in self.by_id.get(key, [])}
+        direct = self.pdf_folder / paper.filename
+        if direct.exists() or direct.is_symlink():
+            matches.add(direct)
+        stem = paper.filename.rsplit(" - ", 1)[0].casefold()
+        similar = set(self.by_stem.get(stem, []))
+        if similar - matches:
+            raise Ambiguous("Un PDF au titre similaire mais à l'identifiant différent existe dans Drive ; contrôle manuel.")
         if len(matches) > 1:
-            raise Ambiguous("Plusieurs PDF identiques dans le dossier Google Drive.")
-        if matches and matches[0].get("shared"):
-            raise PipelineError("PDF Google Drive partagé : aucune copie automatique.")
-        return matches[0] if matches else None
+            raise Ambiguous("Plusieurs PDF correspondants dans le dossier Google Drive.")
+        return self.info(next(iter(matches))) if matches else None
 
     def download(self, file):
-        if int(file.get("size", 0) or 0) > MAX_PDF:
-            raise PipelineError("PDF déjà sur Drive supérieur à 50 Mio.")
-        data = self.execute(self.files.get_media(fileId=file["id"]), read=True)
-        if not isinstance(data, bytes) or len(data) > MAX_PDF or md5(data) != file.get("md5Checksum"):
-            raise PipelineError("Google Drive : contenu non confirmé par son empreinte.")
+        path = self.pdf_folder / file["name"]
+        info = self.info(path)
+        if info["md5Checksum"] != file["md5Checksum"]:
+            raise Ambiguous("Le PDF dans Drive a été modifié ; aucune copie remplacée.")
+        try:
+            with path.open("rb") as stream:
+                data = stream.read(MAX_PDF + 1)
+        except OSError as exc:
+            raise LocalDriveError("PDF local illisible (" + type(exc).__name__ + ").") from None
+        if len(data) > MAX_PDF or md5(data) != info["md5Checksum"]:
+            raise Ambiguous("Le contenu du PDF dans Drive n'a pas pu être confirmé.")
         return data
 
     def pdf(self, paper, data):
         existing = self.match(paper)
         checksum = md5(data)
         if existing:
-            if existing.get("md5Checksum") != checksum:
+            if existing["md5Checksum"] != checksum:
                 raise Ambiguous("Drive et la source contiennent des versions différentes. Aucun écrasement.")
             return existing
-        media = self.MediaIoBaseUpload(io.BytesIO(data), mimetype="application/pdf", chunksize=4*1024*1024, resumable=True)
-        props = {"paperKey":paper.pid, "titleKey":self.title_key(paper)}
-        if paper.doi:
-            props["doiHash"] = self.doi_hash(paper)
-        body = {"name":paper.filename,"parents":[self.pdf_folder],"appProperties":props}
-        req = self.files.create(body=body, media_body=media, fields=FIELDS+",shared")
-        result = None
+        path = self.pdf_folder / paper.filename
         try:
-            while result is None:
-                _, result = req.next_chunk(num_retries=2)
-        except Exception as exc:
-            status = getattr(getattr(exc, "resp", None), "status", None)
-            if status:
-                raise ApiError("Google Drive", int(status)) from None
-            raise PipelineError("Google Drive : upload interrompu ; la reprise vérifiera les fichiers existants.") from None
-        if result.get("shared") or result.get("md5Checksum") != checksum or not result.get("id"):
-            raise PipelineError("Google Drive : transfert non confirmé (partage ou checksum).")
-        self.existing.setdefault(paper.pid, []).append(result)
-        return result
+            # Exclusive creation: never overwrite a file even if Drive creates it concurrently.
+            with path.open("xb") as stream:
+                try:
+                    stream.write(data)
+                    stream.flush()
+                except BaseException:
+                    # An interrupted partial write is not treated as a successful PDF.
+                    stream.close()
+                    try:
+                        path.unlink()
+                    except OSError:
+                        pass
+                    raise
+        except FileExistsError:
+            raise Ambiguous("Un PDF est apparu dans Drive pendant la copie ; relancer pour le vérifier.") from None
+        except OSError as exc:
+            raise LocalDriveError("Écriture Google Drive impossible (" + type(exc).__name__ + "). Vérifier l'espace disponible et la synchronisation.") from None
+        confirmed = self.info(path)
+        if confirmed["md5Checksum"] != checksum:
+            raise LocalDriveError("La copie locale du PDF n'a pas été confirmée.")
+        self.by_id.setdefault(paper.pid[:10], []).append(path)
+        self.by_stem.setdefault(path.name.rsplit(" - ", 1)[0].casefold(), []).append(path)
+        return confirmed
 
     def reports(self, reports):
+        self.check_dirs()
         for name, data in reports.items():
-            parent = self.root_id if name == "progression.csv" else self.manual_folder
-            marker = digest(name.encode())[:20]
-            q = f"trashed = false and '{parent}' in parents and appProperties has {{ key='veilleReport' and value='{marker}' }}"
-            matches = list(self.list(q))
-            if len(matches) > 1 or any(f.get("shared") for f in matches):
-                raise PipelineError("Rapport Google Drive ambigu ou partagé.")
-            media = self.MediaIoBaseUpload(io.BytesIO(data), mimetype="text/csv", resumable=False)
-            if matches:
-                self.execute(self.files.update(fileId=matches[0]["id"], media_body=media, fields="id"))
-            else:
-                self.execute(self.files.create(body={"name":name,"parents":[parent],"appProperties":{"veilleReport":marker}},
-                                              media_body=media,fields="id"))
+            parent = self.root if name == "progression.csv" else self.manual_folder
+            path = parent / name
+            if path.is_symlink():
+                raise LocalDriveError("Le rapport est un lien symbolique ; aucune écriture.")
+            try:
+                write_atomic(path, data)
+            except OSError as exc:
+                raise LocalDriveError("Rapport Drive non copié (" + type(exc).__name__ + ").") from None
 
 
 def transient(detail):
@@ -1042,7 +1031,7 @@ def process(paper, state, resolver, zotero, drive, manual_dir):
             return
         attachments = zotero.attachments(parent)
         key = zotero.attach(parent, paper.filename, data, attachments)
-        state.set(pid, status="done", zotero_attachment=key, detail="PDF confirmé sur Drive et Zotero")
+        state.set(pid, status="done", zotero_attachment=key, detail="PDF confirmé dans le dossier Drive local et Zotero Web ; synchronisation Drive à vérifier")
     except ApiError as exc:
         if exc.status in (403, 413):
             zotero.storage_blocked = True
@@ -1086,7 +1075,7 @@ def main():
     parser.add_argument("--retry-missing", action="store_true", help="Retenter les références sans PDF déjà recherchées.")
     parser.add_argument("--recheck", action="store_true", help="Recontrôler aussi les références terminées.")
     parser.add_argument("--state-dir", type=Path, default=DEFAULT_STATE, help="Stockage privé local (hors Git et Drive).")
-    parser.add_argument("--google-client", type=Path, help="Chemin du JSON OAuth Google Desktop (par défaut : état/google-client.json).")
+    parser.add_argument("--drive-dir", type=Path, help="Chemin du dossier Mon Drive déjà synchronisé par Google Drive pour ordinateur.")
     parser.add_argument("--manual-dir", type=Path, help="Répertoire local des PDF ajoutés manuellement avec le nom du rapport.")
     parser.add_argument("--notion-source", help="Identifiant du DATA SOURCE Notion (et non de la base seule).")
     parser.add_argument("--drive-folder", default="Veille scientifique — PDF")
@@ -1133,11 +1122,30 @@ def main():
     # OpenAlex is optional: avoids consuming paid API credits unless explicitly configured.
     oa_key = os.getenv("OPENALEX_API_KEY", "").strip()
     resolver = Resolver(email, oa_key)
+    previous = root / "comptes.json"
+    saved = ""
+    if previous.is_file():
+        saved_root = json.loads(previous.read_text(encoding="utf-8")).get("drive_root", "")
+        if saved_root.startswith("local:"):
+            saved = str(Path(saved_root[6:]).parent)
+    selected = str(args.drive_dir) if args.drive_dir else setting(
+        "GOOGLE_DRIVE_DIR", "Chemin du dossier Mon Drive sur ton ordinateur", saved)
+    if not selected:
+        raise PipelineError("Dossier Google Drive absent. Indiquer --drive-dir.")
+    drive_base = Path(selected.strip().strip('"').strip("'")).expanduser().resolve()
+    if root.is_relative_to(drive_base):
+        raise LocalDriveError("Le dossier d'état doit être hors du dossier Google Drive.")
     state = State(root)
-    manual_dir.mkdir(parents=True, exist_ok=True)
-    drive = DriveClient((args.google_client or root/"google-client.json").expanduser(), root, args.drive_folder)
-    bind_accounts(state, notion_source, zotero, drive)
-    print("Dossier privé Drive : https://drive.google.com/drive/folders/" + drive.root_id, flush=True)
+    try:
+        manual_dir.mkdir(parents=True, exist_ok=True)
+        drive = DriveClient(drive_base, args.drive_folder)
+        bind_accounts(state, notion_source, zotero, drive)
+    except BaseException:
+        state.db.close()
+        state.lock.close()
+        raise
+    print("Dossier Google Drive local : " + str(drive.root), flush=True)
+    print("Google Drive pour ordinateur synchronise ce dossier ; vérifier la fin de la synchronisation sur Drive Web.", flush=True)
     print("Rapports locaux : " + str(root / "rapports"), flush=True)
     first = True
     try:
@@ -1177,7 +1185,7 @@ def main():
                 except PipelineError as exc:
                     row = state.get(paper.pid)
                     state.set(paper.pid, status="zotero_pending" if row["drive_id"] else "error", detail=str(exc))
-                    if isinstance(exc, ApiError) and exc.service == "Google Drive" and exc.status in (401,403,429):
+                    if isinstance(exc, LocalDriveError):
                         print("Drive indisponible : arrêt propre pour éviter des erreurs en série.", flush=True)
                         break
                 except Exception as exc:

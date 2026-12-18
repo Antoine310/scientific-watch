@@ -35,6 +35,13 @@ class TestPipeline(unittest.TestCase):
     def setUp(self):
         self.paper = v.Paper(TITLE, "10.1000/example", date="2025", themes=["RoT"])
         self.pdf = pdf(TITLE)
+        # Some CI sandboxes place temporary directories inside the real checkout.
+        # Simulate another checkout path so local-drive tests exercise the sync folder.
+        self.actual_module = v.__file__
+        fake_checkout = Path(v.__file__).parent / "test-checkout" / "pdf_recovery" / "veille_pdf.py"
+        patcher = patch.object(v, "__file__", str(fake_checkout))
+        patcher.start()
+        self.addCleanup(patcher.stop)
 
     def test_normalize_doi(self):
         self.assertEqual(v.norm_doi("https://doi.org/10.1000/EXAMPLE"), self.paper.doi)
@@ -120,6 +127,88 @@ class TestPipeline(unittest.TestCase):
 
     def test_resume_from_drive(self):
         self.run_process(existing=True)
+
+    def test_local_drive_copy_reopen_and_no_overwrite(self):
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d)
+            drive = v.DriveClient(base, "Veille scientifique — PDF")
+            self.assertIsNone(drive.match(self.paper))
+            result = drive.pdf(self.paper, self.pdf)
+            self.assertEqual(result["id"], "PDF/" + self.paper.filename)
+            self.assertEqual(drive.download(result), self.pdf)
+            self.assertEqual(drive.pdf(self.paper, self.pdf), result)
+            reopened = v.DriveClient(base, "Veille scientifique — PDF")
+            self.assertEqual(reopened.match(self.paper), result)
+            with self.assertRaises(v.Ambiguous):
+                reopened.pdf(self.paper, pdf(TITLE + " Version Two"))
+            self.assertEqual(len(list(reopened.pdf_folder.glob("*.pdf"))), 1)
+            self.assertEqual(reopened.download(result), self.pdf)
+
+    def test_local_drive_reuse_when_doi_added(self):
+        with tempfile.TemporaryDirectory() as d:
+            drive = v.DriveClient(Path(d), "Veille")
+            no_doi = v.Paper(TITLE, date="2025")
+            result = drive.pdf(no_doi, self.pdf)
+            reopened = v.DriveClient(Path(d), "Veille")
+            self.assertEqual(reopened.match(self.paper), result)
+
+    def test_local_drive_conflicting_doi(self):
+        with tempfile.TemporaryDirectory() as d:
+            drive = v.DriveClient(Path(d), "Veille")
+            drive.pdf(self.paper, self.pdf)
+            other = v.Paper(TITLE, "10.1000/different", date="2025")
+            with self.assertRaises(v.Ambiguous):
+                drive.match(other)
+
+    def test_local_drive_repo_rejected(self):
+        with patch.object(v, "__file__", self.actual_module):
+            with self.assertRaises(v.LocalDriveError):
+                v.DriveClient(Path(self.actual_module).parent, "not-a-drive")
+
+    def test_local_drive_missing_folder(self):
+        with tempfile.TemporaryDirectory() as d:
+            missing = Path(d) / "absent"
+            with self.assertRaises(v.LocalDriveError):
+                v.DriveClient(missing, "Veille")
+            self.assertFalse(missing.exists())
+
+    def test_local_drive_reports(self):
+        with tempfile.TemporaryDirectory() as d:
+            drive = v.DriveClient(Path(d), "Veille")
+            drive.reports({"progression.csv": b"header", "PDF_introuvables.csv": b"missing"})
+            self.assertEqual((drive.root / "progression.csv").read_bytes(), b"header")
+            self.assertEqual((drive.manual_folder / "PDF_introuvables.csv").read_bytes(), b"missing")
+            drive.reports({"progression.csv": b"new report"})
+            self.assertEqual((drive.root / "progression.csv").read_bytes(), b"new report")
+
+    def test_local_drive_process_and_resume(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            drive = v.DriveClient(root, "Veille")
+            state_dir = root / "state"
+            state = v.State(state_dir)
+            state.register(self.paper)
+            resolver = Mock()
+            resolver.crossref.return_value = {}
+            resolver.find.return_value = self.pdf, "Unpaywall", "ok"
+            zotero = Mock()
+            zotero.items = []
+            zotero.attachments.return_value = []
+            zotero.parent.return_value = {"key": "ABCD1234"}
+            zotero.attach.side_effect = v.ApiError("Zotero", 413)
+            v.process(self.paper, state, resolver, zotero, drive, root)
+            self.assertEqual(state.get(self.paper.pid)["status"], "zotero_pending")
+            self.assertTrue((drive.pdf_folder / self.paper.filename).is_file())
+            zotero.attach.side_effect = None
+            zotero.attach.return_value = "ATTACH01"
+            resolver.find.reset_mock()
+            reopened = v.DriveClient(root, "Veille")
+            v.process(self.paper, state, resolver, zotero, reopened, root)
+            resolver.find.assert_not_called()
+            self.assertEqual(state.get(self.paper.pid)["status"], "done")
+            self.assertIn("PDF/" + self.paper.filename, state.report([self.paper])["progression.csv"].decode("utf-8-sig"))
+            state.db.close()
+            state.lock.close()
 
     def test_pending_attachment(self):
         a = {"data": {"linkMode": "imported_file", "filename": self.paper.filename,
