@@ -1,0 +1,197 @@
+name: Test Zotero - lecture PDF
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Préparer le lecteur PDF
+        shell: bash
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+      - name: Tester Zotero sans publier les documents
+        shell: bash
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          ZOTERO_TEST_ATTACHMENT_KEY: ${{ secrets.ZOTERO_TEST_ATTACHMENT_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urljoin, urlsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+          
+          BASE = "https://api.zotero.org"
+          MAX_FILE = 50 * 1024 * 1024
+          KEY = os.environ.get("ZOTERO_API_KEY", "").strip()
+          TARGET = os.environ.get("ZOTERO_TEST_ATTACHMENT_KEY", "").strip()
+          
+          class TestFailure(Exception):
+              pass
+          
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          
+          class HTTPSOnly(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  if urlsplit(newurl).scheme != "https":
+                      raise TestFailure("Redirection de stockage non HTTPS.")
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+          
+          api = build_opener(NoRedirect())
+          storage = build_opener(HTTPSOnly())
+          
+          def api_request(path):
+              return Request(BASE + path, headers={
+                  "Zotero-API-Key": KEY,
+                  "Zotero-API-Version": "3",
+              })
+          
+          def json_get(path):
+              with api.open(api_request(path), timeout=30) as resp:
+                  return json.load(resp)
+          
+          def file_response(path):
+              try:
+                  return api.open(api_request(path), timeout=45)
+              except HTTPError as exc:
+                  if exc.code not in (301, 302, 303, 307, 308):
+                      raise
+                  location = exc.headers.get("Location")
+                  exc.close()
+                  if not location:
+                      raise TestFailure("Redirection de fichier absente.")
+                  url = urljoin(BASE, location)
+                  if urlsplit(url).scheme != "https":
+                      raise TestFailure("Redirection de stockage non HTTPS.")
+                  # Never pass the Zotero API key to the file storage host.
+                  return storage.open(Request(url), timeout=45)
+          
+          def is_pdf(item):
+              data = item.get("data", {})
+              return (
+                  data.get("itemType") == "attachment"
+                  and data.get("contentType") == "application/pdf"
+                  and data.get("linkMode") in ("imported_file", "imported_url")
+                  and bool(re.fullmatch(r"[A-Z0-9]{8}", str(item.get("key", ""))))
+              )
+          
+          def candidates(prefix):
+              if TARGET:
+                  if not re.fullmatch(r"[A-Z0-9]{8}", TARGET):
+                      raise TestFailure("Identifiant de pièce jointe invalide.")
+                  item = json_get(f"{prefix}/items/{TARGET}")
+                  if not is_pdf(item):
+                      raise TestFailure("La pièce jointe cible n'est pas un PDF stocké.")
+                  yield item["key"]
+                  return
+              # Search up to 200 recent attachments without displaying metadata.
+              for start in (0, 100):
+                  batch = json_get(
+                      f"{prefix}/items?itemType=attachment&limit=100"
+                      f"&start={start}&sort=dateModified&direction=desc"
+                  )
+                  for item in batch:
+                      if is_pdf(item):
+                          yield item["key"]
+                  if len(batch) < 100:
+                      break
+          
+          def get_pdf(prefix, item_key, dest):
+              with file_response(f"{prefix}/items/{item_key}/file") as response:
+                  with dest.open("wb") as stream:
+                      size = 0
+                      while chunk := response.read(64 * 1024):
+                          size += len(chunk)
+                          if size > MAX_FILE:
+                              raise TestFailure("Le PDF dépasse la limite de test de 50 Mio.")
+                          stream.write(chunk)
+              with dest.open("rb") as stream:
+                  if b"%PDF-" not in stream.read(1024):
+                      raise TestFailure("Le fichier reçu n'est pas un PDF.")
+          
+          def main():
+              if not KEY:
+                  raise TestFailure("Secret ZOTERO_API_KEY absent.")
+              info = json_get("/keys/current")
+              user_id = info.get("userID")
+              if type(user_id) is not int or user_id <= 0:
+                  raise TestFailure("Identifiant utilisateur non retourné par Zotero.")
+              access = info.get("access", {}).get("user", {})
+              if access.get("write"):
+                  raise TestFailure("Utiliser une clé API en lecture seule.")
+              print("AUTHENTIFICATION ZOTERO : OK", flush=True)
+              prefix = f"/users/{user_id}"
+              with tempfile.TemporaryDirectory(prefix="zotero-test-") as directory:
+                  pdf = Path(directory) / "test.pdf"
+                  item_key = None
+                  attempts = 0
+                  for key in candidates(prefix):
+                      attempts += 1
+                      try:
+                          get_pdf(prefix, key, pdf)
+                          item_key = key
+                          break
+                      except HTTPError as exc:
+                          if TARGET or exc.code != 404:
+                              raise
+                      if attempts >= 5:
+                          break
+                  if not item_key:
+                      raise TestFailure("Aucun PDF synchronisé accessible parmi les candidats. Vérifier Zotero File Storage.")
+                  print("ACCES A UN PDF JOINT : OK", flush=True)
+          
+                  # Only sanitized outcomes, never the source text or attachment metadata.
+                  try:
+                      indexed = json_get(f"{prefix}/items/{item_key}/fulltext")
+                      print("TEXTE INDEXE ZOTERO : " + ("OK" if str(indexed.get("content", "")).strip() else "ABSENT"), flush=True)
+                  except HTTPError as exc:
+                      print("TEXTE INDEXE ZOTERO : " + ("ABSENT" if exc.code == 404 else f"HTTP {exc.code}"), flush=True)
+                  except (URLError, ValueError):
+                      print("TEXTE INDEXE ZOTERO : INDISPONIBLE", flush=True)
+          
+                  clean_env = {k: v for k, v in os.environ.items()
+                               if k not in ("ZOTERO_API_KEY", "ZOTERO_TEST_ATTACHMENT_KEY")}
+                  result = subprocess.run(
+                      ["pdftotext", "-layout", str(pdf), "-"],
+                      stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                      env=clean_env, timeout=60, check=False,
+                  )
+                  pages = result.stdout.decode("utf-8", errors="replace").split("\f")
+                  nonempty = [page for page in pages if page.strip()]
+                  chars = sum(len(page.strip()) for page in nonempty)
+                  if result.returncode or chars < 100:
+                      raise TestFailure("PDF accessible, mais extraction de texte insuffisante (OCR possible).")
+                  print("EXTRACTION DU TEXTE PDF : OK", flush=True)
+                  print(f"Pages contenant du texte : {len(nonempty)}", flush=True)
+              print("TEST TERMINE : aucun PDF ni texte conserve dans GitHub.", flush=True)
+          
+          if __name__ == "__main__":
+              try:
+                  main()
+              except TestFailure as exc:
+                  print("ECHEC : " + str(exc), file=sys.stderr)
+                  sys.exit(1)
+              except HTTPError as exc:
+                  print(f"ECHEC HTTP : {exc.code} (droits, synchronisation ou fichier indisponible).", file=sys.stderr)
+                  sys.exit(1)
+              except Exception as exc:
+                  # Do not expose URLs, keys, response bodies, or subprocess diagnostics.
+                  print("ECHEC TECHNIQUE : " + type(exc).__name__, file=sys.stderr)
+                  sys.exit(1)
+          PY
