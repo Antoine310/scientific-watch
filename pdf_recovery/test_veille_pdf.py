@@ -152,7 +152,7 @@ class TestPipeline(unittest.TestCase):
             drive.pdf.return_value = file
             if quota:
                 zotero.attach.side_effect = v.ApiError("Zotero", 413)
-            v.process(self.paper, state, resolver, zotero, drive, root)
+            v.process(self.paper, state, resolver, zotero, drive, root, upload_zotero_pdfs=True)
             row = state.get(self.paper.pid)
             self.assertEqual(row["drive_id"], file["id"])
             self.assertEqual(row["status"], "zotero_pending" if quota else "done")
@@ -243,17 +243,57 @@ class TestPipeline(unittest.TestCase):
             zotero.attachments.return_value = []
             zotero.parent.return_value = {"key": "ABCD1234"}
             zotero.attach.side_effect = v.ApiError("Zotero", 413)
-            v.process(self.paper, state, resolver, zotero, drive, root)
+            v.process(self.paper, state, resolver, zotero, drive, root, upload_zotero_pdfs=True)
             self.assertEqual(state.get(self.paper.pid)["status"], "zotero_pending")
             self.assertTrue((drive.pdf_folder / self.paper.filename).is_file())
             zotero.attach.side_effect = None
             zotero.attach.return_value = "ATTACH01"
             resolver.find.reset_mock()
             reopened = v.DriveClient(root, "Veille")
-            v.process(self.paper, state, resolver, zotero, reopened, root)
+            v.process(self.paper, state, resolver, zotero, reopened, root, upload_zotero_pdfs=True)
             resolver.find.assert_not_called()
             self.assertEqual(state.get(self.paper.pid)["status"], "done")
             self.assertIn("PDF/" + self.paper.filename, state.report([self.paper])["progression.csv"].decode("utf-8-sig"))
+            state.db.close()
+            state.lock.close()
+
+    def test_metadata_only_then_upgrade(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            drive = v.DriveClient(root, "Veille")
+            state = v.State(root / "state")
+            state.register(self.paper)
+            resolver = Mock()
+            resolver.crossref.return_value = {}
+            resolver.find.return_value = self.pdf, "Unpaywall", "ok"
+            zotero = Mock()
+            zotero.items = []
+            zotero.attachments.return_value = []
+            zotero.parent.return_value = {"key": "ABCD1234"}
+            zotero.attach.return_value = "ATTACH01"
+
+            # Default: archive and create bibliographic metadata, not an attachment.
+            v.process(self.paper, state, resolver, zotero, drive, root)
+            row = state.get(self.paper.pid)
+            self.assertEqual(row["status"], "metadata_done")
+            self.assertEqual(row["zotero_item"], "ABCD1234")
+            self.assertEqual(row["zotero_attachment"], "")
+            zotero.attach.assert_not_called()
+            self.assertTrue((drive.pdf_folder / self.paper.filename).is_file())
+            reports = state.report([self.paper])
+            mapping = reports["Correspondance_Zotero_Drive.csv"].decode("utf-8-sig")
+            self.assertIn("ABCD1234", mapping)
+            self.assertIn("PDF/" + self.paper.filename, mapping)
+            self.assertIn("metadata_done", reports["Zotero_a_completer.csv"].decode("utf-8-sig"))
+            drive.reports(reports)
+            self.assertTrue((drive.root / "Correspondance_Zotero_Drive.csv").is_file())
+            # If storage is upgraded later, use the existing PDF without re-downloading.
+            resolver.find.reset_mock()
+            reopened = v.DriveClient(root, "Veille")
+            v.process(self.paper, state, resolver, zotero, reopened, root, upload_zotero_pdfs=True)
+            self.assertEqual(state.get(self.paper.pid)["status"], "done")
+            resolver.find.assert_not_called()
+            zotero.attach.assert_called_once()
             state.db.close()
             state.lock.close()
 

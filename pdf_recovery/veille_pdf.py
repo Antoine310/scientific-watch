@@ -743,7 +743,8 @@ class State:
         reports = {
             "progression.csv": csv_bytes(rows),
             "PDF_introuvables.csv": csv_bytes([x for x in rows if x["status"] in {"missing", "ambiguous"} and not x["drive_id"]]),
-            "Zotero_a_completer.csv": csv_bytes([x for x in rows if x["status"] == "zotero_pending"]),
+            "Correspondance_Zotero_Drive.csv": csv_bytes([x for x in rows if x["drive_id"] and x["zotero_item"]]),
+            "Zotero_a_completer.csv": csv_bytes([x for x in rows if x["status"] in {"zotero_pending", "metadata_done"}]),
             "Erreurs_a_reessayer.csv": csv_bytes([x for x in rows if x["status"] == "error"]),
         }
         local = self.root / "rapports"
@@ -1133,7 +1134,7 @@ class DriveClient:
     def reports(self, reports):
         self.check_dirs()
         for name, data in reports.items():
-            parent = self.root if name == "progression.csv" else self.manual_folder
+            parent = self.root if name in {"progression.csv", "Correspondance_Zotero_Drive.csv"} else self.manual_folder
             path = parent / name
             if path.is_symlink():
                 raise LocalDriveError("Le rapport est un lien symbolique ; aucune écriture.")
@@ -1166,7 +1167,7 @@ def existing_zotero_pdf(zotero, item, paper):
     return None, None, attachments, problem
 
 
-def process(paper, state, resolver, zotero, drive, manual_dir):
+def process(paper, state, resolver, zotero, drive, manual_dir, upload_zotero_pdfs=False):
     pid = paper.pid
     row = state.get(pid)
     details = []
@@ -1219,7 +1220,8 @@ def process(paper, state, resolver, zotero, drive, manual_dir):
     if zotero_conflict:
         state.set(pid, status="zotero_pending", detail=zotero_conflict)
         return
-    if zotero_data and md5(zotero_data) != md5(data):
+    different_versions = bool(zotero_data and md5(zotero_data) != md5(data))
+    if different_versions and upload_zotero_pdfs:
         state.set(pid, status="zotero_pending", zotero_item=item["key"],
                   zotero_attachment=zotero_att["key"],
                   detail="Drive et Zotero possèdent deux versions différentes ; aucun fichier remplacé.")
@@ -1227,8 +1229,18 @@ def process(paper, state, resolver, zotero, drive, manual_dir):
     try:
         parent = zotero.parent(target, metadata, item)
         state.set(pid, zotero_item=parent["key"])
-        if zotero_att:
+        if zotero_att and not different_versions:
             state.set(pid, status="done", zotero_attachment=zotero_att["key"], detail="PDF existant réutilisé")
+            return
+        if not upload_zotero_pdfs:
+            # Intentional completion: the user archives the actual PDF in Drive
+            # and retains bibliographic metadata in Zotero. No attachment creation
+            # or binary upload, and no existing attachment is modified.
+            detail = "Métadonnées Zotero confirmées ; PDF archivé dans Drive uniquement."
+            if different_versions:
+                detail += " Une autre version existe dans Zotero ; aucune pièce jointe modifiée."
+            state.set(pid, status="metadata_done", zotero_attachment=zotero_att["key"] if zotero_att else "",
+                      detail=detail)
             return
         attachments = zotero.attachments(parent)
         key = zotero.attach(parent, paper.filename, data, attachments)
@@ -1276,6 +1288,8 @@ def main():
     parser.add_argument("--watch", type=int, default=0, metavar="SECONDES", help="Relire Notion périodiquement (minimum 600 s).")
     parser.add_argument("--retry-missing", action="store_true", help="Retenter les références sans PDF déjà recherchées.")
     parser.add_argument("--recheck", action="store_true", help="Recontrôler aussi les références terminées.")
+    parser.add_argument("--upload-zotero-pdfs", action="store_true",
+                        help="Optionnel : joindre aussi les PDF à Zotero Web (nécessite un quota suffisant). Par défaut : métadonnées Zotero et PDF dans Drive uniquement.")
     parser.add_argument("--state-dir", type=Path, default=DEFAULT_STATE, help="Stockage privé local (hors Git et Drive).")
     parser.add_argument("--drive-dir", type=Path, help="Chemin du dossier Mon Drive déjà synchronisé par Google Drive pour ordinateur.")
     parser.add_argument("--manual-dir", type=Path, help="Répertoire local des PDF ajoutés manuellement avec le nom du rapport.")
@@ -1347,6 +1361,7 @@ def main():
         state.lock.close()
         raise
     print("Dossier Google Drive local : " + str(drive.root), flush=True)
+    print("Mode Zotero : " + ("métadonnées et envoi des PDF" if args.upload_zotero_pdfs else "métadonnées uniquement ; aucune création/envoi de nouvelle pièce jointe PDF"), flush=True)
     print("Google Drive pour ordinateur synchronise ce dossier ; vérifier la fin de la synchronisation sur Drive Web.", flush=True)
     print("Rapports locaux : " + str(root / "rapports"), flush=True)
     first = True
@@ -1366,7 +1381,7 @@ def main():
             for index, paper in enumerate(papers, 1):
                 row = state.get(paper.pid)
                 local_manual = (manual_dir/paper.filename).is_file()
-                if row["status"] == "done" and not args.recheck:
+                if (row["status"] == "done" or (row["status"] == "metadata_done" and not args.upload_zotero_pdfs)) and not args.recheck:
                     continue
                 if row["status"] == "missing" and not args.retry_missing and not local_manual:
                     continue
@@ -1379,7 +1394,8 @@ def main():
                 attempted += 1
                 print(f"[{index}/{len(papers)}] {paper.title[:110]}", flush=True)
                 try:
-                    process(paper, state, resolver, zotero, drive, manual_dir)
+                    process(paper, state, resolver, zotero, drive, manual_dir,
+                            upload_zotero_pdfs=args.upload_zotero_pdfs)
                 except Ambiguous as exc:
                     row = state.get(paper.pid)
                     phase = "zotero_pending" if row["drive_id"] else "ambiguous"
