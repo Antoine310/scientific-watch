@@ -14354,6 +14354,23 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.5220/0015082200004103": {
+    "doi": "https://doi.org/10.5220/0015082200004103",
+    "publication_date": "2026-07-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-07",
+    "publication_type": "conference",
+    "publication_venue": "23rd International Conference on Security and Cryptography (SECRYPT 2026)",
+    "score": 94,
+    "source": "https://doi.org/10.5220/0015082200004103",
+    "summary": "Nikolaos Varvitsiotis, Stefanos Vasileiadis, Sofia Anna Menesidou, Thrasyvoulos Iliadis, Konstantinos Nikas, Nectarios Koziris et Thanassis Giannetsos proposent une attestation en trois couches : un firmware minimal privilégié inspecte dynamiquement les segments ELF du gestionnaire de payload non fiable pendant son exécution. Des preuves à divulgation nulle de connaissance fondées sur des justificatifs anonymes BBS complètent la vérification à distance. Le prototype cible Keystone/RISC-V. Intérêt central : remplacer ou compléter les mesures statiques de lancement par des vérifications ciblées à l'exécution, réduire le périmètre de confiance et étudier la composition des preuves. Ne démontre pas à lui seul une accélération du lancement ni l'intégration de TCG DICE ; le nom Slice & Dice désigne l'architecture proposée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves",
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Slice & Dice: Privacy-Preserving Layered Attestation via Active Memory Introspection",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.5281/zenodo.17553874": {
     "publication_date": "2025-11-07",
     "score": 90,

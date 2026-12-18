@@ -1861,6 +1861,22 @@
     "venue_priority": 1,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/host68814.2026.11604823": {
+    "doi": "https://doi.org/10.1109/HOST68814.2026.11604823",
+    "publication_date": "2026-05-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-05",
+    "publication_type": "conference",
+    "publication_venue": "2026 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
+    "score": 72,
+    "source": "https://doi.org/10.1109/HOST68814.2026.11604823",
+    "summary": "Kejun Chen, Zhaowen Chen, Huifeng Zhu, Xuan Zhang, Yuntao Liu, Xiaolong Guo et Xianglong Feng proposent une surveillance d'anomalies à l'exécution fondée sur le réseau de distribution électrique du processeur. Des capteurs temporels matériels recueillent des traces de consommation, analysées par un réseau neuronal EchoDropNet. Les auteurs évaluent RISC-V, ARM et MicroBlaze sur 25 benchmarks BEEBS et des charges libres ; ils rapportent une exactitude de détection de 96,85 %. Transfert explicite vers la comparaison des observables matériels de confiance (traces physiques et compteurs HPC) et leurs coûts pour la surveillance d'une RoT. Il s'agit de détection statistique, non d'une attestation cryptographique de flot de contrôle, et aucune protection de cache ou intégration Keystone n'est établie.",
+    "themes": [
+      "T04 — Runtime Attestation"
+    ],
+    "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/hpec.2018.8547578": {
     "publication_date": "2018-09-01",
     "publication_date_note": "Date source Crossref : 2018-09 (jour inconnu ; 01 utilisé pour classer).",

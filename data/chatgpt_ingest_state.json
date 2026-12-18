@@ -13,7 +13,8 @@
     "inbox/chatgpt/2026-12-07-0839.json": "2026-12-07T07:40:17.937332+00:00",
     "inbox/chatgpt/2026-12-09-0844.json": "2026-12-09T07:45:05.015983+00:00",
     "inbox/chatgpt/2026-12-12-0844.json": "2026-12-12T07:44:39.723874+00:00",
-    "inbox/chatgpt/2026-12-14-0846.json": "2026-12-14T07:47:04.726065+00:00"
+    "inbox/chatgpt/2026-12-14-0846.json": "2026-12-14T07:47:04.726065+00:00",
+    "inbox/chatgpt/2026-12-18-0843.json": "2026-12-18T07:45:52.414749+00:00"
   },
   "published": {
     "doi:10.1016/j.sysarc.2026.103973": {
@@ -32,6 +33,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "Architectural support for attestation: Custom ISA extensions for secure IoT devices",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/host68814.2026.11604823": {
+      "added_at": "2026-12-18",
+      "doi": "https://doi.org/10.1109/HOST68814.2026.11604823",
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2026-05",
+      "publication_type": "conference",
+      "publication_venue": "2026 IEEE International Symposium on Hardware Oriented Security and Trust (HOST)",
+      "score": 72,
+      "source": "https://doi.org/10.1109/HOST68814.2026.11604823",
+      "summary": "Kejun Chen, Zhaowen Chen, Huifeng Zhu, Xuan Zhang, Yuntao Liu, Xiaolong Guo et Xianglong Feng proposent une surveillance d'anomalies à l'exécution fondée sur le réseau de distribution électrique du processeur. Des capteurs temporels matériels recueillent des traces de consommation, analysées par un réseau neuronal EchoDropNet. Les auteurs évaluent RISC-V, ARM et MicroBlaze sur 25 benchmarks BEEBS et des charges libres ; ils rapportent une exactitude de détection de 96,85 %. Transfert explicite vers la comparaison des observables matériels de confiance (traces physiques et compteurs HPC) et leurs coûts pour la surveillance d'une RoT. Il s'agit de détection statistique, non d'une attestation cryptographique de flot de contrôle, et aucune protection de cache ou intégration Keystone n'est établie.",
+      "themes": [
+        "T04 — Runtime Attestation"
+      ],
+      "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/les.2026.3726619": {
@@ -152,6 +170,24 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.5220/0015082200004103": {
+      "added_at": "2026-12-18",
+      "doi": "https://doi.org/10.5220/0015082200004103",
+      "publication_date": "2026-07-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2026-07",
+      "publication_type": "conference",
+      "publication_venue": "23rd International Conference on Security and Cryptography (SECRYPT 2026)",
+      "score": 94,
+      "source": "https://doi.org/10.5220/0015082200004103",
+      "summary": "Nikolaos Varvitsiotis, Stefanos Vasileiadis, Sofia Anna Menesidou, Thrasyvoulos Iliadis, Konstantinos Nikas, Nectarios Koziris et Thanassis Giannetsos proposent une attestation en trois couches : un firmware minimal privilégié inspecte dynamiquement les segments ELF du gestionnaire de payload non fiable pendant son exécution. Des preuves à divulgation nulle de connaissance fondées sur des justificatifs anonymes BBS complètent la vérification à distance. Le prototype cible Keystone/RISC-V. Intérêt central : remplacer ou compléter les mesures statiques de lancement par des vérifications ciblées à l'exécution, réduire le périmètre de confiance et étudier la composition des preuves. Ne démontre pas à lui seul une accélération du lancement ni l'intégration de TCG DICE ; le nom Slice & Dice désigne l'architecture proposée.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "Slice & Dice: Privacy-Preserving Layered Attestation via Active Memory Introspection",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:ahardwaresoftwarecodesignforefficientintraenclaveisolation": {
