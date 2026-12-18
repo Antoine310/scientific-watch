@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+credentials*.json
+client_secret*.json
+google-client*.json
+google-token*.json
+*.sqlite3*
+*.pdf
+rapports/
+manuels/
