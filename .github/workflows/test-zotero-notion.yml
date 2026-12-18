@@ -1,0 +1,290 @@
+name: Test Zotero - transfert prive Notion
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: zotero-notion-single-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Préparer le lecteur PDF
+        shell: bash
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+      - name: Transférer un seul article à la page privée
+        shell: bash
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          ZOTERO_NOTION_TEST_TARGET: ${{ secrets.ZOTERO_NOTION_TEST_TARGET }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import secrets
+          import subprocess
+          import sys
+          import unicodedata
+          import uuid
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urlencode, urljoin, urlsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+          
+          ZOTERO_BASE = "https://api.zotero.org"
+          NOTION_BASE = "https://api.notion.com/v1"
+          ZOTERO_KEY = os.getenv("ZOTERO_API_KEY", "").strip()
+          NOTION_TOKEN = os.getenv("NOTION_TOKEN", "").strip()
+          TARGET = os.getenv("ZOTERO_NOTION_TEST_TARGET", "").strip()
+          EXPECTED_PAGE_TITLE = "Test privé — lecture Zotero d’un PDF"
+          MAX_PDF = 50 * 1024 * 1024
+          MAX_NOTION_PDF = 20_000_000
+          MAX_READER_FILE = 5_000_000
+          
+          class Failure(Exception):
+              pass
+          
+          class APIError(Failure):
+              def __init__(self, stage, status):
+                  self.status = status
+                  super().__init__(f"{stage} : HTTP {status}.")
+          
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          
+          class HTTPSOnly(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  if urlsplit(newurl).scheme != "https":
+                      raise Failure("Redirection de stockage non HTTPS.")
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+          
+          api = build_opener(NoRedirect())
+          storage = build_opener(HTTPSOnly())
+          
+          def compact(value):
+              return "".join(c for c in unicodedata.normalize("NFKC", str(value)).casefold() if c.isalnum())
+          
+          def valid_key(value):
+              return isinstance(value, str) and re.fullmatch(r"[A-Z0-9]{8}", value)
+          
+          def z_request(path):
+              return Request(ZOTERO_BASE + path, headers={"Zotero-API-Key": ZOTERO_KEY, "Zotero-API-Version": "3"})
+          
+          def z_json(path, stage):
+              try:
+                  with api.open(z_request(path), timeout=30) as resp:
+                      return json.load(resp)
+              except HTTPError as exc:
+                  raise APIError(stage, exc.code) from None
+          
+          def z_pages(path, stage):
+              for start in range(0, 10000, 100):
+                  batch = z_json(path + "?" + urlencode({"limit": 100, "start": start}), stage)
+                  if not isinstance(batch, list):
+                      raise Failure(f"{stage} : réponse inattendue.")
+                  yield from batch
+                  if len(batch) < 100:
+                      return
+              raise Failure(f"{stage} : trop de résultats pour un test unique.")
+          
+          def folder_key(prefix, folders):
+              key = None
+              for part in folders:
+                  route = f"{prefix}/collections/{key}/collections" if key else f"{prefix}/collections/top"
+                  matches = [c for c in z_pages(route, "Lecture des collections")
+                             if compact(c.get("data", {}).get("name", "")) == compact(part)]
+                  if len(matches) != 1 or not valid_key(matches[0].get("key")):
+                      raise Failure("Collection cible introuvable ou ambiguë. Vérifier le chemin dans le secret.")
+                  key = matches[0]["key"]
+              return key
+          
+          def download_pdf(prefix, key):
+              route = f"{prefix}/items/{key}/file"
+              try:
+                  try:
+                      resp = api.open(z_request(route), timeout=45)
+                  except HTTPError as exc:
+                      if exc.code not in (301, 302, 303, 307, 308):
+                          raise
+                      location = exc.headers.get("Location")
+                      exc.close()
+                      if not location:
+                          raise Failure("Redirection de fichier absente.")
+                      url = urljoin(ZOTERO_BASE, location)
+                      if urlsplit(url).scheme != "https":
+                          raise Failure("Redirection de stockage non HTTPS.")
+                      # Never include the API key in file storage requests.
+                      resp = storage.open(Request(url), timeout=45)
+                  with resp:
+                      result = resp.read(MAX_PDF + 1)
+              except HTTPError as exc:
+                  raise APIError("Téléchargement du PDF", exc.code) from None
+              if len(result) > MAX_PDF:
+                  raise Failure("PDF supérieur à la limite du test (50 Mio).")
+              if b"%PDF-" not in result[:1024]:
+                  raise Failure("Le fichier reçu n'est pas un PDF.")
+              return result
+          
+          def extract_pages(pdf):
+              clean_env = {k: v for k, v in os.environ.items()
+                           if k not in ("ZOTERO_API_KEY", "NOTION_TOKEN", "ZOTERO_NOTION_TEST_TARGET")}
+              result = subprocess.run(["pdftotext", "-layout", "-", "-"], input=pdf,
+                                      stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                      timeout=90, env=clean_env, check=False)
+              if result.returncode:
+                  raise Failure("Impossible d'extraire le texte du PDF.")
+              pages = result.stdout.decode("utf-8", errors="replace").split("\f")
+              if pages and not pages[-1].strip():
+                  pages.pop()
+              return pages
+          
+          def n_request(method, path, stage, payload=None, binary=None, content_type=None):
+              if payload is not None:
+                  binary = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+                  content_type = "application/json"
+              headers = {"Authorization": f"Bearer {NOTION_TOKEN}", "Notion-Version": "2025-09-03"}
+              if content_type:
+                  headers["Content-Type"] = content_type
+              req = Request(NOTION_BASE + path, data=binary, headers=headers, method=method)
+              try:
+                  with api.open(req, timeout=90) as resp:
+                      return json.load(resp)
+              except HTTPError as exc:
+                  raise APIError(stage, exc.code) from None
+          
+          def upload(name, mime, body):
+              new = n_request("POST", "/file_uploads", "Création du fichier Notion",
+                              {"mode":"single_part", "filename":name, "content_type":mime})
+              uid = str(uuid.UUID(new["id"]))
+              boundary = "zotero-" + secrets.token_hex(18)
+              head = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; "
+                      f"filename=\"{name}\"\r\nContent-Type: {mime}\r\n\r\n").encode("ascii")
+              end = f"\r\n--{boundary}--\r\n".encode("ascii")
+              sent = n_request("POST", f"/file_uploads/{uid}/send", "Envoi du fichier à Notion",
+                               binary=head + body + end, content_type=f"multipart/form-data; boundary={boundary}")
+              if sent.get("status") != "uploaded":
+                  raise Failure("Notion n'a pas confirmé la fin de l'envoi.")
+              return uid
+          
+          def attachment_block(kind, uid):
+              return {"object":"block","type":kind,kind:{"type":"file_upload","file_upload":{"id":uid}}}
+          
+          def main():
+              if not ZOTERO_KEY or not NOTION_TOKEN or not TARGET:
+                  raise Failure("Secret requis absent : ZOTERO_API_KEY, NOTION_TOKEN ou ZOTERO_NOTION_TEST_TARGET.")
+              target = json.loads(TARGET)
+              page_id = str(uuid.UUID(target["page_id"]))
+              title = target["title"]
+              doi = target.get("doi", "")
+              folders = target["collections"]
+              if not isinstance(title, str) or not title.strip() or not isinstance(folders, list) or not folders:
+                  raise Failure("Configuration de test invalide.")
+          
+              # Verify the explicit dedicated destination before reading Zotero content.
+              dest = n_request("GET", f"/pages/{page_id}", "Accès à la page Notion privée")
+              title_values = [t.get("plain_text", t.get("text", {}).get("content", ""))
+                               for p in dest.get("properties", {}).values() if p.get("type") == "title"
+                               for t in p.get("title", [])]
+              if "".join(title_values) != EXPECTED_PAGE_TITLE or dest.get("public_url") or dest.get("archived"):
+                  raise Failure("Destination non conforme : seule la page privée de test est autorisée.")
+              children = n_request("GET", f"/blocks/{page_id}/children?page_size=100", "Vérification de la page Notion")
+              if any(b.get("type") in ("pdf","file") for b in children.get("results", [])):
+                  raise Failure("La page de test contient déjà un fichier. Aucun doublon ne sera ajouté.")
+              if children.get("has_more"):
+                  raise Failure("Page de test inattendue : trop de blocs.")
+              print("DESTINATION NOTION : OK", flush=True)
+          
+              info = z_json("/keys/current", "Authentification Zotero")
+              user_id = info.get("userID")
+              if type(user_id) is not int or user_id <= 0 or info.get("access", {}).get("user", {}).get("write"):
+                  raise Failure("Clé Zotero non conforme : lecture seule de la bibliothèque personnelle requise.")
+              prefix = f"/users/{user_id}"
+              col = folder_key(prefix, folders)
+              matches = []
+              for item in z_pages(f"{prefix}/collections/{col}/items/top", "Lecture de la collection cible"):
+                  d = item.get("data", {})
+                  if compact(d.get("title", "")) == compact(title) and valid_key(item.get("key")):
+                      if not d.get("DOI") or not doi or compact(d["DOI"].removeprefix("https://doi.org/")) == compact(doi):
+                          matches.append(item)
+              if not matches:
+                  raise Failure("Article exact absent de la collection cible ou DOI différent.")
+              print("ARTICLE EXACT DANS LA COLLECTION : OK", flush=True)
+              found = None
+              attempts = 0
+              for item in matches:
+                  route = f"{prefix}/items/{item['key']}/children"
+                  attachments = [a for a in z_pages(route, "Lecture des pièces jointes")
+                                 if valid_key(a.get("key")) and a.get("data", {}).get("itemType") == "attachment"
+                                 and a["data"].get("contentType") == "application/pdf"
+                                 and a["data"].get("linkMode") in ("imported_url", "imported_file")]
+                  for att in attachments:
+                      attempts += 1
+                      if attempts > 5:
+                          break
+                      try:
+                          pdf = download_pdf(prefix, att["key"])
+                      except APIError as exc:
+                          if exc.status == 404:
+                              continue
+                          raise
+                      pages = extract_pages(pdf)
+                      first_pages = compact("".join(pages[:2]))
+                      if compact(title) in first_pages or (doi and compact(doi) in first_pages):
+                          found = (pdf, pages)
+                          break
+                  if found or attempts > 5:
+                      break
+              if not found:
+                  raise Failure("Aucun PDF synchronisé ne correspond au titre ou au DOI sur les premières pages.")
+              pdf, pages = found
+              print("PDF D'ORIGINE TELECHARGE ET IDENTITE VERIFIEE : OK", flush=True)
+              if sum(len(p.strip()) for p in pages) < 100:
+                  raise Failure("Le texte extrait est insuffisant.")
+              print(f"EXTRACTION PDF : OK ({len(pages)} pages physiques)", flush=True)
+          
+              blocks = []
+              pdf_copied = False
+              if len(pdf) <= MAX_NOTION_PDF:
+                  try:
+                      pdf_id = upload("zotero-article-test.pdf", "application/pdf", pdf)
+                      blocks.append(attachment_block("pdf", pdf_id))
+                      pdf_copied = True
+                  except APIError as exc:
+                      if exc.status not in (400, 413):
+                          raise
+                      print("NOTION : le PDF est refusé (limite ou format). Transfert du texte paginé.", flush=True)
+              if not pdf_copied or len(pdf) > MAX_READER_FILE:
+                  paginated = "\n\n".join(f"--- PAGE PHYSIQUE PDF {i} ---\n{p}" for i, p in enumerate(pages, 1)).encode("utf-8")
+                  if len(paginated) > MAX_READER_FILE:
+                      raise Failure("Le texte paginé dépasse la limite de lecture du test.")
+                  text_id = upload("zotero-article-test-texte.txt", "text/plain", paginated)
+                  blocks.append(attachment_block("file", text_id))
+              result = n_request("PATCH", f"/blocks/{page_id}/children", "Ajout à la page privée", {"children":blocks})
+              if len(result.get("results", [])) != len(blocks):
+                  raise Failure("Notion n'a pas confirmé tous les blocs.")
+              print("COPIE PDF NOTION : " + ("OK" if pdf_copied else "NON (texte uniquement)"), flush=True)
+              print("CONTENU DISPONIBLE DANS LA PAGE PRIVEE : OK", flush=True)
+              print("FIN : aucun contenu d'article, titre, chemin ou identifiant privé publié dans GitHub.", flush=True)
+          
+          if __name__ == "__main__":
+              try:
+                  main()
+              except Failure as exc:
+                  print("ECHEC : " + str(exc), file=sys.stderr)
+                  sys.exit(1)
+              except Exception as exc:
+                  # Never log response bodies, filenames, URLs, credentials or private content.
+                  print("ECHEC TECHNIQUE : " + type(exc).__name__, file=sys.stderr)
+                  sys.exit(1)
+          PY
