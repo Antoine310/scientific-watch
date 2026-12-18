@@ -5,7 +5,8 @@ Programme Python local : **Notion → recherche de PDF accessibles → Google Dr
 ## Ce que le programme fait
 
 - Déduplique les références par DOI, puis par titre normalisé et année compatible ; fusionne les thèmes. Priorité aux références marquées Haute.
-- Recherche un PDF déjà présent dans Zotero Web, une copie déjà créée par le programme dans Drive, un PDF ajouté manuellement et des copies publiques (DOI via Unpaywall, Crossref pour retrouver le DOI, liens PDF Notion, arXiv, IACR ePrint, HAL ; OpenAlex en option).
+- Recherche un PDF déjà présent dans Zotero Web, une copie déjà créée par le programme dans Drive, un PDF ajouté manuellement et des copies publiques (DOI via Unpaywall, Crossref pour retrouver le DOI, liens PDF Notion, arXiv, IACR ePrint, HAL, USENIX, archives DSpace et pages officielles d’articles ; OpenAlex en option).
+- Tente également les anciens liens HTTP en HTTPS, et détecte les liens PDF publics dans les métadonnées et les pages d’articles lorsqu’aucune copie directe n’a été trouvée (requêtes bornées, sans connexion ni contournement des accès restreints).
 - Valide le PDF (lecture des premières pages, titre ou DOI, texte extractible, taille au plus 50 Mio). Ne contourne pas les paywalls ni les obstacles d'accès ; ne télécharge pas de simples pages HTML.
 - Dépose chaque PDF vérifié dans un dossier local **privé** synchronisé par Google Drive pour ordinateur, puis joint le PDF à la référence Zotero avec l'API Zotero Web. Les références et les pièces jointes existantes ne sont ni remplacées ni supprimées.
 - Classe les références importées dans la collection personnelle **Veille scientifique**, avec une sous-collection par thème Notion (une même référence peut appartenir à plusieurs collections). Les articles sans thème vont dans **Sans thème**.

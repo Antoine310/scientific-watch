@@ -21,9 +21,10 @@ import time
 import unicodedata
 import uuid
 from dataclasses import asdict, dataclass, field
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, unquote, urlencode, urljoin, urlsplit
+from urllib.parse import quote, unquote, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 NOTION = "https://api.notion.com/v1"
@@ -128,6 +129,19 @@ def setting(name, prompt, default=""):
     return default
 
 
+def https_url(value):
+    """Upgrade old HTTP references to HTTPS without ever requesting plain HTTP."""
+    try:
+        p = urlsplit(str(value or "").strip())
+        if p.scheme not in {"http", "https"} or not p.hostname or p.username or p.password:
+            return ""
+        if p.port not in {None, 443}:
+            return ""
+        return urlunsplit(("https", p.netloc, p.path, p.query, ""))
+    except (ValueError, AttributeError):
+        return ""
+
+
 def public_https(url):
     """Reject credentials, localhost, private IPs and unsafe protocols/ports.
     Recheck redirects; public DNS validation is not a DNS-rebinding guarantee.
@@ -217,7 +231,9 @@ def download_public(url, user_agent):
                 return data
         except HTTPError as exc:
             if exc.code in (301, 302, 303, 307, 308) and exc.headers.get("Location"):
-                url = urljoin(url, exc.headers["Location"])
+                url = https_url(urljoin(url, exc.headers["Location"]))
+                if not url:
+                    raise PipelineError("Redirection non publique HTTPS refusée.")
                 continue
             if exc.code == 429:
                 wait_header(exc.headers)
@@ -225,6 +241,117 @@ def download_public(url, user_agent):
         except (URLError, TimeoutError, OSError):
             raise PipelineError("Source PDF: réseau indisponible.") from None
     raise PipelineError("Trop de redirections.")
+
+
+def pdf_link_shape(url):
+    try:
+        path = urlsplit(url).path.lower().rstrip("/")
+        return (path.endswith(".pdf") or path.endswith("/pdf")
+                or bool(re.search(r"/bitstreams/[0-9a-f-]{36}/(?:download|content)$", path)))
+    except ValueError:
+        return False
+
+
+class PDFLinks(HTMLParser):
+    """Recognize actual publicly advertised document links, not arbitrary scripts."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.preferred = []
+        self.links = []
+        self.anchor = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "meta":
+            key = (a.get("name") or a.get("property") or "").lower()
+            value = a.get("content") or ""
+            if key in {"citation_pdf_url", "bepress_citation_pdf_url", "eprints.document_url", "og:pdf"} and value:
+                self.preferred.append(value)
+            elif key in {"dc.identifier", "dc.identifier.uri", "dc.relation"} and pdf_link_shape(value):
+                self.preferred.append(value)
+        elif tag == "link" and (a.get("type") or "").lower().split(";")[0] == "application/pdf":
+            if a.get("href"):
+                self.preferred.append(a["href"])
+        elif tag == "a":
+            href = a.get("href") or ""
+            self.anchor = [href, " ".join((a.get("title") or "", a.get("aria-label") or ""))]
+        elif tag == "img" and self.anchor:
+            self.anchor[1] += " " + (a.get("alt") or "")
+
+    def handle_data(self, data):
+        if self.anchor:
+            self.anchor[1] += " " + data[:300]
+
+    def handle_endtag(self, tag):
+        if tag != "a" or not self.anchor:
+            return
+        href, label = self.anchor
+        self.anchor = None
+        context = (urlsplit(href).path + " " + label).lower()
+        if re.search(r"slide|poster|supplement|appendix|appendices|copyright|license|proceedings[-_ ](?:full|interior)", context):
+            return
+        if pdf_link_shape(href) or ("pdf" in label.lower() and any(word in label.lower() for word in ("download", "full text", "télécharger"))):
+            if href:
+                self.links.append(href)
+
+
+def landing_pdf_links(html, url):
+    parser = PDFLinks()
+    try:
+        parser.feed(html)
+        parser.close()
+    except (ValueError, TypeError):
+        # A malformed page is not sufficient evidence for a candidate.
+        return []
+    found = {}
+    for value in parser.preferred + parser.links:
+        link = https_url(urljoin(url, value))
+        if link and link != url:
+            found.setdefault(link, None)
+    return list(found)[:8]
+
+
+def read_landing(url, user_agent):
+    """Read public page metadata/links, or an actual PDF served by the URL.
+
+    No cookies, JavaScript, publisher login, CAPTCHA handling or paywall bypass.
+    """
+    for _ in range(6):
+        public_https(url)
+        req = Request(url, headers={"User-Agent": user_agent, "Accept": "text/html,application/pdf;q=0.9"})
+        try:
+            with HTTP.open(req, timeout=45) as response:
+                prefix = response.read(1024)
+                if b"%PDF-" in prefix:
+                    declared = response.headers.get("Content-Length")
+                    if declared and declared.isdecimal() and int(declared) > MAX_PDF:
+                        raise PipelineError("PDF supérieur à 50 Mio.")
+                    body = prefix + response.read(MAX_PDF + 1 - len(prefix))
+                    if len(body) > MAX_PDF:
+                        raise PipelineError("PDF supérieur à 50 Mio.")
+                    return body, []
+                if "html" not in response.headers.get("Content-Type", "").lower() and b"<html" not in prefix.lower() and b"<!doctype html" not in prefix.lower():
+                    raise PipelineError("Page sans PDF ni métadonnées HTML.")
+                body = prefix + response.read(3_000_000 - len(prefix))
+                charset = response.headers.get_content_charset() or "utf-8"
+                try:
+                    html = body.decode(charset, errors="replace")
+                except LookupError:
+                    html = body.decode("utf-8", errors="replace")
+                return None, landing_pdf_links(html, url)
+        except HTTPError as exc:
+            if exc.code in (301, 302, 303, 307, 308) and exc.headers.get("Location"):
+                url = https_url(urljoin(url, exc.headers["Location"]))
+                if not url:
+                    raise PipelineError("Redirection non publique HTTPS refusée.")
+                continue
+            if exc.code == 429:
+                wait_header(exc.headers)
+            raise ApiError("Page article", exc.code) from None
+        except (URLError, TimeoutError, OSError):
+            raise PipelineError("Page article : réseau indisponible ou délai dépassé.") from None
+    raise PipelineError("Page article : trop de redirections.")
+
 
 
 @dataclass
@@ -339,6 +466,14 @@ def dedup_papers(papers):
     return sorted(result, key=lambda p: (p.priority.casefold() == "haute", p.relevance, p.year), reverse=True)
 
 
+def pdf_title_key(value):
+    # Equivalent acronym used in conference and arXiv titles; do not apply to
+    # bibliographic de-duplication, which keeps separate DOI versions distinct.
+    text = re.sub(r"\bTEEs\b", "trusted execution environments", str(value or ""), flags=re.I)
+    text = re.sub(r"\bTEE\b", "trusted execution environment", text, flags=re.I)
+    return compact(text)
+
+
 def validate_pdf(data, paper):
     if not data or len(data) > MAX_PDF or b"%PDF-" not in data[:1024]:
         return False, "signature PDF invalide"
@@ -347,14 +482,16 @@ def validate_pdf(data, paper):
         reader = PdfReader(io.BytesIO(data), strict=False)
         if reader.is_encrypted:
             return False, "PDF chiffré"
-        sample = " ".join((reader.pages[n].extract_text() or "") for n in range(min(3, len(reader.pages))))
+        extracted = [(reader.pages[n].extract_text() or "") for n in range(min(3, len(reader.pages)))]
+        sample = " ".join(extracted)
         meta_title = (reader.metadata.title or "") if reader.metadata else ""
-        body = compact(sample)
+        body = pdf_title_key(sample)
         # Match title on the first pages, or exact DOI there. Metadata title alone is
         # insufficient when there is no extractable text.
         has_text = len(body) >= 100
-        title_ok = len(compact(paper.title)) >= 15 and (compact(paper.title) in body or same_title(meta_title, paper.title))
-        doi_ok = bool(paper.doi and compact(paper.doi) in body)
+        title = pdf_title_key(paper.title)
+        title_ok = len(title) >= 15 and (title in body or pdf_title_key(meta_title) == title)
+        doi_ok = bool(paper.doi and extracted and compact(paper.doi) in compact(extracted[0]))
         if has_text and (title_ok or doi_ok):
             return True, f"{len(reader.pages)} pages"
         return False, "titre/DOI non confirmé sur les premières pages"
@@ -365,7 +502,7 @@ def validate_pdf(data, paper):
 def direct_candidates(paper):
     """Only direct PDF links and conventional public repository PDF endpoints."""
     urls = []
-    u = paper.url.strip()
+    u = https_url(paper.url)
     if u:
         try:
             p = urlsplit(u)
@@ -379,6 +516,10 @@ def direct_candidates(paper):
                     urls.append((u, "arXiv"))
                 if host == "eprint.iacr.org" and re.fullmatch(r"/\d{4}/\d+", path):
                     urls.append(("https://eprint.iacr.org" + path + ".pdf", "IACR ePrint"))
+                # USENIX's public conference papers commonly have this filename.
+                usenix = re.fullmatch(r"/conference/([a-z0-9]+)/(?:technical-sessions/)?presentation/([a-z0-9_-]+)/?", path, re.I)
+                if host in {"usenix.org", "www.usenix.org"} and usenix:
+                    urls.append((f"https://www.usenix.org/system/files/{usenix[1]}-{usenix[2]}.pdf", "USENIX"))
                 if host in {"hal.science", "hal.archives-ouvertes.fr"} and re.fullmatch(r"/(?:hal|halshs|inria|tel)-[0-9]+(?:v[0-9]+)?/?", path):
                     urls.append(("https://hal.science" + path.rstrip("/") + "/document", "HAL"))
         except (ValueError, AttributeError):
@@ -429,6 +570,12 @@ class Resolver:
     def candidates(self, paper, metadata):
         errors = []
         urls = direct_candidates(paper)
+        landings = []
+        if paper.url:
+            landings.append((paper.url, "page Notion"))
+            parsed = urlsplit(https_url(paper.url))
+            if parsed.hostname in {"hdl.handle.net", "handle.net"} and re.fullmatch(r"/1721\.1/\d+/?", parsed.path):
+                landings.append(("https://dspace.mit.edu/handle" + parsed.path.rstrip("/"), "MIT DSpace"))
         doi = paper.doi or norm_doi(metadata.get("DOI"))
         if doi:
             try:
@@ -438,6 +585,8 @@ class Resolver:
                 for loc in locations:
                     if loc and loc.get("url_for_pdf"):
                         urls.append((loc["url_for_pdf"], "Unpaywall"))
+                    if loc and loc.get("url_for_landing_page"):
+                        landings.append((loc["url_for_landing_page"], "Unpaywall (page)"))
             except PipelineError as exc:
                 errors.append(str(exc))
         if self.openalex_key:
@@ -457,30 +606,82 @@ class Resolver:
                                     or not compatible_year(year_of(work.get("publication_year")), paper.year)):
                         continue
                     for loc in [work.get("best_oa_location")] + (work.get("locations") or []):
-                        if loc and loc.get("is_oa") and loc.get("pdf_url"):
-                            urls.append((loc["pdf_url"], "OpenAlex"))
+                        if loc and loc.get("is_oa"):
+                            if loc.get("pdf_url"):
+                                urls.append((loc["pdf_url"], "OpenAlex"))
+                            if loc.get("landing_page_url"):
+                                landings.append((loc["landing_page_url"], "OpenAlex (page)"))
             except PipelineError as exc:
                 errors.append(str(exc))
-        unique = {}
-        for url, source in urls:
-            if isinstance(url, str) and url.startswith("https://"):
-                unique.setdefault(url, source)
-        return list(unique.items()), errors
+        # DOI publisher landing page and Crossref primary resource are public
+        # bibliographic pointers, not authorization to access restricted full text.
+        primary = (metadata.get("resource") or {}).get("primary") or {}
+        if primary.get("URL"):
+            landings.append((primary["URL"], "Crossref (page)"))
+        for raw, _ in list(landings):
+            page = urlsplit(https_url(raw))
+            if page.hostname in {"mdpi.com", "www.mdpi.com"} and re.fullmatch(r"/[0-9]{4}-[0-9Xx]{4}/[0-9]+/[0-9]+/[0-9]+/?", page.path):
+                urls.append(("https://www.mdpi.com" + page.path.rstrip("/") + "/pdf", "MDPI"))
+        if metadata.get("URL"):
+            landings.append((metadata["URL"], "Crossref (page)"))
+        if doi:
+            landings.append(("https://doi.org/" + quote(doi, safe="/"), "DOI (page)"))
+        # Handle repositories can serve a redirect or a linked DSpace bitstream.
+        def clean(items):
+            unique = {}
+            for url, source in items:
+                url = https_url(url)
+                if url:
+                    unique.setdefault(url, source)
+            return list(unique.items())
+        return clean(urls), clean(landings), errors
 
     def find(self, paper, metadata):
-        candidates, errors = self.candidates(paper, metadata)
+        candidates, landings, errors = self.candidates(paper, metadata)
         assessment = Paper(**asdict(paper))
         if not assessment.doi:
             assessment.doi = norm_doi(metadata.get("DOI"))
-        for url, source in candidates[:12]:
+        attempted = set()
+
+        def attempt(url, source):
+            if url in attempted or len(attempted) >= 20:
+                return None
+            attempted.add(url)
             try:
                 self.pause()
                 data = download_public(url, self.ua)
                 ok, reason = validate_pdf(data, assessment)
                 if ok:
-                    # Only resolver name is retained; URLs can carry temporary secrets.
                     return data, source, reason
                 errors.append(f"{source}: {reason}")
+            except PipelineError as exc:
+                errors.append(f"{source}: {exc}")
+            return None
+
+        for url, source in candidates[:12]:
+            found = attempt(url, source)
+            if found:
+                return found
+
+        # Only visit public article/archive landing pages after the direct
+        # candidates fail. Bound total requests, links and response sizes.
+        for url, source in landings[:6]:
+            if url in attempted or len(attempted) >= 20:
+                continue
+            try:
+                self.pause()
+                data, links = read_landing(url, self.ua)
+                if data:
+                    ok, reason = validate_pdf(data, assessment)
+                    if ok:
+                        return data, source, reason
+                    errors.append(f"{source}: {reason}")
+                if not links and not data:
+                    errors.append(f"{source}: aucun lien PDF public identifié")
+                for pdf_url in links:
+                    found = attempt(pdf_url, source)
+                    if found:
+                        return found
             except PipelineError as exc:
                 errors.append(f"{source}: {exc}")
         return None, "", "; ".join(dict.fromkeys(errors))[:700] or "Aucune URL PDF ouverte identifiée"
@@ -1035,7 +1236,8 @@ def process(paper, state, resolver, zotero, drive, manual_dir):
     except ApiError as exc:
         if exc.status in (403, 413):
             zotero.storage_blocked = True
-        state.set(pid, status="zotero_pending", detail=str(exc))
+        detail = str(exc) + (" — quota de stockage Zotero insuffisant ; PDF conservé dans Drive." if exc.status == 413 else "")
+        state.set(pid, status="zotero_pending", detail=detail)
     except PipelineError as exc:
         state.set(pid, status="zotero_pending", detail=str(exc))
 

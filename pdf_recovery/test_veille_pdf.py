@@ -69,6 +69,53 @@ class TestPipeline(unittest.TestCase):
         p = v.Paper(TITLE, url="https://arxiv.org/abs/2502.12345")
         self.assertIn(("https://arxiv.org/pdf/2502.12345", "arXiv"), v.direct_candidates(p))
 
+    def test_http_repository_upgraded(self):
+        p = v.Paper(TITLE, url="http://arxiv.org/abs/2502.12345v1")
+        self.assertIn(("https://arxiv.org/pdf/2502.12345v1", "arXiv"), v.direct_candidates(p))
+        self.assertEqual(v.https_url("http://example.org/a.pdf#page=1"), "https://example.org/a.pdf")
+        self.assertEqual(v.https_url("http://name:secret@example.org/article"), "")
+        self.assertEqual(v.https_url("file:///etc/passwd"), "")
+
+    def test_usenix_public_link(self):
+        p = v.Paper(TITLE, url="https://www.usenix.org/conference/osdi21/presentation/author")
+        self.assertIn(("https://www.usenix.org/system/files/osdi21-author.pdf", "USENIX"), v.direct_candidates(p))
+
+    def test_public_page_parser(self):
+        html = """
+        <meta name="citation_pdf_url" content="http://example.org/article.pdf">
+        <a href="/paper.pdf">PDF</a>
+        <a href="/slides.pdf">Download slides</a>
+        <a href="/bitstreams/12345678-1234-1234-1234-123456789012/download">Download</a>
+        <a href="javascript:alert(1)">Download PDF</a>
+        """
+        links = v.landing_pdf_links(html, "https://example.org/landing")
+        self.assertEqual(links, [
+            "https://example.org/article.pdf",
+            "https://example.org/paper.pdf",
+            "https://example.org/bitstreams/12345678-1234-1234-1234-123456789012/download",
+        ])
+
+    def test_dspace_handle_fallback(self):
+        p = v.Paper(TITLE, url="http://hdl.handle.net/1721.1/12345")
+        resolver = v.Resolver("test@example.org", "")
+        _, landings, _ = resolver.candidates(p, {})
+        self.assertIn(("https://dspace.mit.edu/handle/1721.1/12345", "MIT DSpace"), landings)
+
+    def test_landing_fallback(self):
+        p = v.Paper(TITLE, url="https://example.org/article")
+        resolver = v.Resolver("test@example.org", "")
+        with patch.object(resolver, "pause"), patch.object(v, "read_landing", return_value=(None, ["https://example.org/pdf"])), patch.object(v, "download_public", return_value=self.pdf) as fetch:
+            data, source, _ = resolver.find(p, {})
+        self.assertEqual(data, self.pdf)
+        self.assertEqual(source, "page Notion")
+        self.assertEqual(fetch.call_args.args[0], "https://example.org/pdf")
+
+    def test_title_acronym_validation(self):
+        formal = v.Paper("An Open Framework for Trusted Execution Environments")
+        self.assertTrue(v.validate_pdf(pdf("An Open Framework for TEEs"), formal)[0])
+        self.assertFalse(v.validate_pdf(pdf("Different Framework for Other TEEs"), formal)[0])
+        self.assertFalse(v.same_title("An Open Framework for TEEs", formal.title))
+
     def test_checkpoint_and_report(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
