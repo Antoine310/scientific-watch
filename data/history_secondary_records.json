@@ -115,6 +115,23 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1007/978-3-031-09357-9_7": {
+    "doi": "https://doi.org/10.1007/978-3-031-09357-9_7",
+    "publication_date": "2022-06-30",
+    "publication_date_precision": "day",
+    "publication_date_source": "2022-06-30",
+    "publication_type": "conference",
+    "publication_venue": "EuroCybersec 2021 — Security in Computer and Information Sciences",
+    "score": 68,
+    "source": "https://doi.org/10.1007/978-3-031-09357-9_7",
+    "summary": "Roland Nagy, Márton Bak, Dorottya Papp et Levente Buttyán proposent une attestation hybride utilisant un TEE pour isoler l'attesteur et ses secrets, avec des vérifications d'intégrité en mémoire et en stockage persistant. Le prototype ARM/OP-TEE sous QEMU souligne des limites de fiabilité liées aux opérations déléguées au système non fiable et à l'exécution concurrente sur plusieurs cœurs. Intérêt : comparer les garanties d'atomicité et de fraîcheur des mesures lors d'une attestation dynamique dans Keystone ; transfert architectural à démontrer. Actes EuroCybersec 2021 publiés en juin 2022.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves",
+      "T04 — Runtime Attestation"
+    ],
+    "title": "T-RAID: TEE-based Remote Attestation for IoT Devices",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1007/978-3-031-52947-4_5": {
     "publication_date": "2024-01-21",
     "publication_date_note": "",
@@ -351,6 +368,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1007/s10922-025-09983-4": {
+    "doi": "https://doi.org/10.1007/s10922-025-09983-4",
+    "publication_date": "2025-10-17",
+    "publication_date_precision": "day",
+    "publication_date_source": "2025-10-17",
+    "publication_type": "journal",
+    "publication_venue": "Journal of Network and Systems Management",
+    "score": 72,
+    "source": "https://doi.org/10.1007/s10922-025-09983-4",
+    "summary": "Jacopo Catalano, Enrico Bravi, Silvia Sisinni et Antonio Lioy étendent Enarx afin de mesurer l'intégrité de l'application WebAssembly en plus de celle de son environnement TEE et de transmettre une preuve à un vérificateur central. L'évaluation sur SGX2 rapporte environ 1,4 s de latence additionnelle (57 %), principalement attribuée aux communications réseau plutôt qu'aux opérations cryptographiques. Intérêt : séparation de la mesure de l'environnement et de celle de la charge utile, et méthodologie de ventilation des coûts de lancement, transférables à Keystone. Aucune accélération du lancement ni implémentation RISC-V n'est démontrée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Enabling Integrity Measurement for Secure Applications in the Enarx Framework",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1007/s11265-021-01732-5": {
     "publication_date": "2022-01-06",

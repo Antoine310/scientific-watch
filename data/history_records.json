@@ -52,6 +52,23 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1007/978-3-032-40118-2_5": {
+    "doi": "https://doi.org/10.1007/978-3-032-40118-2_5",
+    "publication_date": "2026-10-22",
+    "publication_date_precision": "day",
+    "publication_date_source": "2026-10-22",
+    "publication_type": "conference",
+    "publication_venue": "ISoLA 2026 — Leveraging Applications of Formal Methods, Verification and Validation",
+    "score": 80,
+    "source": "https://doi.org/10.1007/978-3-032-40118-2_5",
+    "summary": "Téo Biton, Nikolai Kosmatov, Olivier Gilles, Daniel Gracia Pérez et Sébastien Pillement vérifient formellement Heatseeker, un mécanisme de détection dynamique d'attaques par réutilisation de code dont le prototype matériel antérieur est intégré à CVA6. Le modèle C et CBMC permettent de prouver les propriétés de détection sous des invariants et hypothèses explicites. Intérêt : méthodologie de vérification des observables de flot de contrôle pour compléter une attestation à l'exécution sur RISC-V. Il s'agit de détection locale, non d'une preuve cryptographique de CFA ni d'une preuve du RTL complet. Publication en ligne le 22 octobre 2026 ; volume daté 2027.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves",
+      "T04 — Runtime Attestation"
+    ],
+    "title": "Formal Verification of the Heatseeker Technique for Detection of Code-Reuse Attacks",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1007/978-981-15-6401-7_10-1": {
     "doi": "https://doi.org/10.1007/978-981-15-6401-7_10-1",
     "publication_date": "2023-05-25",
@@ -143,6 +160,23 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1007/s11227-024-06194-7": {
+    "doi": "https://doi.org/10.1007/s11227-024-06194-7",
+    "publication_date": "2024-05-29",
+    "publication_date_precision": "day",
+    "publication_date_source": "2024-05-29",
+    "publication_type": "journal",
+    "publication_venue": "The Journal of Supercomputing",
+    "score": 95,
+    "source": "https://doi.org/10.1007/s11227-024-06194-7",
+    "summary": "Yusuf Yamak, Suleyman Tosun et Murat Aydos proposent une extension de DICE combinant des mesures périodiques du firmware par un moteur de hachage matériel et une mémoire OTP protégeant des paramètres critiques. Le prototype repose sur Ibex RISC-V et mbedTLS, avec évaluation sur FPGA ; les auteurs rapportent la détection des attaques simulées avec un surcoût de surface négligeable. Intérêt : architecture de racine de confiance et complément dynamique à la mesure initiale, directement transférables à l'étude de DICE dans les TEE RISC-V. L'intégration Keystone et l'isolation temporelle ne sont pas démontrées.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves",
+      "T04 — Runtime Attestation"
+    ],
+    "title": "DICEguard: enhancing DICE security for IoT devices with periodic memory forensics",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1007/s13369-025-10215-9": {
     "doi": "https://doi.org/10.1007/s13369-025-10215-9",
