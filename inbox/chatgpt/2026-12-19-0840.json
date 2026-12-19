@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "DICEguard: enhancing DICE security for IoT devices with periodic memory forensics",
+      "url": "https://doi.org/10.1007/s11227-024-06194-7",
+      "doi": "10.1007/s11227-024-06194-7",
+      "publication_date": "2024-05-29",
+      "score": 95,
+      "summary": "Yusuf Yamak, Suleyman Tosun et Murat Aydos proposent une extension de DICE combinant des mesures périodiques du firmware par un moteur de hachage matériel et une mémoire OTP protégeant des paramètres critiques. Le prototype repose sur Ibex RISC-V et mbedTLS, avec évaluation sur FPGA ; les auteurs rapportent la détection des attaques simulées avec un surcoût de surface négligeable. Intérêt : architecture de racine de confiance et complément dynamique à la mesure initiale, directement transférables à l'étude de DICE dans les TEE RISC-V. L'intégration Keystone et l'isolation temporelle ne sont pas démontrées.",
+      "venue": "The Journal of Supercomputing",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "Formal Verification of the Heatseeker Technique for Detection of Code-Reuse Attacks",
+      "url": "https://doi.org/10.1007/978-3-032-40118-2_5",
+      "doi": "10.1007/978-3-032-40118-2_5",
+      "publication_date": "2026-10-22",
+      "score": 80,
+      "summary": "Téo Biton, Nikolai Kosmatov, Olivier Gilles, Daniel Gracia Pérez et Sébastien Pillement vérifient formellement Heatseeker, un mécanisme de détection dynamique d'attaques par réutilisation de code dont le prototype matériel antérieur est intégré à CVA6. Le modèle C et CBMC permettent de prouver les propriétés de détection sous des invariants et hypothèses explicites. Intérêt : méthodologie de vérification des observables de flot de contrôle pour compléter une attestation à l'exécution sur RISC-V. Il s'agit de détection locale, non d'une preuve cryptographique de CFA ni d'une preuve du RTL complet. Publication en ligne le 22 octobre 2026 ; volume daté 2027.",
+      "venue": "ISoLA 2026 — Leveraging Applications of Formal Methods, Verification and Validation",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "Enabling Integrity Measurement for Secure Applications in the Enarx Framework",
+      "url": "https://doi.org/10.1007/s10922-025-09983-4",
+      "doi": "10.1007/s10922-025-09983-4",
+      "publication_date": "2025-10-17",
+      "score": 72,
+      "summary": "Jacopo Catalano, Enrico Bravi, Silvia Sisinni et Antonio Lioy étendent Enarx afin de mesurer l'intégrité de l'application WebAssembly en plus de celle de son environnement TEE et de transmettre une preuve à un vérificateur central. L'évaluation sur SGX2 rapporte environ 1,4 s de latence additionnelle (57 %), principalement attribuée aux communications réseau plutôt qu'aux opérations cryptographiques. Intérêt : séparation de la mesure de l'environnement et de celle de la charge utile, et méthodologie de ventilation des coûts de lancement, transférables à Keystone. Aucune accélération du lancement ni implémentation RISC-V n'est démontrée.",
+      "venue": "Journal of Network and Systems Management",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "T-RAID: TEE-based Remote Attestation for IoT Devices",
+      "url": "https://doi.org/10.1007/978-3-031-09357-9_7",
+      "doi": "10.1007/978-3-031-09357-9_7",
+      "publication_date": "2022-06-30",
+      "score": 68,
+      "summary": "Roland Nagy, Márton Bak, Dorottya Papp et Levente Buttyán proposent une attestation hybride utilisant un TEE pour isoler l'attesteur et ses secrets, avec des vérifications d'intégrité en mémoire et en stockage persistant. Le prototype ARM/OP-TEE sous QEMU souligne des limites de fiabilité liées aux opérations déléguées au système non fiable et à l'exécution concurrente sur plusieurs cœurs. Intérêt : comparer les garanties d'atomicité et de fraîcheur des mesures lors d'une attestation dynamique dans Keystone ; transfert architectural à démontrer. Actes EuroCybersec 2021 publiés en juin 2022.",
+      "venue": "EuroCybersec 2021 — Security in Computer and Information Sciences",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ]
+}
