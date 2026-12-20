@@ -15,7 +15,8 @@
     "inbox/chatgpt/2026-12-12-0844.json": "2026-12-12T07:44:39.723874+00:00",
     "inbox/chatgpt/2026-12-14-0846.json": "2026-12-14T07:47:04.726065+00:00",
     "inbox/chatgpt/2026-12-18-0843.json": "2026-12-18T07:45:52.414749+00:00",
-    "inbox/chatgpt/2026-12-19-0840.json": "2026-12-19T07:44:00.517081+00:00"
+    "inbox/chatgpt/2026-12-19-0840.json": "2026-12-19T07:44:00.517081+00:00",
+    "inbox/chatgpt/2026-12-20-0844.json": "2026-12-20T07:47:48.641449+00:00"
   },
   "published": {
     "doi:10.1007/978-3-031-09357-9_7": {
@@ -174,6 +175,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1145/3613424.3614254": {
+      "added_at": "2026-12-20",
+      "doi": "https://doi.org/10.1145/3613424.3614254",
+      "publication_date": "2023-10-28",
+      "publication_date_precision": "day",
+      "publication_date_source": "2023-10-28",
+      "publication_type": "conference",
+      "publication_venue": "56th Annual IEEE/ACM International Symposium on Microarchitecture (MICRO 2023)",
+      "score": 95,
+      "source": "https://doi.org/10.1145/3613424.3614254",
+      "summary": "Marcelo Orenes-Vera, Hyunsung Yun, Nils Wistoff, Gernot Heiser, Luca Benini, David Wentzlaff et Margaret Martonosi proposent une méthode de vérification formelle au niveau RTL pour découvrir automatiquement les canaux cachés dans les ressources matérielles partagées temporellement. La méthode recherche des différences d'exécution dues à l'état microarchitectural résiduel après changement de contexte et produit des traces témoins. L'évaluation couvre quatre designs ouverts, dont deux cœurs RISC-V, notamment CVA6, et deux accélérateurs. Intérêt direct pour la validation des contre-mesures de purge et d'isolation temporelle de CVA6 et pour l'analyse de l'état résiduel susceptible de compromettre une RoT. Ne constitue pas une preuve globale de sécurité d'une RoT intégrée.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "AutoCC: Automatic Discovery of Covert Channels in Time-Shared Hardware",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.14722/ndss.2019.23420": {
@@ -453,6 +471,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "PULSAR-V: I/O-Aware Post-Update Attestation for RISC-V",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:r5detectdetectingcontrolflowattacksfromstandardriscvenclaves": {
+      "added_at": "2026-12-20",
+      "publication_date": "2024-04-04",
+      "publication_date_precision": "day",
+      "publication_date_source": "2024-04-04",
+      "publication_type": "preprint",
+      "publication_venue": "arXiv (2404.03771)",
+      "score": 87,
+      "source": "https://arxiv.org/abs/2404.03771",
+      "summary": "Prépublication de Davide Bove et Lukas Panzer. R5Detect combine une pile fantôme protégée en mémoire et une détection heuristique des violations du flot de contrôle à l'aide des compteurs matériels de performance sur des architectures RISC-V standard sans modification matérielle. Les auteurs rapportent un surcoût moyen inférieur à 5 % pour les logiciels ordinaires évalués. Intérêt pour l'extension de la surveillance à l'exécution dans les TEE RISC-V et la comparaison avec une approche CFA fondée sur les HPC. La détection locale heuristique ne constitue pas à elle seule une attestation cryptographique distante ; aucune validation par les pairs n'a été confirmée.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "R5Detect: Detecting Control-Flow Attacks from Standard RISC-V Enclaves",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:randomizedcachesinhardwarechallengesandtradeoffs": {

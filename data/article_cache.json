@@ -66784,6 +66784,14 @@
       "title": "Interruptible Remote Attestation of Low-end IoT Microcontrollers via Performance Counters",
       "updated_at": "2026-11-06T14:15:36.113464+00:00"
     },
+    "doi:10.1145/3613424.3614254": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 95,
+      "status": "imported",
+      "title": "AutoCC: Automatic Discovery of Covert Channels in Time-Shared Hardware",
+      "updated_at": "2026-12-20T07:47:48.472896+00:00"
+    },
     "doi:10.1145/3613424.3614279": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -103631,6 +103639,14 @@
       "status": "rejected",
       "title": "Qubes OS Security in the Public Record",
       "updated_at": "2026-11-02T19:56:52.622978+00:00"
+    },
+    "title:r5detectdetectingcontrolflowattacksfromstandardriscvenclaves": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 87,
+      "status": "imported",
+      "title": "R5Detect: Detecting Control-Flow Attacks from Standard RISC-V Enclaves",
+      "updated_at": "2026-12-20T07:47:48.571757+00:00"
     },
     "title:raceteeenablinginteroperabilityofconfidentialsmartcontracts": {
       "category": "secondaire",
