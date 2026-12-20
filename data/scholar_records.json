@@ -12,6 +12,13 @@
     "summary": "Cet article présente un framework de chiffrement mémoire pour RISC-V dédié au computing confidentiel, assurant la protection des données au repos et en transit. Il intègre un démarrage sécurisé authentifié (boot-crypt) et un chiffrement mémoire à l'exécution (mem-crypt) pour réduire l'impact sur les performances, évalué sur FPGA et ASIC.",
     "title": "A RISC-V Memory Encryption Framework for Confidential Computing"
   },
+  "title:asystematicunderstandingofhiddenpmueventsthegoodthebadandtheugly": {
+    "group": "primary",
+    "score": 82,
+    "source": "https://ieeexplore.ieee.org/abstract/document/11844032/",
+    "summary": "Cette étude analyse les événements non documentés des unités de surveillance des performances (PMU) sur 12 processeurs (Intel, AMD, ARM). Les auteurs proposent un cadre automatisé d'analyse par sondage au niveau des instructions, combiné à un clustering par apprentissage automatique, pour identifier ces événements cachés, évaluer leur double rôle sécuritaire dans la détection d'attaques par exécution transitoire et la création de canaux auxiliaires, et caractériser leur comportement microarchitectural.",
+    "title": "A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly"
+  },
   "title:direleakcrosssocketcachetimingchannelsexploitingmemorydirectory": {
     "group": "secondary",
     "score": 60,
@@ -43,6 +50,13 @@
     "source": "https://arxiv.org/pdf/2611.27567",
     "summary": "Mjolnir est un pipeline d'agents autonomes par LLM conçu pour identifier et reproduire des vulnérabilités dans le micrologiciel (firmware) et le RTL des racines de confiance (RoT). Évalué sur six cibles issues de Caliptra, OpenTitan et OpenPRoT, Mjolnir intègre le modèle de menace spécifique du projet et s'appuie sur des bancs de test matériels ou des simulateurs pour détecter des bugs de sécurité subtils (absence de crash) liés aux frontières de confiance et aux contre-mesures contre l'injection de fautes.",
     "title": "Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and RTL with Project-Grounded Agents"
+  },
+  "title:nestorawisecounsellorforbuildingthecloudedgetrustplane": {
+    "group": "primary",
+    "score": 82,
+    "source": "https://ieeexplore.ieee.org/iel8/8858/4358699/11849573.pdf",
+    "summary": "Cet article présente NESTOR, un cadre d'attestation hiérarchique et composite pour les environnements de type cloud-edge. Il établit un plan de confiance vérifiable à l'exécution en s'appuyant sur le Confidential Computing matériel, tout en proposant un modèle d'assurance à plusieurs niveaux. Le système utilise un mécanisme de sonde à deux niveaux et le schéma de signature de Merkle (MSS) pour garantir l'éligibilité et l'infalsifiabilité de l'agrégation des preuves à grande échelle.",
+    "title": "NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane"
   },
   "title:reconfiguringsystemlevelprotectionthroughboundeddelegationinriscvmcus": {
     "group": "primary",
