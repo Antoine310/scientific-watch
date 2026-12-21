@@ -38904,6 +38904,14 @@
       "title": "A 55nm 350MHz 328mW Secure RISC-V CPU for Lightweight Systems",
       "updated_at": "2026-11-09T14:37:21.998102+00:00"
     },
+    "doi:10.1109/isctis65944.2025.11065509": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 88,
+      "status": "imported",
+      "title": "Tag-based Two-path Data Cache Efficiently Achieves Cache Side Channel Attacks Immunity",
+      "updated_at": "2026-12-21T07:43:07.215561+00:00"
+    },
     "doi:10.1109/isdcs.2018.8379629": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -39719,6 +39727,14 @@
       "status": "rejected",
       "title": "EM Fault Injection on ARM and RISC-V",
       "updated_at": "2026-11-25T22:38:04.653879+00:00"
+    },
+    "doi:10.1109/isqed51717.2021.9424252": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 80,
+      "status": "imported",
+      "title": "Flush-Reload Attack and its Mitigation on an FPGA Based Compressed Cache Design",
+      "updated_at": "2026-12-21T07:43:08.186685+00:00"
     },
     "doi:10.1109/isqed51717.2021.9424260": {
       "category": "coeur",
@@ -53840,6 +53856,14 @@
       "title": "Update If You Dare: Demystifying Bare-Metal Device Firmware Update Security of Appified IoT Systems",
       "updated_at": "2026-11-06T03:38:12.021264+00:00"
     },
+    "doi:10.1109/tdsc.2025.3525628": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 94,
+      "status": "imported",
+      "title": "VeriCache: Formally Verified Fine-Grained Partitioned Cache for Side-Channel-Secure Enclaves",
+      "updated_at": "2026-12-21T07:43:06.831551+00:00"
+    },
     "doi:10.1109/tdsc.2025.3530140": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -55295,6 +55319,14 @@
       "status": "rejected",
       "title": "On Hardware Security Bug Code Fixes by Prompting Large Language Models",
       "updated_at": "2026-11-11T11:37:11.004190+00:00"
+    },
+    "doi:10.1109/tifs.2024.3452002": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 86,
+      "status": "imported",
+      "title": "SCAFinder: Formal Verification of Cache Fine-Grained Features for Side Channel Detection",
+      "updated_at": "2026-12-21T07:43:07.531597+00:00"
     },
     "doi:10.1109/tifs.2024.3484291": {
       "category": "secondaire",
@@ -105143,6 +105175,14 @@
       "status": "rejected",
       "title": "SoK: Secure Software-Based Multi-Domain Data Segregation",
       "updated_at": "2026-11-02T15:57:36.237231+00:00"
+    },
+    "title:soksoyouthinkyouknowallaboutsecurerandomizedcaches": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 82,
+      "status": "imported",
+      "title": "SoK: So, You Think You Know All About Secure Randomized Caches?",
+      "updated_at": "2026-12-21T07:43:07.821264+00:00"
     },
     "title:sokteeassistedconfidentialsmartcontract": {
       "category": "secondaire",
