@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "VeriCache: Formally Verified Fine-Grained Partitioned Cache for Side-Channel-Secure Enclaves",
+      "url": "https://doi.org/10.1109/TDSC.2025.3525628",
+      "doi": "10.1109/TDSC.2025.3525628",
+      "publication_date": "2025",
+      "score": 94,
+      "summary": "Lingfeng Yin, Haixia Wang, Yongqiang Lyu, Chaojian Hu et Dongsheng Wang proposent un cache partitionné à granularité fine pour isoler les enclaves. Le modèle abstrait du comportement du cache est vérifié par model checking. Le partitionnement à deux niveaux et la frontière mobile entre enclaves et autres processus améliorent l'utilisation de capacité. Sous gem5, une enclave avec 224 Kio de partition présente un surcoût de 11,4 % contre 12,7 % pour Composable Cachelets ; dans les scénarios entièrement composés d'enclaves, le gain moyen de performance est de 2,7 % par rapport à ce dernier. Intérêt : comparaison directe des garanties d'isolation temporelle et des coûts de partitionnement pour les TEE RISC-V. La validation concerne un modèle abstrait et une simulation, pas une intégration RTL sur CVA6.",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Tag-based Two-path Data Cache Efficiently Achieves Cache Side Channel Attacks Immunity",
+      "url": "https://doi.org/10.1109/ISCTIS65944.2025.11065509",
+      "doi": "10.1109/ISCTIS65944.2025.11065509",
+      "publication_date": "2025-05",
+      "score": 88,
+      "summary": "Dejian Li, Yingyuan Zhao, Ran Zhai, Xiangyu Li, Xingjun Wu, Yufeng Sun, Hao Zhao et Zhihua Wang proposent TPDC, un cache de données à deux chemins isolés pour mémoire étiquetée, avec vérification matérielle des autorisations et équilibrage des temps d'accès. L'évaluation sur un processeur RISC-V à exécution désordonnée rapporte des surcoûts de taux de défaut et de temps d'accès respectivement de 0,07 % et 7,24 %. Intérêt : comparer une isolation temporelle fine directement dans le cache à la protection des accès de la RoT. Les garanties contre l'ensemble des canaux temporels et le transfert à CVA6 ne sont pas établis par le résumé.",
+      "venue": "2025 5th International Symposium on Computer Technology and Information Science (ISCTIS)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "SCAFinder: Formal Verification of Cache Fine-Grained Features for Side Channel Detection",
+      "url": "https://doi.org/10.1109/TIFS.2024.3452002",
+      "doi": "10.1109/TIFS.2024.3452002",
+      "publication_date": "2024-08-29",
+      "score": 86,
+      "summary": "Shixuan Zhang, Haixia Wang, Pengfei Qiu, Yongqiang Lyu, Hongpeng Wang et Dongsheng Wang présentent un cadre de vérification par model checking qui abstrait l'état et les latences des caches, y compris les effets de cohérence, préchargement et remplacement. L'évaluation sur Intel Skylake-X rapporte sept nouvelles séquences liées à la cohérence ou au préchargement et douze canaux liés au remplacement. Intérêt : adapter la méthodologie de vérification aux états résiduels du cache de CVA6 et compléter l'évaluation des contre-mesures de protection de la RoT. Le transfert à RISC-V reste à démontrer.",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "SoK: So, You Think You Know All About Secure Randomized Caches?",
+      "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/bhatla",
+      "publication_date": "2025-08",
+      "score": 82,
+      "summary": "Anubhav Bhatla, Hari Rohit Bhavsar, Sayandeep Saha et Biswabandan Panda étudient systématiquement cinq paramètres de conception des caches LLC randomisés : skewing, tags invalides supplémentaires, associativité, remplacement et remappage. Aucun paramètre seul ne garantit une protection complète. Intérêt : structurer les comparaisons des contre-mesures temporelles et distinguer les garanties contre les conflits et l'occupation. Prudence : les auteurs ont publié un erratum (https://www.cse.iitb.ac.in/~biswa/Errata-USEC25.pdf) corrigeant des résultats de la figure 17 sur MIRAGE, après identification de défauts de simulation ; ne pas reprendre la conclusion initiale sur les attaques à faible occupation. Pas d'intégration RISC-V démontrée.",
+      "venue": "34th USENIX Security Symposium (USENIX Security 25)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Flush-Reload Attack and its Mitigation on an FPGA Based Compressed Cache Design",
+      "url": "https://doi.org/10.1109/ISQED51717.2021.9424252",
+      "doi": "10.1109/ISQED51717.2021.9424252",
+      "publication_date": "2021-04",
+      "score": 80,
+      "summary": "Prashant Mata et Nanditha P. Rao évaluent l'effet de la compression de cache sur les canaux temporels avec un cœur RISC-V sur FPGA. Ils observent une efficacité moindre de l'attaque dans leur configuration compressée et étudient une contre-mesure à horloge variable. Les auteurs rapportent une réduction de 30 à 50 % de l'efficacité de l'attaque, avec un coût pouvant atteindre un facteur 2,9 sur les performances du cache. Intérêt : référence expérimentale pour les compromis sécurité-performance des contre-mesures temporelles sur RISC-V. La protection n'est pas une garantie d'absence de fuite et ne vise pas spécifiquement une RoT ou un TEE.",
+      "venue": "2021 22nd International Symposium on Quality Electronic Design (ISQED)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
