@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Smile: Secure Memory Introspection for Live Enclave",
+      "url": "https://doi.org/10.1109/SP46214.2022.9833714",
+      "doi": "10.1109/SP46214.2022.9833714",
+      "publication_date": "2022-05",
+      "score": 74,
+      "summary": "Lei Zhou, Xuhua Ding et Fengwei Zhang proposent SMILE, une introspection de mémoire d'enclaves SGX en cours d'exécution par un agent semi-fiable associé au gestionnaire SMI, sans faire confiance au noyau ni dépendre du mécanisme d'attestation SGX. Le prototype lit le code, le tas, la pile et les cadres SSA ; le coût rapporté par page est inférieur à 300 microsecondes. Intérêt : comparer les frontières de confiance, les permissions et le coût de l'introspection dynamique avec des mesures sélectives sur Keystone. Limite : mécanisme x86/SGX, non directement transposable au RISC-V et distinct de la CFA.",
+      "venue": "IEEE Symposium on Security and Privacy (S&P 2022)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "Nighthawk: Zero-Copy Cache Quarantine for Invisible Speculation",
+      "url": "https://doi.org/10.1109/LCA.2026.3677441",
+      "doi": "10.1109/LCA.2026.3677441",
+      "publication_date": "2026-03-25",
+      "score": 72,
+      "summary": "Minwoo Jang, Sungju Kim et Daehoon Kim proposent d'isoler les chargements spéculatifs dans une voie du cache allouée dynamiquement, plutôt que dans un tampon externe nécessitant des copies. L'approche combine cette quarantaine à Speculative Taint Tracking. Sous gem5, sur SPEC CPU2006/2017, le temps d'exécution diminue en moyenne de 6,2 % par rapport à STT, jusqu'à 28,8 % sur des charges gourmandes en mémoire. Intérêt : comparer le coût d'une isolation microarchitecturale utilisant les voies existantes aux mécanismes de séparation des domaines de confiance. Limite : protection ciblant l'exécution spéculative hors ordre, ni preuve d'isolation temporelle générale ni intégration CVA6 ou RoT démontrée.",
+      "venue": "IEEE Computer Architecture Letters",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "XCFI: Comprehensive Control-Flow Integrity for Arm TrustZone-M",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/gu-yunju",
+      "publication_date": "2026-08",
+      "score": 70,
+      "summary": "Yunju Gu, Jaeyeol Park et Donghyun Kwon proposent un mécanisme CFI à identifiants de flot de contrôle de 32 bits couvrant les états sécurisé et non sécurisé de TrustZone-M, y compris les transitions inter-domaines, les branches indirectes, les retours et les exceptions. Les auteurs rapportent un surcoût d'exécution modeste. Intérêt : identifier les transitions et événements à couvrir dans une surveillance dynamique du flot de contrôle d'un TEE RISC-V et de son moniteur de sécurité. Limite : mécanisme ARM de prévention CFI, non attestation cryptographique distante ni prototype RISC-V.",
+      "venue": "35th USENIX Security Symposium (USENIX Security 26)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    },
+    {
+      "title": "Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs",
+      "url": "https://doi.org/10.1109/IOLTS60994.2024.10616067",
+      "doi": "10.1109/IOLTS60994.2024.10616067",
+      "publication_date": "2024-07",
+      "score": 65,
+      "summary": "Diamante Simone Crescenzo, Rafael Carrera Rodriguez, Riccardo Alidori, Florent Bruguier, Emanuele Valea, Pascal Benoit et Alberto Bosio décrivent un accélérateur matériel des fonctions de hachage FIPS 202 intégré à un SoC de sécurité RISC-V 32 bits. L'évaluation FPGA et ASIC rapporte jusqu'à 22,3 % de réduction de surface par rapport à des solutions existantes et jusqu'à 3,21 fois d'accélération pour la génération de clés Kyber1024. Intérêt : étudier une architecture de déport matériel SHA-3/Keccak pour une éventuelle mesure d'intégrité d'enclaves ou un démarrage mesuré. Limite : chiffres obtenus dans le contexte cryptographique post-quantique, non des mesures de temps de lancement d'enclave ; une adaptation du protocole de mesure serait nécessaire.",
+      "venue": "2024 IEEE 30th International Symposium on On-Line Testing and Robust System Design (IOLTS)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
