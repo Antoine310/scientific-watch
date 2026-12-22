@@ -17,7 +17,8 @@
     "inbox/chatgpt/2026-12-18-0843.json": "2026-12-18T07:45:52.414749+00:00",
     "inbox/chatgpt/2026-12-19-0840.json": "2026-12-19T07:44:00.517081+00:00",
     "inbox/chatgpt/2026-12-20-0844.json": "2026-12-20T07:47:48.641449+00:00",
-    "inbox/chatgpt/2026-12-21-0840.json": "2026-12-21T07:43:08.226576+00:00"
+    "inbox/chatgpt/2026-12-21-0840.json": "2026-12-21T07:43:08.226576+00:00",
+    "inbox/chatgpt/2026-12-22-0840.json": "2026-12-22T07:43:35.961762+00:00"
   },
   "published": {
     "doi:10.1007/978-3-031-09357-9_7": {
@@ -126,6 +127,23 @@
       "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/iolts60994.2024.10616067": {
+      "added_at": "2026-12-22",
+      "doi": "https://doi.org/10.1109/IOLTS60994.2024.10616067",
+      "publication_date": "2024-07-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2024-07",
+      "publication_type": "conference",
+      "publication_venue": "2024 IEEE 30th International Symposium on On-Line Testing and Robust System Design (IOLTS)",
+      "score": 65,
+      "source": "https://doi.org/10.1109/IOLTS60994.2024.10616067",
+      "summary": "Diamante Simone Crescenzo, Rafael Carrera Rodriguez, Riccardo Alidori, Florent Bruguier, Emanuele Valea, Pascal Benoit et Alberto Bosio décrivent un accélérateur matériel des fonctions de hachage FIPS 202 intégré à un SoC de sécurité RISC-V 32 bits. L'évaluation FPGA et ASIC rapporte jusqu'à 22,3 % de réduction de surface par rapport à des solutions existantes et jusqu'à 3,21 fois d'accélération pour la génération de clés Kyber1024. Intérêt : étudier une architecture de déport matériel SHA-3/Keccak pour une éventuelle mesure d'intégrité d'enclaves ou un démarrage mesuré. Limite : chiffres obtenus dans le contexte cryptographique post-quantique, non des mesures de temps de lancement d'enclave ; une adaptation du protocole de mesure serait nécessaire.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/isctis65944.2025.11065509": {
       "added_at": "2026-12-21",
       "doi": "https://doi.org/10.1109/ISCTIS65944.2025.11065509",
@@ -160,6 +178,23 @@
       "title": "Flush-Reload Attack and its Mitigation on an FPGA Based Compressed Cache Design",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/lca.2026.3677441": {
+      "added_at": "2026-12-22",
+      "doi": "https://doi.org/10.1109/LCA.2026.3677441",
+      "publication_date": "2026-03-25",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-03-25",
+      "publication_type": "journal",
+      "publication_venue": "IEEE Computer Architecture Letters",
+      "score": 72,
+      "source": "https://doi.org/10.1109/LCA.2026.3677441",
+      "summary": "Minwoo Jang, Sungju Kim et Daehoon Kim proposent d'isoler les chargements spéculatifs dans une voie du cache allouée dynamiquement, plutôt que dans un tampon externe nécessitant des copies. L'approche combine cette quarantaine à Speculative Taint Tracking. Sous gem5, sur SPEC CPU2006/2017, le temps d'exécution diminue en moyenne de 6,2 % par rapport à STT, jusqu'à 28,8 % sur des charges gourmandes en mémoire. Intérêt : comparer le coût d'une isolation microarchitecturale utilisant les voies existantes aux mécanismes de séparation des domaines de confiance. Limite : protection ciblant l'exécution spéculative hors ordre, ni preuve d'isolation temporelle générale ni intégration CVA6 ou RoT démontrée.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Nighthawk: Zero-Copy Cache Quarantine for Invisible Speculation",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/les.2026.3726619": {
       "added_at": "2026-12-07",
       "doi": "https://doi.org/10.1109/LES.2026.3726619",
@@ -175,6 +210,24 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "RISC‐V Microarchitectural Attacks: No Timer, No Problem?",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/sp46214.2022.9833714": {
+      "added_at": "2026-12-22",
+      "doi": "https://doi.org/10.1109/SP46214.2022.9833714",
+      "publication_date": "2022-05-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2022-05",
+      "publication_type": "conference",
+      "publication_venue": "IEEE Symposium on Security and Privacy (S&P 2022)",
+      "score": 74,
+      "source": "https://doi.org/10.1109/SP46214.2022.9833714",
+      "summary": "Lei Zhou, Xuhua Ding et Fengwei Zhang proposent SMILE, une introspection de mémoire d'enclaves SGX en cours d'exécution par un agent semi-fiable associé au gestionnaire SMI, sans faire confiance au noyau ni dépendre du mécanisme d'attestation SGX. Le prototype lit le code, le tas, la pile et les cadres SSA ; le coût rapporté par page est inférieur à 300 microsecondes. Intérêt : comparer les frontières de confiance, les permissions et le coût de l'introspection dynamique avec des mesures sélectives sur Keystone. Limite : mécanisme x86/SGX, non directement transposable au RISC-V et distinct de la CFA.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "Smile: Secure Memory Introspection for Live Enclave",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/sp63933.2026.00192": {
@@ -894,6 +947,23 @@
         "T08 — Cache & Temporal Isolation"
       ],
       "title": "Varys: Protecting SGX Enclaves from Practical Side-Channel Attacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:xcficomprehensivecontrolflowintegrityforarmtrustzonem": {
+      "added_at": "2026-12-22",
+      "publication_date": "2026-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2026-08",
+      "publication_type": "conference",
+      "publication_venue": "35th USENIX Security Symposium (USENIX Security 26)",
+      "score": 70,
+      "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/gu-yunju",
+      "summary": "Yunju Gu, Jaeyeol Park et Donghyun Kwon proposent un mécanisme CFI à identifiants de flot de contrôle de 32 bits couvrant les états sécurisé et non sécurisé de TrustZone-M, y compris les transitions inter-domaines, les branches indirectes, les retours et les exceptions. Les auteurs rapportent un surcoût d'exécution modeste. Intérêt : identifier les transitions et événements à couvrir dans une surveillance dynamique du flot de contrôle d'un TEE RISC-V et de son moniteur de sécurité. Limite : mécanisme ARM de prévention CFI, non attestation cryptographique distante ni prototype RISC-V.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "XCFI: Comprehensive Control-Flow Integrity for Arm TrustZone-M",
       "venue_provenance": "Vérification ChatGPT"
     }
   }
