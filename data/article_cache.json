@@ -5880,6 +5880,14 @@
       "title": "Comparing Gaston with Ascon-p: Side-Channel Analysis and Hardware Evaluation",
       "updated_at": "2026-11-04T10:25:12.581984+00:00"
     },
+    "doi:10.1007/978-981-95-4674-9_21": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 83,
+      "status": "imported",
+      "title": "Detecting and Mitigating Conflict-Based Cache Side-Channel Attacks by Monitoring Ping-Pong Accesses Patterns",
+      "updated_at": "2026-12-23T07:42:33.838963+00:00"
+    },
     "doi:10.1007/978-981-95-4674-9_22": {
       "category": "coeur",
       "decision": "examiner",
@@ -23128,6 +23136,14 @@
       "title": "Hardware-Rooted Device Identity for IoT: Integrating Silicon PUFs and DICE in RISC-V Embedded Systems",
       "updated_at": "2026-10-31T23:14:44.618581+00:00"
     },
+    "doi:10.1109/access.2026.3680054": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 80,
+      "status": "imported",
+      "title": "RSCAAT: A Recursive Mechanism to Mitigate Cache Side Channel Attacks",
+      "updated_at": "2026-12-23T07:42:33.460826+00:00"
+    },
     "doi:10.1109/access.2026.3684852": {
       "category": "transfert_explicite",
       "decision": "examiner",
@@ -24863,6 +24879,14 @@
       "status": "rejected",
       "title": "d-GUARD: Thwarting Denial-of-Service Attacks via Hardware Monitoring of Information Flow using Language Semantics in Embedded Systems",
       "updated_at": "2026-11-11T11:37:19.961420+00:00"
+    },
+    "doi:10.1109/asp-dac66049.2026.11420280": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 81,
+      "status": "imported",
+      "title": "PIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Partial Indirect Replacement",
+      "updated_at": "2026-12-23T07:42:32.643598+00:00"
     },
     "doi:10.1109/aspdac.2016.7427991": {
       "category": "hors_sujet",
@@ -49719,6 +49743,14 @@
       "status": "imported",
       "title": "Towards ML-KEM & ML-DSA on OpenTitan",
       "updated_at": "2026-10-30T14:14:24.630718+00:00"
+    },
+    "doi:10.1109/sp63933.2026.00073": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 84,
+      "status": "imported",
+      "title": "SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead",
+      "updated_at": "2026-12-23T07:42:33.055451+00:00"
     },
     "doi:10.1109/sp63933.2026.00170": {
       "category": "coeur",
@@ -79151,6 +79183,14 @@
       "status": "rejected",
       "title": "A Scalable RISC-V Hardware Platform for Intelligent Sensor Processing",
       "updated_at": "2026-11-10T18:38:44.807537+00:00"
+    },
+    "doi:10.23919/date58400.2024.10546597": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 94,
+      "status": "imported",
+      "title": "EMAClave: An Efficient Memory Authentication for RISCV Enclaves",
+      "updated_at": "2026-12-23T07:42:32.244017+00:00"
     },
     "doi:10.23919/date58400.2024.10546607": {
       "category": "secondaire",

@@ -18,7 +18,8 @@
     "inbox/chatgpt/2026-12-19-0840.json": "2026-12-19T07:44:00.517081+00:00",
     "inbox/chatgpt/2026-12-20-0844.json": "2026-12-20T07:47:48.641449+00:00",
     "inbox/chatgpt/2026-12-21-0840.json": "2026-12-21T07:43:08.226576+00:00",
-    "inbox/chatgpt/2026-12-22-0840.json": "2026-12-22T07:43:35.961762+00:00"
+    "inbox/chatgpt/2026-12-22-0840.json": "2026-12-22T07:43:35.961762+00:00",
+    "inbox/chatgpt/2026-12-23-0839.json": "2026-12-23T07:42:33.890444+00:00"
   },
   "published": {
     "doi:10.1007/978-3-031-09357-9_7": {
@@ -55,6 +56,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "Formal Verification of the Heatseeker Technique for Detection of Code-Reuse Attacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1007/978-981-95-4674-9_21": {
+      "added_at": "2026-12-23",
+      "doi": "https://doi.org/10.1007/978-981-95-4674-9_21",
+      "publication_date": "2025-11-25",
+      "publication_date_precision": "day",
+      "publication_date_source": "2025-11-25",
+      "publication_type": "conference",
+      "publication_venue": "International Workshop on Security (IWSEC 2025)",
+      "score": 83,
+      "source": "https://doi.org/10.1007/978-981-95-4674-9_21",
+      "summary": "Hao Ma, Zhidong Wang, Da Xie, Jinchi Han et Wei Song proposent de détecter les motifs d'accès alternés caractéristiques des attaques par conflits de cache et de déclencher un remappage à la demande. Les auteurs rapportent un impact négligeable sur le temps d'exécution et des surcoûts matériels modérés. Intérêt : étudier une contre-mesure conditionnelle et la comparer à la surveillance par compteurs et à l'isolation temporelle de la RoT. Distinct de PIR-Cache par son détecteur et sa politique de remappage déclenchée par la détection. Pas de démonstration sur Keystone dans le résumé.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Detecting and Mitigating Conflict-Based Cache Side-Channel Attacks by Monitoring Ping-Pong Accesses Patterns",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1007/s10922-025-09983-4": {
@@ -108,6 +126,40 @@
         "T04 — Runtime Attestation"
       ],
       "title": "Architectural support for attestation: Custom ISA extensions for secure IoT devices",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/access.2026.3680054": {
+      "added_at": "2026-12-23",
+      "doi": "https://doi.org/10.1109/ACCESS.2026.3680054",
+      "publication_date": "2026-04-02",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-04-02",
+      "publication_type": "journal",
+      "publication_venue": "IEEE Access",
+      "score": 80,
+      "source": "https://doi.org/10.1109/ACCESS.2026.3680054",
+      "summary": "Ameer Shalabi, Tara Ghasempouri, Peeter Ellervee et Jaan Raik proposent RSCAAT, un mécanisme de remappage récursif des accès au cache avec mémoire associative et redondances de remappage. Le résumé rapporte un surcoût de surface de 4 à 5 % et une activation pour tous les motifs de fuite détectés lors de l'évaluation, ce qui ne constitue pas une garantie d'absence de fuite. Intérêt : comparer la réactivité et le coût matériel des contre-mesures adaptatives aux protections de la RoT. Transfert à CVA6 à valider.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "RSCAAT: A Recursive Mechanism to Mitigate Cache Side Channel Attacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/asp-dac66049.2026.11420280": {
+      "added_at": "2026-12-23",
+      "doi": "https://doi.org/10.1109/ASP-DAC66049.2026.11420280",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2026",
+      "publication_type": "conference",
+      "publication_venue": "31st Asia and South Pacific Design Automation Conference (ASP-DAC 2026)",
+      "score": 81,
+      "source": "https://doi.org/10.1109/ASP-DAC66049.2026.11420280",
+      "summary": "Hao Ma, Zhidong Wang et Wei Song proposent un cache randomisé à associativité skewed avec remplacement indirect partiel pour limiter les fuites induites par les conflits dans le LLC. Le résumé rapporte un impact négligeable sur le temps d'exécution et des surcoûts modérés de surface et de puissance. Intérêt : comparer les politiques de remplacement et de randomisation pour protéger les accès de la RoT. Une validation spécifique sur CVA6 ou Keystone reste à établir.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "PIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Partial Indirect Replacement",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/host68814.2026.11604823": {
@@ -228,6 +280,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "Smile: Secure Memory Introspection for Live Enclave",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/sp63933.2026.00073": {
+      "added_at": "2026-12-23",
+      "doi": "https://doi.org/10.1109/SP63933.2026.00073",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2026",
+      "publication_type": "conference",
+      "publication_venue": "47th IEEE Symposium on Security and Privacy (2026)",
+      "score": 84,
+      "source": "https://doi.org/10.1109/SP63933.2026.00073",
+      "summary": "Wei Song, Zhidong Wang, Jinchi Han, Da Xie, Hao Ma et Peng Liu proposent un cache randomisé à associativité séquentielle conservant une organisation par ensembles et la politique LRU. Les auteurs rapportent une protection comparable à Mirage et une réduction de 11,4 % du taux de défauts de cache dans leur évaluation. Intérêt : comparer sécurité et performances de la randomisation avec les protections temporelles d'une RoT partageant le cache CPU. Pas de validation spécifique d'une RoT intégrée dans Keystone établie par le résumé.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/sp63933.2026.00192": {
@@ -365,6 +434,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "LatticeBox: A Hardware-Software Co-Designed Framework for Scalable and Low-Latency Compartmentalization",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.23919/date58400.2024.10546597": {
+      "added_at": "2026-12-23",
+      "doi": "https://doi.org/10.23919/DATE58400.2024.10546597",
+      "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2024",
+      "publication_type": "conference",
+      "publication_venue": "Design, Automation & Test in Europe Conference (DATE 2024)",
+      "score": 94,
+      "source": "https://past.date-conference.com/proceedings-archive/2024/DATA/951_pdf_upload.pdf",
+      "summary": "Omais Pandith, Rafail Psiakis et Johanna Toivanen proposent une authentification de la mémoire des enclaves RISC-V fondée sur un filtre de Bloom modifié et des adaptations matérielles du cache, ainsi qu'une allocation du cache de dernier niveau pour les applications sécurisées et ordinaires. Les auteurs rapportent une réduction des surcoûts d'espace et de performance de 75 % et 16,1 % respectivement par rapport à Penglai sur RV8 et MiBench. Intérêt : étude conjointe de l'intégrité de la mémoire, des canaux auxiliaires des caches et du coût matériel pour les enclaves RISC-V. Ne démontre pas une accélération du hachage initial de Keystone ni une intégration OpenTitan.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "EMAClave: An Efficient Memory Authentication for RISCV Enclaves",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.32604/cmc.2026.089833": {
