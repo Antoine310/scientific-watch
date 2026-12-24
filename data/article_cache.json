@@ -2168,6 +2168,14 @@
       "title": "Verification of Embedded Software Binaries using Virtual Prototypes",
       "updated_at": "2026-11-23T04:40:42.151541+00:00"
     },
+    "doi:10.1007/978-3-030-58201-2_3": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 79,
+      "status": "imported",
+      "title": "IE-Cache: Counteracting Eviction-Based Cache Side-Channel Attacks Through Indirect Eviction",
+      "updated_at": "2026-12-24T07:44:19.398019+00:00"
+    },
     "doi:10.1007/978-3-030-60425-7_6": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -4119,6 +4127,14 @@
       "status": "rejected",
       "title": "Identifying Potential Timing Leakages from Hardware Design with Precondition Synthesis",
       "updated_at": "2026-11-04T15:25:46.379178+00:00"
+    },
+    "doi:10.1007/978-3-032-08124-7_10": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 83,
+      "status": "imported",
+      "title": "GIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Global Indirect Replacement",
+      "updated_at": "2026-12-24T07:44:18.124478+00:00"
     },
     "doi:10.1007/978-3-032-08124-7_9": {
       "category": "hors_sujet",
@@ -7231,6 +7247,14 @@
       "status": "rejected",
       "title": "Distributed fast and accurate simulation platform for advanced ARM- and RISC-V-based HPC systems",
       "updated_at": "2026-11-04T17:25:21.992759+00:00"
+    },
+    "doi:10.1007/s11227-025-08174-x": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 85,
+      "status": "imported",
+      "title": "ClearCache: configurable, lightweight, and accurate cache side-channel attack detection",
+      "updated_at": "2026-12-24T07:44:18.488424+00:00"
     },
     "doi:10.1007/s11227-026-08312-z": {
       "category": "hors_sujet",
@@ -100184,6 +100208,14 @@
       "title": "Enabling Design Space Exploration for RISC-V Secure Compute Environments",
       "updated_at": "2026-11-09T23:14:06.386854+00:00"
     },
+    "title:enablinghardwarerandomizationacrossthecachehierarchyinlinuxclassprocessors": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "Enabling Hardware Randomization Across the Cache Hierarchy in Linux-Class Processors",
+      "updated_at": "2026-12-24T07:44:18.892297+00:00"
+    },
     "title:enablingheterogeneousmulticoresocresearchwithriscvandesp": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -104655,6 +104687,14 @@
       "status": "rejected",
       "title": "Securing IoT communications using trusted execution environments",
       "updated_at": "2026-11-10T20:17:22.522578+00:00"
+    },
+    "title:securingnestedattestationofconfidentialserverlesscomputingwithoutintraenclaveisolation": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 73,
+      "status": "imported",
+      "title": "Securing Nested Attestation of Confidential Serverless Computing without Intra-Enclave Isolation",
+      "updated_at": "2026-12-24T07:44:18.535289+00:00"
     },
     "title:securingnetworkbootinglinuxsystemsattheexampleofbwlehrpoolandbwforclusternemo": {
       "category": "secondaire_technique",

@@ -19,6 +19,38 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1007/978-3-030-58201-2_3": {
+    "doi": "https://doi.org/10.1007/978-3-030-58201-2_3",
+    "publication_date": "2020-09-14",
+    "publication_date_precision": "day",
+    "publication_date_source": "2020-09-14",
+    "publication_type": "conference",
+    "publication_venue": "IFIP International Conference on ICT Systems Security and Privacy Protection (SEC 2020)",
+    "score": 79,
+    "source": "https://doi.org/10.1007/978-3-030-58201-2_3",
+    "summary": "Muhammad Asim Mukhtar, Muhammad Khurram Bhatti et Guy Gogniat proposent une politique d'éviction indirecte qui rend moins prévisible le lien entre une adresse entrante et la ligne finalement évincée. Les auteurs rapportent une amélioration de 1 à 3 % sur PARSEC par rapport à un cache associatif à remplacement aléatoire. Intérêt : antécédent scientifique distinct des travaux GIR-Cache et PIR-Cache, utile pour comparer les politiques de remplacement, leurs hypothèses de sécurité et leur coût. Aucun prototype Keystone/CVA6 ni garantie universelle d'isolation temporelle démontrée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "IE-Cache: Counteracting Eviction-Based Cache Side-Channel Attacks Through Indirect Eviction",
+    "venue_provenance": "Vérification ChatGPT"
+  },
+  "doi:10.1007/978-3-032-08124-7_10": {
+    "doi": "https://doi.org/10.1007/978-3-032-08124-7_10",
+    "publication_date": "2025-10-31",
+    "publication_date_precision": "day",
+    "publication_date_source": "2025-10-31",
+    "publication_type": "conference",
+    "publication_venue": "International Conference on Information Security (ISC 2025)",
+    "score": 83,
+    "source": "https://doi.org/10.1007/978-3-032-08124-7_10",
+    "summary": "Hao Ma, Zhidong Wang, Da Xie, Ciyan Ouyang et Wei Song proposent un cache LLC randomisé à double mapping avec remplacement indirect global. Une table de correspondance à accès direct mémorise le mapping actif, limitant les accès aux métadonnées. Sur SPEC CPU 2017, les auteurs rapportent 95,8 % de réussite du premier accès avec cette table contre 52,1 % pour la sélection aléatoire. Intérêt : comparer le coût et la protection des politiques de remplacement destinées à limiter les fuites temporelles de la RoT. Travail distinct de PIR-Cache, qui utilise un remplacement indirect partiel et une associativité décalée. Aucune intégration Keystone/CVA6 ni garantie générale de non-interférence démontrée. Première publication en ligne en 2025, volume LNCS millésimé 2026.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "GIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Global Indirect Replacement",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1007/978-3-032-25149-7_2": {
     "publication_date": "2026-01-01",
     "publication_type": "inconnu",
@@ -192,6 +224,22 @@
       "T04 — Runtime Attestation"
     ],
     "title": "DICEguard: enhancing DICE security for IoT devices with periodic memory forensics",
+    "venue_provenance": "Vérification ChatGPT"
+  },
+  "doi:10.1007/s11227-025-08174-x": {
+    "doi": "https://doi.org/10.1007/s11227-025-08174-x",
+    "publication_date": "2026-03-14",
+    "publication_date_precision": "day",
+    "publication_date_source": "2026-03-14",
+    "publication_type": "journal",
+    "publication_venue": "The Journal of Supercomputing",
+    "score": 85,
+    "source": "https://doi.org/10.1007/s11227-025-08174-x",
+    "summary": "Ali Azarpeyvand, Gert Jervan et Tara Ghasempouri ajoutent au cache une table globale d'historique des accès (CGHT) pour détecter les motifs de fuite. Le résumé rapporte une détection rapide, peu de faux positifs et un faible surcoût matériel, sans chiffres précis accessibles. Intérêt : comparer une observation directement intégrée au cache avec la surveillance par compteurs HPC, et étudier le déclenchement de mesures de protection. Détection locale, pas une preuve d'absence de fuite ni une attestation cryptographique; adaptation à CVA6 à démontrer.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "ClearCache: configurable, lightweight, and accurate cache side-channel attack detection",
     "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1007/s13369-025-10215-9": {
@@ -16791,6 +16839,21 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
+  },
+  "title:enablinghardwarerandomizationacrossthecachehierarchyinlinuxclassprocessors": {
+    "publication_date": "2020-05-29",
+    "publication_date_precision": "day",
+    "publication_date_source": "2020-05-29",
+    "publication_type": "conference",
+    "publication_venue": "Fourth Workshop on Computer Architecture Research with RISC-V (CARRV 2020)",
+    "score": 90,
+    "source": "https://carrv.github.io/2020/papers/CARRV2020_paper_8_Doblas.pdf",
+    "summary": "Max Doblas, Ioannis-Vatistas Kostalabros, Miquel Moretó et Carles Hernández proposent de randomiser l'ensemble de la hiérarchie des caches d'un processeur RISC-V capable d'exécuter Linux, en tenant compte de la mémoire virtuelle, des caches VIPT et de la cohérence. Un prototype FPGA démarre Linux avec la randomisation intégrée. Intérêt : référence expérimentale pour protéger les accès de la RoT et comparer les compromis de latence aux différents niveaux de cache, au-delà du LLC. Pas de validation spécifique d'une enclave Keystone ni de preuve générale de non-interférence. Article d'atelier, DOI non confirmé.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Enabling Hardware Randomization Across the Cache Hierarchy in Linux-Class Processors",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "title:enforcingattestableworkflowsacrossuntrustednetworks": {
     "doi": "",
