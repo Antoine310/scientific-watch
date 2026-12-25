@@ -10170,6 +10170,22 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.14722/ndss.2020.24086": {
+    "doi": "https://doi.org/10.14722/ndss.2020.24086",
+    "publication_date": "2020-02-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2020-02",
+    "publication_type": "conference",
+    "publication_venue": "Network and Distributed System Security Symposium (NDSS 2020)",
+    "score": 84,
+    "source": "https://doi.org/10.14722/ndss.2020.24086",
+    "summary": "Qinhan Tan, Zhihua Zeng, Kai Bu et Kui Ren proposent une randomisation localisée du placement des blocs dans le LLC sans remappage périodique. Sur leur configuration évaluée, les auteurs rapportent 0,50 % de dégradation des performances pour des charges mixtes et 0,50 % de stockage supplémentaire par ligne. Intérêt : point de comparaison pour les protections de cache face aux conflits et leurs coûts microarchitecturaux. Le modèle d'attaque évalué ne garantit pas une non-interférence temporelle générale ni une intégration dans une RoT RISC-V.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "PhantomCache: Obfuscating Cache Conflicts with Localized Randomization",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.14722/ndss.2020.24271": {
     "doi": "https://doi.org/10.14722/ndss.2020.24271",
     "publication_date": "2020-01-01",
@@ -17186,6 +17202,21 @@
     "venue_priority": 0,
     "venue_provenance": "arXiv"
   },
+  "title:fromentropytoleakageaunifiedmethodologyforsecurityevaluationofcaches": {
+    "publication_date": "2026-04-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-04",
+    "publication_type": "conference",
+    "publication_venue": "Design, Automation & Test in Europe Conference (DATE 2026)",
+    "score": 90,
+    "source": "https://brucker.ch/publications/shrestha.ea-secure-cache-evaluation-2026/",
+    "summary": "Pratik Shrestha, Achim D. Brucker et M. Khurram Bhatti proposent UniSEC, une méthodologie qui estime la fuite maximale (Worst-Case Leakage) et introduit un score ESS tenant compte de la distribution des évictions. L'étude compare six architectures de cache sécurisé et montre que l'entropie relative des évictions ne suffit pas à caractériser les fuites dans le pire cas. Intérêt : établir un protocole comparatif robuste des contre-mesures protégeant les accès de la RoT, au-delà des moyennes. Pas de validation spécifique sur CVA6 ou Keystone établie. Programme officiel DATE 2026 et page auteur concordants ; DOI non confirmé.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "From Entropy to Leakage: A Unified Methodology for Security Evaluation of Caches",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "title:frontalattackleakingcontrolflowinsgxviathecpufrontend": {
     "doi": "",
     "publication_date": "2020-05-23",
@@ -20500,6 +20531,21 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "arXiv"
+  },
+  "title:thegatesoftimeimprovingcacheattackswithtransientexecution": {
+    "publication_date": "2023-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2023-08",
+    "publication_type": "conference",
+    "publication_venue": "32nd USENIX Security Symposium (USENIX Security 2023)",
+    "score": 79,
+    "source": "https://www.usenix.org/conference/usenixsecurity23/presentation/katzman",
+    "summary": "Daniel Katzman, William Kosasih, Chitchanok Chuengsatiansup, Eyal Ronen et Yuval Yarom étudient l'interaction entre exécution transitoire et états du cache, notamment la possibilité d'amplifier les différences temporelles même lorsque l'horloge disponible est peu précise. L'évaluation couvre plusieurs familles de processeurs. Intérêt : la restriction des temporisateurs ne suffit pas à garantir l'isolation temporelle des accès sensibles ; ce résultat motive une évaluation des contre-mesures au niveau microarchitectural. Pas de démonstration sur CVA6 ni sur une RoT.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "The Gates of Time: Improving Cache Attacks with Transient Execution",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "title:theheisenbergdefenseproactivelydefendingsgxenclavesagainstpagetablebasedsidechannelattacks": {
     "doi": "",

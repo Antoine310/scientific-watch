@@ -66968,6 +66968,14 @@
       "title": "Survey on Secure Keyword Search over Outsourced Data: From Cloud to Blockchain-assisted Architecture",
       "updated_at": "2026-11-12T07:42:55.048065+00:00"
     },
+    "doi:10.1145/3620665.3640403": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 73,
+      "status": "imported",
+      "title": "Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud",
+      "updated_at": "2026-12-25T07:48:09.352993+00:00"
+    },
     "doi:10.1145/3620665.3640424": {
       "category": "secondaire_technique",
       "decision": "examiner",
@@ -74335,6 +74343,14 @@
       "status": "imported",
       "title": "SANCTUARY: ARMing TrustZone with User-space Enclaves",
       "updated_at": "2026-11-15T11:14:20.352098+00:00"
+    },
+    "doi:10.14722/ndss.2020.24086": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 84,
+      "status": "imported",
+      "title": "PhantomCache: Obfuscating Cache Conflicts with Localized Randomization",
+      "updated_at": "2026-12-25T07:48:08.953390+00:00"
     },
     "doi:10.14722/ndss.2020.24271": {
       "category": "coeur",
@@ -83279,6 +83295,14 @@
       "status": "rejected",
       "title": "An Evolutionary Approach for the Hierarchical Scheduling of Safety- and Security-Critical Multicore Architectures",
       "updated_at": "2026-11-23T10:37:57.938317+00:00"
+    },
+    "doi:10.3390/cryptography10010003": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 70,
+      "status": "imported",
+      "title": "Large Pages, Large Leaks? Hugepage-Induced Side-Channels vs. Performance Improvements in Cryptographic Computations",
+      "updated_at": "2026-12-25T07:48:09.407984+00:00"
     },
     "doi:10.3390/cryptography10010006": {
       "category": "coeur",
@@ -100872,6 +100896,14 @@
       "title": "From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers",
       "updated_at": "2026-11-03T12:39:42.706132+00:00"
     },
+    "title:fromentropytoleakageaunifiedmethodologyforsecurityevaluationofcaches": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 90,
+      "status": "imported",
+      "title": "From Entropy to Leakage: A Unified Methodology for Security Evaluation of Caches",
+      "updated_at": "2026-12-25T07:48:08.591424+00:00"
+    },
     "title:fromfpgastoobfuscatedeasicsdesignandsecuritytradeoffs": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -106151,6 +106183,14 @@
       "status": "rejected",
       "title": "The Forking Way: When TEEs Meet Consensus",
       "updated_at": "2026-11-07T15:37:44.882384+00:00"
+    },
+    "title:thegatesoftimeimprovingcacheattackswithtransientexecution": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 79,
+      "status": "imported",
+      "title": "The Gates of Time: Improving Cache Attacks with Transient Execution",
+      "updated_at": "2026-12-25T07:48:09.296156+00:00"
     },
     "title:theheisenbergdefenseproactivelydefendingsgxenclavesagainstpagetablebasedsidechannelattacks": {
       "category": "coeur",

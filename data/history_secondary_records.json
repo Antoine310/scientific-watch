@@ -5689,6 +5689,22 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3620665.3640403": {
+    "doi": "https://doi.org/10.1145/3620665.3640403",
+    "publication_date": "2024-04-27",
+    "publication_date_precision": "day",
+    "publication_date_source": "2024-04-27",
+    "publication_type": "conference",
+    "publication_venue": "29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS 2024)",
+    "score": 73,
+    "source": "https://doi.org/10.1145/3620665.3640403",
+    "summary": "Zirui Neil Zhao, Adam Morrison, Christopher W. Fletcher et Josep Torrellas démontrent la faisabilité de fuites inter-locataires par le LLC dans un environnement FaaS public malgré le bruit et des fenêtres d'observation courtes, sur une implémentation ECDSA vulnérable. Intérêt : évaluer la robustesse des protections temporelles de la RoT en présence de charges concurrentes et ne pas assimiler bruit à isolation. Le transfert vers les enclaves RISC-V reste à établir. Version étendue arXiv:2405.12469, même contribution.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1145/3620665.3640424": {
     "doi": "https://doi.org/10.1145/3620665.3640424",
     "publication_date": "2024-04-22",
@@ -7151,6 +7167,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.3390/cryptography10010003": {
+    "doi": "https://doi.org/10.3390/cryptography10010003",
+    "publication_date": "2025-12-30",
+    "publication_date_precision": "day",
+    "publication_date_source": "2025-12-30",
+    "publication_type": "journal",
+    "publication_venue": "Cryptography, volume 10, numéro 1, article 3 (2026)",
+    "score": 70,
+    "source": "https://doi.org/10.3390/cryptography10010003",
+    "summary": "Xinyao Li et Akhilesh Tyagi comparent les pages de 4 Kio et 2 Mio pour des calculs cryptographiques à l'aide de mesures temporelles et de compteurs PMU. Les auteurs rapportent environ 11 % de cycles CPU en moins avec les grandes pages, tandis que la précision moyenne de classification liée aux clés reste comparable (0,79 contre 0,77). Intérêt : distinguer gains de performance et fuite microarchitecturale lors d'optimisations mémoire et de mesures dans un TEE. Évaluation hors RISC-V ; absence de hausse de fuite dans ce protocole ne constitue pas une preuve de sécurité générale.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Large Pages, Large Leaks? Hugepage-Induced Side-Channels vs. Performance Improvements in Cryptographic Computations",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.3390/cryptography7020030": {
     "publication_date": "2023-06-01",
