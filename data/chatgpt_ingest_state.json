@@ -21,7 +21,8 @@
     "inbox/chatgpt/2026-12-22-0840.json": "2026-12-22T07:43:35.961762+00:00",
     "inbox/chatgpt/2026-12-23-0839.json": "2026-12-23T07:42:33.890444+00:00",
     "inbox/chatgpt/2026-12-24-0840.json": "2026-12-24T07:44:19.439856+00:00",
-    "inbox/chatgpt/2026-12-25-0843.json": "2026-12-25T07:48:09.462145+00:00"
+    "inbox/chatgpt/2026-12-25-0843.json": "2026-12-25T07:48:09.462145+00:00",
+    "inbox/chatgpt/2026-12-26-0845.json": "2026-12-26T07:48:14.035823+00:00"
   },
   "published": {
     "doi:10.1007/978-3-030-58201-2_3": {
@@ -215,6 +216,23 @@
       "title": "PIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Partial Indirect Replacement",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/dac63849.2025.11133253": {
+      "added_at": "2026-12-26",
+      "doi": "https://doi.org/10.1109/DAC63849.2025.11133253",
+      "publication_date": "2025-09-15",
+      "publication_date_precision": "day",
+      "publication_date_source": "2025-09-15",
+      "publication_type": "conference",
+      "publication_venue": "2025 62nd ACM/IEEE Design Automation Conference (DAC)",
+      "score": 73,
+      "source": "https://doi.org/10.1109/DAC63849.2025.11133253",
+      "summary": "Wang, Tang, Wang, Xu et Zhang démontrent des fuites temporelles du LLC non inclusif d’AMD Zen et évaluent leur impact sur une implémentation AES d’OpenSSL. Intérêt : ne pas assimiler non-inclusivité du cache et isolation, et construire un modèle de menace tenant compte de la politique de cache pour les opérations cryptographiques de la RoT. Résultats sur AMD, non directement démontrés sur RISC-V.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "ZenLeak: Practical Last-Level Cache Side-Channel Attacks on AMD Zen Processors",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/host68814.2026.11604823": {
       "added_at": "2026-12-18",
       "doi": "https://doi.org/10.1109/HOST68814.2026.11604823",
@@ -247,6 +265,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/isca66397.2026.00127": {
+      "added_at": "2026-12-26",
+      "doi": "https://doi.org/10.1109/ISCA66397.2026.00127",
+      "publication_date": "2026-08-04",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-08-04",
+      "publication_type": "conference",
+      "publication_venue": "2026 ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA)",
+      "score": 72,
+      "source": "https://doi.org/10.1109/ISCA66397.2026.00127",
+      "summary": "Liu, Jin, Fan, Xiao, Yin, Carlson, Deng et Wang proposent un cadre automatisé de caractérisation des prédicteurs de dépendances mémoire sur plus de 30 processeurs, dont des RISC-V. Ils distinguent 14 configurations et montrent des fuites microarchitecturales associées. Intérêt : compléter les évaluations des caches et identifier des structures résiduelles à considérer dans la protection temporelle d’une RoT ; aucune attaque spécifique sur Keystone ou CVA6 n’est établie.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/isctis65944.2025.11065509": {
@@ -315,6 +350,40 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "RISC‐V Microarchitectural Attacks: No Timer, No Problem?",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/seed51797.2021.00014": {
+      "added_at": "2026-12-26",
+      "doi": "https://doi.org/10.1109/SEED51797.2021.00014",
+      "publication_date": "2021-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2021",
+      "publication_type": "conference",
+      "publication_venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+      "score": 91,
+      "source": "https://doi.org/10.1109/SEED51797.2021.00014",
+      "summary": "Zhang, Yuan, Chang et Zhou proposent une randomisation hybride des caches L1 et L2, par table au premier niveau et par calcul au second. Le prototype sur processeur RISC-V ZJV et FPGA fait l’objet d’évaluations de sécurité, de performances et de ressources. Référence directement utile pour comparer les protections temporelles multiniveaux des accès d’une RoT ; aucune intégration Keystone ou CVA6 n’est démontrée.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Seeds of SEED: H²Cache: Building a Hybrid Randomized Cache Hierarchy for Mitigating Cache Side-Channel Attacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/seed51797.2021.00015": {
+      "added_at": "2026-12-26",
+      "doi": "https://doi.org/10.1109/SEED51797.2021.00015",
+      "publication_date": "2021-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2021",
+      "publication_type": "conference",
+      "publication_venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+      "score": 88,
+      "source": "https://doi.org/10.1109/SEED51797.2021.00015",
+      "summary": "Saileshwar, Kariyappa et Qureshi proposent un partitionnement du LLC par groupes d’ensembles, indépendant de l’allocation DRAM. L’indexation configurable permet jusqu’à 512 partitions sur un LLC de 32 Mo à 16 voies, avec moins de 2 % de stockage supplémentaire et 1 % de ralentissement moyen rapportés. Utile pour comparer les stratégies de partitionnement applicables aux enclaves et à la RoT ; pas de démonstration d’intégration CVA6.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/sp46214.2022.9833714": {
@@ -521,6 +590,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "LatticeBox: A Hardware-Software Co-Designed Framework for Scalable and Low-Latency Compartmentalization",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.23919/date58400.2024.10546531": {
+      "added_at": "2026-12-26",
+      "doi": "https://doi.org/10.23919/DATE58400.2024.10546531",
+      "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2024",
+      "publication_type": "conference",
+      "publication_venue": "2024 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+      "score": 78,
+      "source": "https://doi.org/10.23919/DATE58400.2024.10546531",
+      "summary": "Chen, Pashrashid, Wu et Carlson présentent une méthode d’analyse des composants microarchitecturaux partagés entre les mondes sécurisé et normal de TrustZone. Ils mettent en évidence un canal caché lié au préchargeur L2, distinct des canaux fondés sur le cache ou les PMU. Intérêt : élargir le modèle de menace et les tests d’isolation temporelle de la RoT aux préchargeurs et autres états partagés. Transfert à RISC-V à valider.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.23919/date58400.2024.10546597": {

@@ -1468,6 +1468,22 @@
     "venue_priority": 1,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/dac63849.2025.11133253": {
+    "doi": "https://doi.org/10.1109/DAC63849.2025.11133253",
+    "publication_date": "2025-09-15",
+    "publication_date_precision": "day",
+    "publication_date_source": "2025-09-15",
+    "publication_type": "conference",
+    "publication_venue": "2025 62nd ACM/IEEE Design Automation Conference (DAC)",
+    "score": 73,
+    "source": "https://doi.org/10.1109/DAC63849.2025.11133253",
+    "summary": "Wang, Tang, Wang, Xu et Zhang démontrent des fuites temporelles du LLC non inclusif d’AMD Zen et évaluent leur impact sur une implémentation AES d’OpenSSL. Intérêt : ne pas assimiler non-inclusivité du cache et isolation, et construire un modèle de menace tenant compte de la politique de cache pour les opérations cryptographiques de la RoT. Résultats sur AMD, non directement démontrés sur RISC-V.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "ZenLeak: Practical Last-Level Cache Side-Channel Attacks on AMD Zen Processors",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/dft66274.2025.11257504": {
     "publication_date": "2025-10-21",
     "publication_date_note": "",
@@ -2327,6 +2343,22 @@
     "venue_note": "",
     "venue_priority": 2,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1109/isca66397.2026.00127": {
+    "doi": "https://doi.org/10.1109/ISCA66397.2026.00127",
+    "publication_date": "2026-08-04",
+    "publication_date_precision": "day",
+    "publication_date_source": "2026-08-04",
+    "publication_type": "conference",
+    "publication_venue": "2026 ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA)",
+    "score": 72,
+    "source": "https://doi.org/10.1109/ISCA66397.2026.00127",
+    "summary": "Liu, Jin, Fan, Xiao, Yin, Carlson, Deng et Wang proposent un cadre automatisé de caractérisation des prédicteurs de dépendances mémoire sur plus de 30 processeurs, dont des RISC-V. Ils distinguent 14 configurations et montrent des fuites microarchitecturales associées. Intérêt : compléter les évaluations des caches et identifier des structures résiduelles à considérer dans la protection temporelle d’une RoT ; aucune attaque spécifique sur Keystone ou CVA6 n’est établie.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1109/iscas45731.2020.9180850": {
     "publication_date": "2020-10-01",

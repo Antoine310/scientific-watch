@@ -4401,6 +4401,38 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1109/seed51797.2021.00014": {
+    "doi": "https://doi.org/10.1109/SEED51797.2021.00014",
+    "publication_date": "2021-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2021",
+    "publication_type": "conference",
+    "publication_venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+    "score": 91,
+    "source": "https://doi.org/10.1109/SEED51797.2021.00014",
+    "summary": "Zhang, Yuan, Chang et Zhou proposent une randomisation hybride des caches L1 et L2, par table au premier niveau et par calcul au second. Le prototype sur processeur RISC-V ZJV et FPGA fait l’objet d’évaluations de sécurité, de performances et de ressources. Référence directement utile pour comparer les protections temporelles multiniveaux des accès d’une RoT ; aucune intégration Keystone ou CVA6 n’est démontrée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Seeds of SEED: H²Cache: Building a Hybrid Randomized Cache Hierarchy for Mitigating Cache Side-Channel Attacks",
+    "venue_provenance": "Vérification ChatGPT"
+  },
+  "doi:10.1109/seed51797.2021.00015": {
+    "doi": "https://doi.org/10.1109/SEED51797.2021.00015",
+    "publication_date": "2021-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2021",
+    "publication_type": "conference",
+    "publication_venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+    "score": 88,
+    "source": "https://doi.org/10.1109/SEED51797.2021.00015",
+    "summary": "Saileshwar, Kariyappa et Qureshi proposent un partitionnement du LLC par groupes d’ensembles, indépendant de l’allocation DRAM. L’indexation configurable permet jusqu’à 512 partitions sur un LLC de 32 Mo à 16 voies, avec moins de 2 % de stockage supplémentaire et 1 % de ralentissement moyen rapportés. Utile pour comparer les stratégies de partitionnement applicables aux enclaves et à la RoT ; pas de démonstration d’intégration CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/seed51797.2021.00021": {
     "doi": "https://doi.org/10.1109/SEED51797.2021.00021",
     "publication_date": "2021-02-22",
@@ -10945,6 +10977,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
+  },
+  "doi:10.23919/date58400.2024.10546531": {
+    "doi": "https://doi.org/10.23919/DATE58400.2024.10546531",
+    "publication_date": "2024-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2024",
+    "publication_type": "conference",
+    "publication_venue": "2024 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+    "score": 78,
+    "source": "https://doi.org/10.23919/DATE58400.2024.10546531",
+    "summary": "Chen, Pashrashid, Wu et Carlson présentent une méthode d’analyse des composants microarchitecturaux partagés entre les mondes sécurisé et normal de TrustZone. Ils mettent en évidence un canal caché lié au préchargeur L2, distinct des canaux fondés sur le cache ou les PMU. Intérêt : élargir le modèle de menace et les tests d’isolation temporelle de la RoT aux préchargeurs et autres états partagés. Transfert à RISC-V à valider.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.23919/date58400.2024.10546539": {
     "doi": "https://doi.org/10.23919/date58400.2024.10546539",
