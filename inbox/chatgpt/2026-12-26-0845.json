@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Seeds of SEED: H²Cache: Building a Hybrid Randomized Cache Hierarchy for Mitigating Cache Side-Channel Attacks",
+      "url": "https://doi.org/10.1109/SEED51797.2021.00014",
+      "doi": "10.1109/SEED51797.2021.00014",
+      "publication_date": "2021",
+      "score": 91,
+      "summary": "Zhang, Yuan, Chang et Zhou proposent une randomisation hybride des caches L1 et L2, par table au premier niveau et par calcul au second. Le prototype sur processeur RISC-V ZJV et FPGA fait l’objet d’évaluations de sécurité, de performances et de ressources. Référence directement utile pour comparer les protections temporelles multiniveaux des accès d’une RoT ; aucune intégration Keystone ou CVA6 n’est démontrée.",
+      "venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning",
+      "url": "https://doi.org/10.1109/SEED51797.2021.00015",
+      "doi": "10.1109/SEED51797.2021.00015",
+      "publication_date": "2021",
+      "score": 88,
+      "summary": "Saileshwar, Kariyappa et Qureshi proposent un partitionnement du LLC par groupes d’ensembles, indépendant de l’allocation DRAM. L’indexation configurable permet jusqu’à 512 partitions sur un LLC de 32 Mo à 16 voies, avec moins de 2 % de stockage supplémentaire et 1 % de ralentissement moyen rapportés. Utile pour comparer les stratégies de partitionnement applicables aux enclaves et à la RoT ; pas de démonstration d’intégration CVA6.",
+      "venue": "2021 International Symposium on Secure and Private Execution Environment Design (SEED)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone",
+      "url": "https://doi.org/10.23919/DATE58400.2024.10546531",
+      "doi": "10.23919/DATE58400.2024.10546531",
+      "publication_date": "2024",
+      "score": 78,
+      "summary": "Chen, Pashrashid, Wu et Carlson présentent une méthode d’analyse des composants microarchitecturaux partagés entre les mondes sécurisé et normal de TrustZone. Ils mettent en évidence un canal caché lié au préchargeur L2, distinct des canaux fondés sur le cache ou les PMU. Intérêt : élargir le modèle de menace et les tests d’isolation temporelle de la RoT aux préchargeurs et autres états partagés. Transfert à RISC-V à valider.",
+      "venue": "2024 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs",
+      "url": "https://doi.org/10.1109/ISCA66397.2026.00127",
+      "doi": "10.1109/ISCA66397.2026.00127",
+      "publication_date": "2026-08-04",
+      "score": 72,
+      "summary": "Liu, Jin, Fan, Xiao, Yin, Carlson, Deng et Wang proposent un cadre automatisé de caractérisation des prédicteurs de dépendances mémoire sur plus de 30 processeurs, dont des RISC-V. Ils distinguent 14 configurations et montrent des fuites microarchitecturales associées. Intérêt : compléter les évaluations des caches et identifier des structures résiduelles à considérer dans la protection temporelle d’une RoT ; aucune attaque spécifique sur Keystone ou CVA6 n’est établie.",
+      "venue": "2026 ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "ZenLeak: Practical Last-Level Cache Side-Channel Attacks on AMD Zen Processors",
+      "url": "https://doi.org/10.1109/DAC63849.2025.11133253",
+      "doi": "10.1109/DAC63849.2025.11133253",
+      "publication_date": "2025-09-15",
+      "score": 73,
+      "summary": "Wang, Tang, Wang, Xu et Zhang démontrent des fuites temporelles du LLC non inclusif d’AMD Zen et évaluent leur impact sur une implémentation AES d’OpenSSL. Intérêt : ne pas assimiler non-inclusivité du cache et isolation, et construire un modèle de menace tenant compte de la politique de cache pour les opérations cryptographiques de la RoT. Résultats sur AMD, non directement démontrés sur RISC-V.",
+      "venue": "2025 62nd ACM/IEEE Design Automation Conference (DAC)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
