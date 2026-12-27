@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks",
+      "url": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
+      "doi": "10.1109/ICCAD57390.2023.10323979",
+      "publication_date": "2023-11",
+      "score": 79,
+      "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson proposent une détection et une restauration sélective des modifications du cache liées aux spéculations incorrectes. Ils analysent les limites des combinaisons de détecteurs et de protections existantes et rapportent un surcoût de performance proche de zéro sur les applications évaluées. Intérêt pour la thèse : comparer les protections adaptatives et les garanties temporelles des opérations sensibles de la RoT. La protection vise les fuites spéculatives et ne démontre pas une isolation temporelle générale ni une intégration sur CVA6.",
+      "venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2023)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases",
+      "url": "https://doi.org/10.1145/3508352.3549330",
+      "doi": "10.1145/3508352.3549330",
+      "publication_date": "2022-10",
+      "score": 77,
+      "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson présentent SPECtIFY, un détecteur matériel qui surveille les changements microarchitecturaux du cœur et des caches afin de signaler les fuites spéculatives potentielles. L'évaluation en simulation rapporte une détection de 100 % sur les attaques testées, un taux de faux positifs négligeable et aucun surcoût de performance. Intérêt : comparer une instrumentation dédiée aux approches reposant sur les HPC et au déclenchement sélectif des protections de la RoT. Ces résultats ne prouvent pas la couverture de toutes les fuites. Contribution de détection distincte de HidFix, qui traite la mitigation et la restauration.",
+      "venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2022)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "A Quantum-Resistant and Fast Secure Boot for IoT Devices Using Hash-Based Signatures and SRAM PUFs",
+      "url": "https://doi.org/10.1007/978-3-030-94285-4_8",
+      "doi": "10.1007/978-3-030-94285-4_8",
+      "publication_date": "2022-06-12",
+      "score": 76,
+      "summary": "Roberto Román et Iluminada Baturone proposent un démarrage sécurisé à deux étapes : HMAC avec une clé dérivée d'une PUF SRAM puis vérification WOTS+ dans un schéma XMSS. Le prototype ESP32 exploite son accélérateur SHA ; à 160 MHz, la première vérification dure 6,04 ms et la seconde de 5,12 à 25,83 ms hors hachage du message. Intérêt : étudier la séparation des étapes de confiance et le déport cryptographique matériel pour accélérer le secure boot. Le transfert vers OpenTitan et RISC-V reste à démontrer ; les temps ne mesurent pas le lancement d'une enclave.",
+      "venue": "The Fifth International Conference on Safety and Security with IoT (SaSeIoT 2021, actes Springer 2022)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Performance-Enhanced Integrity Verification for Large Memories",
+      "url": "https://doi.org/10.1109/SEED51797.2021.00016",
+      "doi": "10.1109/SEED51797.2021.00016",
+      "publication_date": "2021-09",
+      "score": 73,
+      "summary": "Yanan Guo, Andrew Zigerelli, Yueqiang Cheng, Youtao Zhang et Jun Yang proposent PCPT, une optimisation des arbres d'intégrité mémoire combinant parallélisation des accès le long des chemins, compression des lignes avec stockage conjoint des compteurs et préchargement tenant compte de l'arbre. Sur 25 benchmarks, les auteurs rapportent un gain de performance supérieur à 35 % sur l'état de l'art comparé. Intérêt : évaluer la transférabilité de la parallélisation et de la gestion des métadonnées aux mesures d'intégrité des enclaves. Il s'agit de vérification mémoire à l'exécution, pas de réutilisation démontrée du hachage initial de Keystone.",
+      "venue": "IEEE International Symposium on Secure and Private Execution Environment Design (SEED 2021)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads",
+      "url": "https://doi.org/10.1145/3721462.3770778",
+      "doi": "10.1145/3721462.3770778",
+      "publication_date": "2025-12",
+      "score": 70,
+      "summary": "Anna Galanou, Florian Lubitz, Hajeong Jeon, Christof Fetzer et Rüdiger Kapitza proposent une architecture d'attestation pilotée par politiques pour des machines virtuelles confidentielles. Les mécanismes eBPF et Linux Security Module collectent des événements internes après démarrage pour produire des preuves adaptées aux exigences du vérificateur. Le prototype AMD SEV-SNP est illustré par l'attestation de chaînes de compilation et la configuration post-démarrage vérifiable. Intérêt : distinguer la mesure statique initiale des preuves dynamiques et définir des politiques de collecte pour des enclaves RISC-V. Ce n'est pas une CFA matérielle ni une attestation par HPC.",
+      "venue": "26th ACM International Middleware Conference (Middleware 2025)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
