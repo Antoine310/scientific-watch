@@ -35,6 +35,22 @@
     "title": "IE-Cache: Counteracting Eviction-Based Cache Side-Channel Attacks Through Indirect Eviction",
     "venue_provenance": "Vérification ChatGPT"
   },
+  "doi:10.1007/978-3-030-94285-4_8": {
+    "doi": "https://doi.org/10.1007/978-3-030-94285-4_8",
+    "publication_date": "2022-06-12",
+    "publication_date_precision": "day",
+    "publication_date_source": "2022-06-12",
+    "publication_type": "conference",
+    "publication_venue": "The Fifth International Conference on Safety and Security with IoT (SaSeIoT 2021, actes Springer 2022)",
+    "score": 76,
+    "source": "https://doi.org/10.1007/978-3-030-94285-4_8",
+    "summary": "Roberto Román et Iluminada Baturone proposent un démarrage sécurisé à deux étapes : HMAC avec une clé dérivée d'une PUF SRAM puis vérification WOTS+ dans un schéma XMSS. Le prototype ESP32 exploite son accélérateur SHA ; à 160 MHz, la première vérification dure 6,04 ms et la seconde de 5,12 à 25,83 ms hors hachage du message. Intérêt : étudier la séparation des étapes de confiance et le déport cryptographique matériel pour accélérer le secure boot. Le transfert vers OpenTitan et RISC-V reste à démontrer ; les temps ne mesurent pas le lancement d'une enclave.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "A Quantum-Resistant and Fast Secure Boot for IoT Devices Using Hash-Based Signatures and SRAM PUFs",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1007/978-3-032-08124-7_10": {
     "doi": "https://doi.org/10.1007/978-3-032-08124-7_10",
     "publication_date": "2025-10-31",
@@ -2283,6 +2299,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1109/iccad57390.2023.10323979": {
+    "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
+    "publication_date": "2023-11-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2023-11",
+    "publication_type": "conference",
+    "publication_venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2023)",
+    "score": 79,
+    "source": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
+    "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson proposent une détection et une restauration sélective des modifications du cache liées aux spéculations incorrectes. Ils analysent les limites des combinaisons de détecteurs et de protections existantes et rapportent un surcoût de performance proche de zéro sur les applications évaluées. Intérêt pour la thèse : comparer les protections adaptatives et les garanties temporelles des opérations sensibles de la RoT. La protection vise les fuites spéculatives et ne démontre pas une isolation temporelle générale ni une intégration sur CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1109/iccad66269.2025.11241011": {
     "publication_date": "2025-10-26",
@@ -8039,6 +8071,22 @@
     "venue_note": "",
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
+  },
+  "doi:10.1145/3508352.3549330": {
+    "doi": "https://doi.org/10.1145/3508352.3549330",
+    "publication_date": "2022-10-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2022-10",
+    "publication_type": "conference",
+    "publication_venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2022)",
+    "score": 77,
+    "source": "https://doi.org/10.1145/3508352.3549330",
+    "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson présentent SPECtIFY, un détecteur matériel qui surveille les changements microarchitecturaux du cœur et des caches afin de signaler les fuites spéculatives potentielles. L'évaluation en simulation rapporte une détection de 100 % sur les attaques testées, un taux de faux positifs négligeable et aucun surcoût de performance. Intérêt : comparer une instrumentation dédiée aux approches reposant sur les HPC et au déclenchement sélectif des protections de la RoT. Ces résultats ne prouvent pas la couverture de toutes les fuites. Contribution de détection distincte de HidFix, qui traite la mitigation et la restauration.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1145/3508398.3511507": {
     "doi": "https://doi.org/10.1145/3508398.3511507",

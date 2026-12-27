@@ -3106,6 +3106,22 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/seed51797.2021.00016": {
+    "doi": "https://doi.org/10.1109/SEED51797.2021.00016",
+    "publication_date": "2021-09-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2021-09",
+    "publication_type": "conference",
+    "publication_venue": "IEEE International Symposium on Secure and Private Execution Environment Design (SEED 2021)",
+    "score": 73,
+    "source": "https://doi.org/10.1109/SEED51797.2021.00016",
+    "summary": "Yanan Guo, Andrew Zigerelli, Yueqiang Cheng, Youtao Zhang et Jun Yang proposent PCPT, une optimisation des arbres d'intégrité mémoire combinant parallélisation des accès le long des chemins, compression des lignes avec stockage conjoint des compteurs et préchargement tenant compte de l'arbre. Sur 25 benchmarks, les auteurs rapportent un gain de performance supérieur à 35 % sur l'état de l'art comparé. Intérêt : évaluer la transférabilité de la parallélisation et de la gestion des métadonnées aux mesures d'intégrité des enclaves. Il s'agit de vérification mémoire à l'exécution, pas de réutilisation démontrée du hachage initial de Keystone.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Performance-Enhanced Integrity Verification for Large Memories",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/smc53654.2022.9945191": {
     "publication_date": "2022-10-09",
     "publication_date_note": "",
@@ -6132,6 +6148,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1145/3721462.3770778": {
+    "doi": "https://doi.org/10.1145/3721462.3770778",
+    "publication_date": "2025-12-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2025-12",
+    "publication_type": "conference",
+    "publication_venue": "26th ACM International Middleware Conference (Middleware 2025)",
+    "score": 70,
+    "source": "https://doi.org/10.1145/3721462.3770778",
+    "summary": "Anna Galanou, Florian Lubitz, Hajeong Jeon, Christof Fetzer et Rüdiger Kapitza proposent une architecture d'attestation pilotée par politiques pour des machines virtuelles confidentielles. Les mécanismes eBPF et Linux Security Module collectent des événements internes après démarrage pour produire des preuves adaptées aux exigences du vérificateur. Le prototype AMD SEV-SNP est illustré par l'attestation de chaînes de compilation et la configuration post-démarrage vérifiable. Intérêt : distinguer la mesure statique initiale des preuves dynamiques et définir des politiques de collecte pour des enclaves RISC-V. Ce n'est pas une CFA matérielle ni une attestation par HPC.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1145/3728360": {
     "publication_date": "2025-08-23",

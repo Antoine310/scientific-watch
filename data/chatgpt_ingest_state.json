@@ -22,7 +22,8 @@
     "inbox/chatgpt/2026-12-23-0839.json": "2026-12-23T07:42:33.890444+00:00",
     "inbox/chatgpt/2026-12-24-0840.json": "2026-12-24T07:44:19.439856+00:00",
     "inbox/chatgpt/2026-12-25-0843.json": "2026-12-25T07:48:09.462145+00:00",
-    "inbox/chatgpt/2026-12-26-0845.json": "2026-12-26T07:48:14.035823+00:00"
+    "inbox/chatgpt/2026-12-26-0845.json": "2026-12-26T07:48:14.035823+00:00",
+    "inbox/chatgpt/2026-12-27-0842.json": "2026-12-27T07:45:23.527173+00:00"
   },
   "published": {
     "doi:10.1007/978-3-030-58201-2_3": {
@@ -40,6 +41,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "IE-Cache: Counteracting Eviction-Based Cache Side-Channel Attacks Through Indirect Eviction",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1007/978-3-030-94285-4_8": {
+      "added_at": "2026-12-27",
+      "doi": "https://doi.org/10.1007/978-3-030-94285-4_8",
+      "publication_date": "2022-06-12",
+      "publication_date_precision": "day",
+      "publication_date_source": "2022-06-12",
+      "publication_type": "conference",
+      "publication_venue": "The Fifth International Conference on Safety and Security with IoT (SaSeIoT 2021, actes Springer 2022)",
+      "score": 76,
+      "source": "https://doi.org/10.1007/978-3-030-94285-4_8",
+      "summary": "Roberto Román et Iluminada Baturone proposent un démarrage sécurisé à deux étapes : HMAC avec une clé dérivée d'une PUF SRAM puis vérification WOTS+ dans un schéma XMSS. Le prototype ESP32 exploite son accélérateur SHA ; à 160 MHz, la première vérification dure 6,04 ms et la seconde de 5,12 à 25,83 ms hors hachage du message. Intérêt : étudier la séparation des étapes de confiance et le déport cryptographique matériel pour accélérer le secure boot. Le transfert vers OpenTitan et RISC-V reste à démontrer ; les temps ne mesurent pas le lancement d'une enclave.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "A Quantum-Resistant and Fast Secure Boot for IoT Devices Using Hash-Based Signatures and SRAM PUFs",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1007/978-3-031-09357-9_7": {
@@ -250,6 +268,23 @@
       "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/iccad57390.2023.10323979": {
+      "added_at": "2026-12-27",
+      "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
+      "publication_date": "2023-11-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2023-11",
+      "publication_type": "conference",
+      "publication_venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2023)",
+      "score": 79,
+      "source": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
+      "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson proposent une détection et une restauration sélective des modifications du cache liées aux spéculations incorrectes. Ils analysent les limites des combinaisons de détecteurs et de protections existantes et rapportent un surcoût de performance proche de zéro sur les applications évaluées. Intérêt pour la thèse : comparer les protections adaptatives et les garanties temporelles des opérations sensibles de la RoT. La protection vise les fuites spéculatives et ne démontre pas une isolation temporelle générale ni une intégration sur CVA6.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/iolts60994.2024.10616067": {
       "added_at": "2026-12-22",
       "doi": "https://doi.org/10.1109/IOLTS60994.2024.10616067",
@@ -386,6 +421,23 @@
       "title": "Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/seed51797.2021.00016": {
+      "added_at": "2026-12-27",
+      "doi": "https://doi.org/10.1109/SEED51797.2021.00016",
+      "publication_date": "2021-09-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2021-09",
+      "publication_type": "conference",
+      "publication_venue": "IEEE International Symposium on Secure and Private Execution Environment Design (SEED 2021)",
+      "score": 73,
+      "source": "https://doi.org/10.1109/SEED51797.2021.00016",
+      "summary": "Yanan Guo, Andrew Zigerelli, Yueqiang Cheng, Youtao Zhang et Jun Yang proposent PCPT, une optimisation des arbres d'intégrité mémoire combinant parallélisation des accès le long des chemins, compression des lignes avec stockage conjoint des compteurs et préchargement tenant compte de l'arbre. Sur 25 benchmarks, les auteurs rapportent un gain de performance supérieur à 35 % sur l'état de l'art comparé. Intérêt : évaluer la transférabilité de la parallélisation et de la gestion des métadonnées aux mesures d'intégrité des enclaves. Il s'agit de vérification mémoire à l'exécution, pas de réutilisation démontrée du hachage initial de Keystone.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Performance-Enhanced Integrity Verification for Large Memories",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/sp46214.2022.9833714": {
       "added_at": "2026-12-22",
       "doi": "https://doi.org/10.1109/SP46214.2022.9833714",
@@ -490,6 +542,23 @@
       "title": "FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1145/3508352.3549330": {
+      "added_at": "2026-12-27",
+      "doi": "https://doi.org/10.1145/3508352.3549330",
+      "publication_date": "2022-10-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2022-10",
+      "publication_type": "conference",
+      "publication_venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2022)",
+      "score": 77,
+      "source": "https://doi.org/10.1145/3508352.3549330",
+      "summary": "Arash Pashrashid, Ali Hajiabadi et Trevor E. Carlson présentent SPECtIFY, un détecteur matériel qui surveille les changements microarchitecturaux du cœur et des caches afin de signaler les fuites spéculatives potentielles. L'évaluation en simulation rapporte une détection de 100 % sur les attaques testées, un taux de faux positifs négligeable et aucun surcoût de performance. Intérêt : comparer une instrumentation dédiée aux approches reposant sur les HPC et au déclenchement sélectif des protections de la RoT. Ces résultats ne prouvent pas la couverture de toutes les fuites. Contribution de détection distincte de HidFix, qui traite la mitigation et la restauration.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1145/3613424.3614254": {
       "added_at": "2026-12-20",
       "doi": "https://doi.org/10.1145/3613424.3614254",
@@ -522,6 +591,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1145/3721462.3770778": {
+      "added_at": "2026-12-27",
+      "doi": "https://doi.org/10.1145/3721462.3770778",
+      "publication_date": "2025-12-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2025-12",
+      "publication_type": "conference",
+      "publication_venue": "26th ACM International Middleware Conference (Middleware 2025)",
+      "score": 70,
+      "source": "https://doi.org/10.1145/3721462.3770778",
+      "summary": "Anna Galanou, Florian Lubitz, Hajeong Jeon, Christof Fetzer et Rüdiger Kapitza proposent une architecture d'attestation pilotée par politiques pour des machines virtuelles confidentielles. Les mécanismes eBPF et Linux Security Module collectent des événements internes après démarrage pour produire des preuves adaptées aux exigences du vérificateur. Le prototype AMD SEV-SNP est illustré par l'attestation de chaînes de compilation et la configuration post-démarrage vérifiable. Intérêt : distinguer la mesure statique initiale des preuves dynamiques et définir des politiques de collecte pour des enclaves RISC-V. Ce n'est pas une CFA matérielle ni une attestation par HPC.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.14722/ndss.2019.23420": {
