@@ -23,7 +23,8 @@
     "inbox/chatgpt/2026-12-24-0840.json": "2026-12-24T07:44:19.439856+00:00",
     "inbox/chatgpt/2026-12-25-0843.json": "2026-12-25T07:48:09.462145+00:00",
     "inbox/chatgpt/2026-12-26-0845.json": "2026-12-26T07:48:14.035823+00:00",
-    "inbox/chatgpt/2026-12-27-0842.json": "2026-12-27T07:45:23.527173+00:00"
+    "inbox/chatgpt/2026-12-27-0842.json": "2026-12-27T07:45:23.527173+00:00",
+    "inbox/chatgpt/2026-12-28-0842.json": "2026-12-28T07:46:04.686421+00:00"
   },
   "published": {
     "doi:10.1007/978-3-030-58201-2_3": {
@@ -266,6 +267,24 @@
         "T04 — Runtime Attestation"
       ],
       "title": "RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/hpcc-smartcity-dss50907.2020.00011": {
+      "added_at": "2026-12-28",
+      "doi": "https://doi.org/10.1109/HPCC-SmartCity-DSS50907.2020.00011",
+      "publication_date": "2020-12-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2020-12",
+      "publication_type": "conference",
+      "publication_venue": "2020 IEEE 22nd International Conference on High Performance Computing and Communications; IEEE 18th International Conference on Smart City; IEEE 6th International Conference on Data Science and Systems (HPCC/SmartCity/DSS)",
+      "score": 73,
+      "source": "https://doi.org/10.1109/HPCC-SmartCity-DSS50907.2020.00011",
+      "summary": "Dongdong Huo, Yu Wang, Chao Liu, Mingxuan Li, Yazhe Wang et Zhen Xu proposent une attestation du flot de contrôle pour systèmes bare-metal sans modification matérielle. LAPE exploite les protections mémoire élémentaires des microcontrôleurs, compartimente les fonctions du firmware par instrumentation logicielle et collecte les événements du flot de contrôle en continu avec transmission périodique au vérificateur. Le prototype repose sur LLVM et est évalué sur des firmwares IoT. Intérêt pour la thèse : comparer le coût de l'instrumentation compartimentée et de la collecte périodique avec une CFA matérielle ou HPC dans Keystone ; ni intégration Keystone ni accélération de lancement démontrées.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "LAPE: A Lightweight Attestation of Program Execution Scheme for Bare-Metal Systems",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/iccad57390.2023.10323979": {
@@ -938,6 +957,23 @@
         "T04 — Runtime Attestation"
       ],
       "title": "On Bridging the Gap between Control Flow Integrity and Attestation Schemes",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:phmonaprogrammablehardwaremonitoranditssecurityusecases": {
+      "added_at": "2026-12-28",
+      "publication_date": "2020-08-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2020-08",
+      "publication_type": "conference",
+      "publication_venue": "29th USENIX Security Symposium (USENIX Security 20)",
+      "score": 69,
+      "source": "https://www.usenix.org/conference/usenixsecurity20/presentation/delshadtehrani",
+      "summary": "Leila Delshadtehrani, Sadullah Canakci, Boyou Zhou, Schuyler Eldridge, Ajay Joshi et Manuel Egele proposent un moniteur matériel programmable à règles événement-action. Le prototype associe un cœur RISC-V Rocket sur FPGA à Linux ; les cas d'usage incluent une pile fantôme, le fuzzing accéléré, la prévention de fuites d'information et le débogage. Les auteurs rapportent un surcoût moyen de performance de 0,9 % pour leur prototype. Intérêt : source d'inspiration pour la collecte d'événements d'exécution par un moniteur matériel associé à une RoT, à comparer avec les HPC ; ce travail ne fournit pas en lui-même de protocole d'attestation distante ni de preuve d'isolation temporelle des caches.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "PHMon: A Programmable Hardware Monitor and Its Security Use Cases",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:pististrustedcomputingarchitectureforlowendembeddedsystems": {
