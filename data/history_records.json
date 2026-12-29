@@ -4681,6 +4681,22 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1109/sp40001.2021.00011": {
+    "doi": "https://doi.org/10.1109/SP40001.2021.00011",
+    "publication_date": "2021-08-26",
+    "publication_date_precision": "day",
+    "publication_date_source": "2021-08-26",
+    "publication_type": "conference",
+    "publication_venue": "2021 IEEE Symposium on Security and Privacy (SP)",
+    "score": 87,
+    "source": "https://doi.org/10.1109/SP40001.2021.00011",
+    "summary": "Les auteurs construisent un modèle générique de caches randomisés et évaluent notamment CEASER-S et SCATTERCACHE. Leur analyse montre que la randomisation ne suffit pas à empêcher les fuites par contention et que la qualité cryptographique de la fonction de placement est déterminante. Des simulations sur une implémentation AES vulnérable illustrent le risque résiduel. Pour la thèse, ce travail fournit un cadre comparatif pour évaluer la protection temporelle des accès de la RoT et les hypothèses de sécurité des caches randomisés. Il ne démontre pas une intégration dans Keystone ou CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Systematic Analysis of Randomization-based Protected Cache Architectures",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/sp40001.2021.00050": {
     "doi": "https://doi.org/10.1109/sp40001.2021.00050",
     "publication_date": "2021-05-01",
@@ -7815,6 +7831,22 @@
     "venue_note": "",
     "venue_priority": 2,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1145/3460120.3484816": {
+    "doi": "https://doi.org/10.1145/3460120.3484816",
+    "publication_date": "2021-11-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2021-11",
+    "publication_type": "conference",
+    "publication_venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS 2021)",
+    "score": 79,
+    "source": "https://doi.org/10.1145/3460120.3484816",
+    "summary": "L'étude caractérise la fuite temporelle par contention dans des hiérarchies de caches Intel inclusives et non inclusives et met en évidence l'influence des politiques de remplacement et de leurs interactions entre niveaux. Les auteurs rapportent une résolution temporelle d'environ 70 cycles. Pour la thèse, ces résultats motivent l'évaluation de l'isolation des opérations sensibles de la RoT à plusieurs niveaux de cache et l'analyse de l'effet des instruments de mesure sur les observations. Le transfert vers RISC-V/CVA6 reste à établir.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Prime+Scope: Overcoming the Observer Effect for High-Precision Cache Contention Attacks",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1145/3460120.3484821": {
     "doi": "https://doi.org/10.1145/3460120.3484821",
@@ -16713,6 +16745,21 @@
       "T03 — RISC-V TEE & Enclaves"
     ],
     "title": "Donky: Domain Keys – Efficient In-Process Isolation for RISC-V and x86",
+    "venue_provenance": "Vérification ChatGPT"
+  },
+  "title:doubletroublecombinedheterogeneousattacksonnoninclusivecachehierarchies": {
+    "publication_date": "2022-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2022-08",
+    "publication_type": "conference",
+    "publication_venue": "31st USENIX Security Symposium (USENIX Security 22)",
+    "score": 77,
+    "source": "https://www.usenix.org/conference/usenixsecurity22/presentation/purnal",
+    "summary": "L'étude montre que des accélérateurs partageant les ressources mémoire d'un processeur peuvent ouvrir des canaux auxiliaires supplémentaires, y compris avec un LLC non inclusif. Les auteurs évaluent un prototype FPGA associé à une plateforme Intel et caractérisent les fuites entre domaines. Pour la thèse, le résultat motive l'inclusion des interfaces d'accélération cryptographique, du partage des caches et de la cohérence dans le modèle de menace d'une RoT intégrée à un SoC. Aucun résultat spécifique à OpenTitan, CVA6 ou Keystone n'est établi.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Double Trouble: Combined Heterogeneous Attacks on Non-Inclusive Cache Hierarchies",
     "venue_provenance": "Vérification ChatGPT"
   },
   "title:doveadataobliviousvirtualenvironment": {
