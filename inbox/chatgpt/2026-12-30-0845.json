@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Cryonics: Trustworthy Function-as-a-Service using Snapshot-based Enclaves",
+      "url": "https://doi.org/10.1145/3620678.3624789",
+      "doi": "10.1145/3620678.3624789",
+      "publication_date": "2023-10-30",
+      "score": 82,
+      "summary": "Seong-Joong Kim, Myoungsung You, Byung Joon Kim et Seungwon Shin proposent Cryonics, un mécanisme de démarrage de fonctions serverless en enclaves Intel SGX à partir d'instantanés et d'un ensemble de pages utiles sélectionné selon leur localité et leur obsolescence. L'évaluation annonce une amélioration du temps de démarrage pouvant atteindre un facteur 100 par rapport aux méthodes de démarrage à froid étudiées. Intérêt pour la thèse : comparer la réutilisation d'états d'enclave et la sélection des pages à la réduction du coût de mesure et de lancement dans Keystone. Le résultat ne démontre ni réutilisation de hachages de mesure, ni accélération spécifique sur RISC-V ; le transfert exige de préserver la fraîcheur, l'identité attestée et l'isolation des instances.",
+      "venue": "ACM Symposium on Cloud Computing (SoCC 2023)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
