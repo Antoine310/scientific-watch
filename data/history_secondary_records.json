@@ -8722,6 +8722,23 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.5220/0015000500004103": {
+    "doi": "https://doi.org/10.5220/0015000500004103",
+    "publication_date": "2026-07-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2026-07",
+    "publication_type": "conference",
+    "publication_venue": "SECRYPT 2026",
+    "score": 65,
+    "source": "https://doi.org/10.5220/0015000500004103",
+    "summary": "Fatimaezzahraa Boutagouaouin, Emmanuel Amankwah, Vianney Lapôtre, Hélène Le Bouder et Gaël Thomas proposent une preuve de concept d'intégrité des instructions et du graphe de flot de contrôle face aux injections de fautes. Les tags MAC sont préparés à la compilation et vérifiés à l'exécution ; des valeurs de correction permettent de prendre en charge les instructions ayant plusieurs prédécesseurs. L'évaluation sur une fonction de vérification de PIN illustre la détection de fautes. Pour la thèse : comparer le coût d'une authentification cryptographique locale du flot de contrôle et la précomputation de métadonnées avec une CFA matérielle et les mesures de la RoT. Ce mécanisme relève de la protection locale, pas d'un protocole d'attestation distante, ni d'une protection temporelle des caches.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves",
+      "T04 — Runtime Attestation"
+    ],
+    "title": "ISI: A New Tool for Instruction Integrity against Fault Injection Attacks Using Low-Latency MAC",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.52549/ijeei.v11i2.4264": {
     "publication_date": "2023-06-25",
     "publication_date_note": "",

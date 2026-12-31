@@ -26,7 +26,8 @@
     "inbox/chatgpt/2026-12-27-0842.json": "2026-12-27T07:45:23.527173+00:00",
     "inbox/chatgpt/2026-12-28-0842.json": "2026-12-28T07:46:04.686421+00:00",
     "inbox/chatgpt/2026-12-29-0845.json": "2026-12-29T07:49:18.757139+00:00",
-    "inbox/chatgpt/2026-12-30-0845.json": "2026-12-30T07:48:59.252175+00:00"
+    "inbox/chatgpt/2026-12-30-0845.json": "2026-12-30T07:48:59.252175+00:00",
+    "inbox/chatgpt/2026-12-31-0845.json": "2026-12-31T07:49:24.386344+00:00"
   },
   "published": {
     "doi:10.1007/978-3-030-58201-2_3": {
@@ -665,6 +666,23 @@
       "title": "Cryonics: Trustworthy Function-as-a-Service using Snapshot-based Enclaves",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1145/3634737.3637677": {
+      "added_at": "2026-12-31",
+      "doi": "https://doi.org/10.1145/3634737.3637677",
+      "publication_date": "2024-07-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2024-07",
+      "publication_type": "conference",
+      "publication_venue": "ACM AsiaCCS 2024",
+      "score": 91,
+      "source": "https://doi.org/10.1145/3634737.3637677",
+      "summary": "Moritz Peters, Nicolas Gaudin, Jan Philipp Thoma, Vianney Lapôtre, Pascal Cotret, Guy Gogniat et Tim Güneysu étudient cinq politiques de remplacement de caches randomisés, dont deux nouvelles, en simulation et avec le cœur RISC-V CV32E40P. Leur politique VARP-64 augmente de plus de 25 fois le nombre d'accès requis pour construire des ensembles d'éviction par rapport au remplacement aléatoire, tout en améliorant les performances dans leur évaluation. Pour la thèse : référence expérimentale pour choisir et évaluer les politiques de remplacement protégeant les accès sensibles d'une RoT. La protection de Keystone/CVA6 et l'absence générale de fuite ne sont pas démontrées. Prépublication associée : arXiv:2312.06235.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "On The Effect of Replacement Policies on The Security of Randomized Cache Architectures",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1145/3721462.3770778": {
       "added_at": "2026-12-27",
       "doi": "https://doi.org/10.1145/3721462.3770778",
@@ -818,6 +836,24 @@
       "title": "Large Pages, Large Leaks? Hugepage-Induced Side-Channels vs. Performance Improvements in Cryptographic Computations",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.5220/0015000500004103": {
+      "added_at": "2026-12-31",
+      "doi": "https://doi.org/10.5220/0015000500004103",
+      "publication_date": "2026-07-01",
+      "publication_date_precision": "month",
+      "publication_date_source": "2026-07",
+      "publication_type": "conference",
+      "publication_venue": "SECRYPT 2026",
+      "score": 65,
+      "source": "https://doi.org/10.5220/0015000500004103",
+      "summary": "Fatimaezzahraa Boutagouaouin, Emmanuel Amankwah, Vianney Lapôtre, Hélène Le Bouder et Gaël Thomas proposent une preuve de concept d'intégrité des instructions et du graphe de flot de contrôle face aux injections de fautes. Les tags MAC sont préparés à la compilation et vérifiés à l'exécution ; des valeurs de correction permettent de prendre en charge les instructions ayant plusieurs prédécesseurs. L'évaluation sur une fonction de vérification de PIN illustre la détection de fautes. Pour la thèse : comparer le coût d'une authentification cryptographique locale du flot de contrôle et la précomputation de métadonnées avec une CFA matérielle et les mesures de la RoT. Ce mécanisme relève de la protection locale, pas d'un protocole d'attestation distante, ni d'une protection temporelle des caches.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ],
+      "title": "ISI: A New Tool for Instruction Integrity against Fault Injection Attacks Using Low-Latency MAC",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.5220/0015082200004103": {
       "added_at": "2026-12-18",
       "doi": "https://doi.org/10.5220/0015082200004103",
@@ -866,6 +902,22 @@
         "T04 — Runtime Attestation"
       ],
       "title": "ARTO: Efficient Execution Integrity Attestation for Real-Time Operation of Cyber-Physical Systems",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "title:braceblueredagenticconfidentialityenforcingedaflow": {
+      "added_at": "2026-12-31",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "day",
+      "publication_date_source": "2026-12-20",
+      "publication_type": "preprint",
+      "publication_venue": "arXiv",
+      "score": 78,
+      "source": "https://arxiv.org/abs/2612.33582",
+      "summary": "Kathryn Adiletta, Berk Sunar et Patrick Schaumont proposent une démarche de conception et de vérification matérielle itérative fondée sur des contrats de fuite, des tests différentiels et, lorsqu'il existe, un contrôle borné par auto-composition. Sur une conception RISC-V, ils rapportent la correction d'une fuite du prédicteur de branchement avec moins de 1 % de surcoût CPI et d'une fuite temporelle du cache d'instructions liée aux lectures annulées après mauvaise prédiction. Pour la thèse : méthodologie transférable de recherche et de correction des fuites microarchitecturales dans une RoT ou un cœur CVA6. Il s'agit de caches CPU, non de caches LLM. Prépublication arXiv, évaluation par les pairs non établie, sans preuve générale pour Keystone.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
       "venue_provenance": "Vérification ChatGPT"
     },
     "title:composablecacheletsprotectingenclavesfromcachesidechannelattacks": {

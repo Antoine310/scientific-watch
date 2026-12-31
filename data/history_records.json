@@ -8938,6 +8938,22 @@
     "venue_priority": 0,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1145/3634737.3637677": {
+    "doi": "https://doi.org/10.1145/3634737.3637677",
+    "publication_date": "2024-07-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2024-07",
+    "publication_type": "conference",
+    "publication_venue": "ACM AsiaCCS 2024",
+    "score": 91,
+    "source": "https://doi.org/10.1145/3634737.3637677",
+    "summary": "Moritz Peters, Nicolas Gaudin, Jan Philipp Thoma, Vianney Lapôtre, Pascal Cotret, Guy Gogniat et Tim Güneysu étudient cinq politiques de remplacement de caches randomisés, dont deux nouvelles, en simulation et avec le cœur RISC-V CV32E40P. Leur politique VARP-64 augmente de plus de 25 fois le nombre d'accès requis pour construire des ensembles d'éviction par rapport au remplacement aléatoire, tout en améliorant les performances dans leur évaluation. Pour la thèse : référence expérimentale pour choisir et évaluer les politiques de remplacement protégeant les accès sensibles d'une RoT. La protection de Keystone/CVA6 et l'absence générale de fuite ne sont pas démontrées. Prépublication associée : arXiv:2312.06235.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "On The Effect of Replacement Policies on The Security of Randomized Cache Architectures",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1145/3634737.3659434": {
     "doi": "https://doi.org/10.1145/3634737.3659434",
     "publication_date": "2024-07-01",
@@ -15982,6 +15998,21 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "arXiv"
+  },
+  "title:braceblueredagenticconfidentialityenforcingedaflow": {
+    "publication_date": "2026-12-20",
+    "publication_date_precision": "day",
+    "publication_date_source": "2026-12-20",
+    "publication_type": "preprint",
+    "publication_venue": "arXiv",
+    "score": 78,
+    "source": "https://arxiv.org/abs/2612.33582",
+    "summary": "Kathryn Adiletta, Berk Sunar et Patrick Schaumont proposent une démarche de conception et de vérification matérielle itérative fondée sur des contrats de fuite, des tests différentiels et, lorsqu'il existe, un contrôle borné par auto-composition. Sur une conception RISC-V, ils rapportent la correction d'une fuite du prédicteur de branchement avec moins de 1 % de surcoût CPI et d'une fuite temporelle du cache d'instructions liée aux lectures annulées après mauvaise prédiction. Pour la thèse : méthodologie transférable de recherche et de correction des fuites microarchitecturales dans une RoT ou un cœur CVA6. Il s'agit de caches CPU, non de caches LLM. Prépublication arXiv, évaluation par les pairs non établie, sans preuve générale pour Keystone.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "title:cacheoutleakingdataonintelcpusviacacheevictions": {
     "doi": "",
