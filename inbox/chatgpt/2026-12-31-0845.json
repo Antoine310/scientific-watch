@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "On The Effect of Replacement Policies on The Security of Randomized Cache Architectures",
+      "url": "https://doi.org/10.1145/3634737.3637677",
+      "doi": "10.1145/3634737.3637677",
+      "publication_date": "2024-07",
+      "score": 91,
+      "summary": "Moritz Peters, Nicolas Gaudin, Jan Philipp Thoma, Vianney Lapôtre, Pascal Cotret, Guy Gogniat et Tim Güneysu étudient cinq politiques de remplacement de caches randomisés, dont deux nouvelles, en simulation et avec le cœur RISC-V CV32E40P. Leur politique VARP-64 augmente de plus de 25 fois le nombre d'accès requis pour construire des ensembles d'éviction par rapport au remplacement aléatoire, tout en améliorant les performances dans leur évaluation. Pour la thèse : référence expérimentale pour choisir et évaluer les politiques de remplacement protégeant les accès sensibles d'une RoT. La protection de Keystone/CVA6 et l'absence générale de fuite ne sont pas démontrées. Prépublication associée : arXiv:2312.06235.",
+      "venue": "ACM AsiaCCS 2024",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
+      "url": "https://arxiv.org/abs/2612.33582",
+      "publication_date": "2026-12-20",
+      "score": 78,
+      "summary": "Kathryn Adiletta, Berk Sunar et Patrick Schaumont proposent une démarche de conception et de vérification matérielle itérative fondée sur des contrats de fuite, des tests différentiels et, lorsqu'il existe, un contrôle borné par auto-composition. Sur une conception RISC-V, ils rapportent la correction d'une fuite du prédicteur de branchement avec moins de 1 % de surcoût CPI et d'une fuite temporelle du cache d'instructions liée aux lectures annulées après mauvaise prédiction. Pour la thèse : méthodologie transférable de recherche et de correction des fuites microarchitecturales dans une RoT ou un cœur CVA6. Il s'agit de caches CPU, non de caches LLM. Prépublication arXiv, évaluation par les pairs non établie, sans preuve générale pour Keystone.",
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "ISI: A New Tool for Instruction Integrity against Fault Injection Attacks Using Low-Latency MAC",
+      "url": "https://doi.org/10.5220/0015000500004103",
+      "doi": "10.5220/0015000500004103",
+      "publication_date": "2026-07",
+      "score": 65,
+      "summary": "Fatimaezzahraa Boutagouaouin, Emmanuel Amankwah, Vianney Lapôtre, Hélène Le Bouder et Gaël Thomas proposent une preuve de concept d'intégrité des instructions et du graphe de flot de contrôle face aux injections de fautes. Les tags MAC sont préparés à la compilation et vérifiés à l'exécution ; des valeurs de correction permettent de prendre en charge les instructions ayant plusieurs prédécesseurs. L'évaluation sur une fonction de vérification de PIN illustre la détection de fautes. Pour la thèse : comparer le coût d'une authentification cryptographique locale du flot de contrôle et la précomputation de métadonnées avec une CFA matérielle et les mesures de la RoT. Ce mécanisme relève de la protection locale, pas d'un protocole d'attestation distante, ni d'une protection temporelle des caches.",
+      "venue": "SECRYPT 2026",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves",
+        "T04 — Runtime Attestation"
+      ]
+    }
+  ]
+}
