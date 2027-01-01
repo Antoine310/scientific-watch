@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "RECAST: Mitigating Conflict-Based Cache Attacks Through Fine-Grained Dynamic Mapping",
+      "url": "https://doi.org/10.1109/TIFS.2024.3368862",
+      "doi": "10.1109/TIFS.2024.3368862",
+      "publication_date": "2024",
+      "score": 89,
+      "summary": "RECAST propose une architecture de cache randomisé dans laquelle les caches privés génèrent des secrets propres aux adresses et le cache partagé utilise ces secrets pour calculer son index par une fonction cryptographique configurable. L'évaluation sous gem5 sur SPEC 2017 et PARSEC rapporte des surcoûts de 2,29 % et 2,03 %. Intérêt : comparer la randomisation coopérative multiniveau avec le partitionnement des caches pour protéger les opérations de la RoT. Une intégration dans Keystone/CVA6 n'est pas démontrée.",
+      "venue": "IEEE Transactions on Information Forensics and Security, vol. 19",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Secure and Scalable TLB Partitioning Against Timing Side-Channel Attacks",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_8",
+      "doi": "10.1007/978-981-95-3537-8_8",
+      "publication_date": "2025-10-20",
+      "score": 81,
+      "summary": "Les auteurs proposent un partitionnement du TLB entre domaines sécurisés et non sécurisés, avec réallocation temporaire des entrées lorsque le domaine sécurisé est inactif. L'architecture est évaluée sous Linux et gem5 ; les auteurs rapportent un faible surcoût et une meilleure extensibilité. Intérêt : étendre l'isolation temporelle de la RoT aux caches de traduction et comparer le partitionnement dynamique à la purge. Mise en ligne le 20 octobre 2025, actes millésimés 2026. Aucune intégration Keystone/CVA6 vérifiée.",
+      "venue": "ICICS 2025, Springer LNCS 16219",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures",
+      "url": "https://doi.org/10.1109/SP46214.2022.9833735",
+      "doi": "10.1109/SP46214.2022.9833735",
+      "publication_date": "2022-05",
+      "score": 78,
+      "summary": "Étude expérimentale de l'écart entre preuves formelles et implémentations des architectures embarquées SancusV et VRASED, notamment pour l'isolation des enclaves interruptibles et l'attestation distante. Les auteurs mettent en évidence des violations des propriétés prouvées, dont un canal auxiliaire lié au DMA. Intérêt : définir des tests de non-interférence temporelle et vérifier les hypothèses matérielles et les interfaces de la RoT. Les plateformes étudiées sont fondées sur openMSP430 et non sur CVA6.",
+      "venue": "2022 IEEE Symposium on Security and Privacy",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "TLB;DR: Enhancing TLB-based Attacks with TLB Desynchronized Reverse Engineering",
+      "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/tatar",
+      "publication_date": "2022-08",
+      "score": 74,
+      "summary": "Les auteurs caractérisent les caches de traduction d'adresses de processeurs Intel par une méthode fondée sur la désynchronisation du TLB et des tables de pages. Ils identifient des politiques de remplacement et des comportements associés aux identifiants de contexte, et montrent leur influence sur les canaux auxiliaires. Intérêt : enrichir la méthodologie expérimentale d'évaluation de l'isolation temporelle et tester les états résiduels du TLB lors des changements de domaine sur CVA6. Transfert vers RISC-V à valider.",
+      "venue": "31st USENIX Security Symposium (USENIX Security 22)",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "CrossTalk: Speculative Data Leaks Across Cores Are Real",
+      "url": "https://doi.org/10.1109/SP40001.2021.00020",
+      "doi": "10.1109/SP40001.2021.00020",
+      "publication_date": "2021-05",
+      "score": 73,
+      "summary": "Étude de fuites inter-cœurs par exécution transitoire sur des processeurs Intel, associées à un tampon microarchitectural partagé contenant notamment des résultats du générateur matériel de nombres aléatoires. Les auteurs démontrent des atteintes à la confidentialité d'enclaves SGX et discutent les limites des protections confinées à un seul cœur. Intérêt : élargir le modèle de menace de la RoT aux interfaces cryptographiques et aux ressources partagées hors des caches CPU. Aucun résultat expérimental sur RISC-V.",
+      "venue": "2021 IEEE Symposium on Security and Privacy",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
