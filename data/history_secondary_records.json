@@ -3222,6 +3222,22 @@
     "venue_priority": 2,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/sp40001.2021.00020": {
+    "doi": "https://doi.org/10.1109/SP40001.2021.00020",
+    "publication_date": "2021-05-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2021-05",
+    "publication_type": "conference",
+    "publication_venue": "2021 IEEE Symposium on Security and Privacy",
+    "score": 73,
+    "source": "https://doi.org/10.1109/SP40001.2021.00020",
+    "summary": "Étude de fuites inter-cœurs par exécution transitoire sur des processeurs Intel, associées à un tampon microarchitectural partagé contenant notamment des résultats du générateur matériel de nombres aléatoires. Les auteurs démontrent des atteintes à la confidentialité d'enclaves SGX et discutent les limites des protections confinées à un seul cœur. Intérêt : élargir le modèle de menace de la RoT aux interfaces cryptographiques et aux ressources partagées hors des caches CPU. Aucun résultat expérimental sur RISC-V.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "CrossTalk: Speculative Data Leaks Across Cores Are Real",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/sp46214.2022.9833714": {
     "doi": "https://doi.org/10.1109/SP46214.2022.9833714",
     "publication_date": "2022-05-01",
@@ -11309,6 +11325,21 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "arXiv"
+  },
+  "title:tlbdrenhancingtlbbasedattackswithtlbdesynchronizedreverseengineering": {
+    "publication_date": "2022-08-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2022-08",
+    "publication_type": "conference",
+    "publication_venue": "31st USENIX Security Symposium (USENIX Security 22)",
+    "score": 74,
+    "source": "https://www.usenix.org/conference/usenixsecurity22/presentation/tatar",
+    "summary": "Les auteurs caractérisent les caches de traduction d'adresses de processeurs Intel par une méthode fondée sur la désynchronisation du TLB et des tables de pages. Ils identifient des politiques de remplacement et des comportements associés aux identifiants de contexte, et montrent leur influence sur les canaux auxiliaires. Intérêt : enrichir la méthodologie expérimentale d'évaluation de l'isolation temporelle et tester les états résiduels du TLB lors des changements de domaine sur CVA6. Transfert vers RISC-V à valider.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "TLB;DR: Enhancing TLB-based Attacks with TLB Desynchronized Reverse Engineering",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "title:tleaseatrustedleaseprimitivefordistributedsystems": {
     "publication_date": "2021-01-16",

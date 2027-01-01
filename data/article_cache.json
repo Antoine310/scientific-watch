@@ -5888,6 +5888,14 @@
       "title": "Optimized Implementation of NTRU on RISC-V Platform",
       "updated_at": "2026-11-04T16:56:51.090575+00:00"
     },
+    "doi:10.1007/978-981-95-3537-8_8": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 81,
+      "status": "imported",
+      "title": "Secure and Scalable TLB Partitioning Against Timing Side-Channel Attacks",
+      "updated_at": "2027-01-01T07:45:12.439891+00:00"
+    },
     "doi:10.1007/978-981-95-4409-7_18": {
       "category": "hors_sujet",
       "decision": "rejeter",
@@ -49712,6 +49720,14 @@
       "title": "Systematic Analysis of Randomization-based Protected Cache Architectures",
       "updated_at": "2026-12-29T07:49:17.868573+00:00"
     },
+    "doi:10.1109/sp40001.2021.00020": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 73,
+      "status": "imported",
+      "title": "CrossTalk: Speculative Data Leaks Across Cores Are Real",
+      "updated_at": "2027-01-01T07:45:12.941319+00:00"
+    },
     "doi:10.1109/sp40001.2021.00036": {
       "category": "secondaire",
       "decision": "rejeter",
@@ -49751,6 +49767,14 @@
       "status": "imported",
       "title": "Smile: Secure Memory Introspection for Live Enclave",
       "updated_at": "2026-12-22T07:43:35.740097+00:00"
+    },
+    "doi:10.1109/sp46214.2022.9833735": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 78,
+      "status": "imported",
+      "title": "Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures",
+      "updated_at": "2027-01-01T07:45:12.856737+00:00"
     },
     "doi:10.1109/sp46215.2023.10179355": {
       "category": "coeur",
@@ -55463,6 +55487,14 @@
       "status": "rejected",
       "title": "Systematically Quantifying Cryptanalytic Nonlinearities in Strong PUFs",
       "updated_at": "2026-11-11T08:41:19.363567+00:00"
+    },
+    "doi:10.1109/tifs.2024.3368862": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 89,
+      "status": "imported",
+      "title": "RECAST: Mitigating Conflict-Based Cache Attacks Through Fine-Grained Dynamic Mapping",
+      "updated_at": "2027-01-01T07:45:12.062180+00:00"
     },
     "doi:10.1109/tifs.2024.3372800": {
       "category": "hors_sujet",
@@ -106607,6 +106639,14 @@
       "status": "imported",
       "title": "TitanCFI: Toward Enforcing Control-Flow Integrity in the Root-of-Trust",
       "updated_at": "2026-11-11T08:36:42.726955+00:00"
+    },
+    "title:tlbdrenhancingtlbbasedattackswithtlbdesynchronizedreverseengineering": {
+      "category": "coeur",
+      "decision": "conserver",
+      "score": 74,
+      "status": "imported",
+      "title": "TLB;DR: Enhancing TLB-based Attacks with TLB Desynchronized Reverse Engineering",
+      "updated_at": "2027-01-01T07:45:12.899808+00:00"
     },
     "title:tlblurcompilerassistedautomatedhardeningagainstcontrolledchannelsonofftheshelfintelsgxplatforms": {
       "category": "coeur",

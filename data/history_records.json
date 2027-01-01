@@ -156,6 +156,22 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1007/978-981-95-3537-8_8": {
+    "doi": "https://doi.org/10.1007/978-981-95-3537-8_8",
+    "publication_date": "2025-10-20",
+    "publication_date_precision": "day",
+    "publication_date_source": "2025-10-20",
+    "publication_type": "conference",
+    "publication_venue": "ICICS 2025, Springer LNCS 16219",
+    "score": 81,
+    "source": "https://link.springer.com/chapter/10.1007/978-981-95-3537-8_8",
+    "summary": "Les auteurs proposent un partitionnement du TLB entre domaines sécurisés et non sécurisés, avec réallocation temporaire des entrées lorsque le domaine sécurisé est inactif. L'architecture est évaluée sous Linux et gem5 ; les auteurs rapportent un faible surcoût et une meilleure extensibilité. Intérêt : étendre l'isolation temporelle de la RoT aux caches de traduction et comparer le partitionnement dynamique à la purge. Mise en ligne le 20 octobre 2025, actes millésimés 2026. Aucune intégration Keystone/CVA6 vérifiée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Secure and Scalable TLB Partitioning Against Timing Side-Channel Attacks",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1007/978-981-95-4674-9_21": {
     "doi": "https://doi.org/10.1007/978-981-95-4674-9_21",
     "publication_date": "2025-11-25",
@@ -4748,6 +4764,22 @@
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
   },
+  "doi:10.1109/sp46214.2022.9833735": {
+    "doi": "https://doi.org/10.1109/SP46214.2022.9833735",
+    "publication_date": "2022-05-01",
+    "publication_date_precision": "month",
+    "publication_date_source": "2022-05",
+    "publication_type": "conference",
+    "publication_venue": "2022 IEEE Symposium on Security and Privacy",
+    "score": 78,
+    "source": "https://doi.org/10.1109/SP46214.2022.9833735",
+    "summary": "Étude expérimentale de l'écart entre preuves formelles et implémentations des architectures embarquées SancusV et VRASED, notamment pour l'isolation des enclaves interruptibles et l'attestation distante. Les auteurs mettent en évidence des violations des propriétés prouvées, dont un canal auxiliaire lié au DMA. Intérêt : définir des tests de non-interférence temporelle et vérifier les hypothèses matérielles et les interfaces de la RoT. Les plateformes étudiées sont fondées sur openMSP430 et non sur CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/sp46215.2023.10179355": {
     "doi": "https://doi.org/10.1109/sp46215.2023.10179355",
     "publication_date": "2023-05-01",
@@ -5970,6 +6002,22 @@
     "venue_note": "",
     "venue_priority": 0,
     "venue_provenance": "Crossref"
+  },
+  "doi:10.1109/tifs.2024.3368862": {
+    "doi": "https://doi.org/10.1109/TIFS.2024.3368862",
+    "publication_date": "2024-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2024",
+    "publication_type": "journal",
+    "publication_venue": "IEEE Transactions on Information Forensics and Security, vol. 19",
+    "score": 89,
+    "source": "https://doi.org/10.1109/TIFS.2024.3368862",
+    "summary": "RECAST propose une architecture de cache randomisé dans laquelle les caches privés génèrent des secrets propres aux adresses et le cache partagé utilise ces secrets pour calculer son index par une fonction cryptographique configurable. L'évaluation sous gem5 sur SPEC 2017 et PARSEC rapporte des surcoûts de 2,29 % et 2,03 %. Intérêt : comparer la randomisation coopérative multiniveau avec le partitionnement des caches pour protéger les opérations de la RoT. Une intégration dans Keystone/CVA6 n'est pas démontrée.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "RECAST: Mitigating Conflict-Based Cache Attacks Through Fine-Grained Dynamic Mapping",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1109/tifs.2024.3452002": {
     "doi": "https://doi.org/10.1109/TIFS.2024.3452002",
