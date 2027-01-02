@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "title": "Secure-by-Construction Design Methodology for CPUs: Implementing Secure Speculation on the RTL",
+      "url": "https://doi.org/10.1109/ICCAD57390.2023.10323843",
+      "doi": "10.1109/ICCAD57390.2023.10323843",
+      "publication_date": "2023",
+      "score": 90,
+      "summary": "Méthodologie de conception RTL combinant vérification formelle des chemins de fuite et adaptation d'une infrastructure matérielle de contrôle de la spéculation. Étude de cas sur le cœur RISC-V BOOMv3 et évaluation sur FPGA : le surcoût des contre-mesures est réduit d'un facteur 3 ou 4 selon le modèle de menace par rapport à une conception conservatrice. Intérêt : structurer la validation des contre-mesures microarchitecturales protégeant la RoT et les enclaves. Les garanties concernent les attaques par exécution transitoire dans les modèles étudiés, pas l'intégralité des canaux temporels ni une intégration CVA6.",
+      "venue": "IEEE/ACM ICCAD 2023",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Architectural Mimicry: Innovative Instructions to Efficiently Address Control-Flow Leakage in Data-Oblivious Programs",
+      "url": "https://doi.org/10.1109/SP54263.2024.00047",
+      "doi": "10.1109/SP54263.2024.00047",
+      "publication_date": "2024",
+      "score": 86,
+      "summary": "Extensions ISA permettant d'imiter les effets microarchitecturaux observables d'un chemin d'exécution tout en supprimant la plupart de ses effets architecturaux. Implémentations RISC-V 32 bits et modèle formel de l'ISA ; les auteurs rapportent une réduction de 60 % du surcoût de la linéarisation du code sur leurs benchmarks. Intérêt : comparer les protections du flot de contrôle secret et des accès aux caches dans les routines de la RoT. Ne constitue pas un protocole CFA ni une isolation générale des enclaves.",
+      "venue": "IEEE Symposium on Security and Privacy 2024",
+      "publication_type": "conference",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "exLCL for defense against spectre attacks",
+      "url": "https://jst.tsinghuajournals.com/EN/10.16511/j.cnki.qhdxxb.2020.22.040",
+      "doi": "10.16511/j.cnki.qhdxxb.2020.22.040",
+      "publication_date": "2021-11-15",
+      "score": 73,
+      "summary": "Étude des conditions temporelles nécessaires aux fuites Spectre, puis proposition d'une contre-mesure fondée sur l'allongement de la latence du cache L1 (exLCL). La faisabilité et l'efficacité sont évaluées en simulation gem5. Intérêt : comparer le contrôle de latence aux mécanismes de restauration ou de partitionnement des caches dans une RoT. Pas de validation spécifique à RISC-V ni de garantie générale de non-interférence.",
+      "venue": "Journal of Tsinghua University (Science and Technology), 61(11)",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    },
+    {
+      "title": "Efficient Protection Mechanism for CPU Cache Flush Instruction Based Attacks",
+      "url": "https://doi.org/10.1587/transinf.2022NGP0008",
+      "doi": "10.1587/transinf.2022NGP0008",
+      "publication_date": "2022-11-01",
+      "score": 70,
+      "summary": "FlushBlocker limite l'usage des instructions de purge du cache en espace utilisateur au moyen d'un mécanisme logiciel dans le noyau Linux s'appuyant sur des registres matériels de débogage. Les auteurs rapportent le blocage de leurs preuves de concept et l'absence de ralentissement dans leur évaluation. Intérêt : comparer le contrôle des primitives de maintenance du cache aux protections matérielles de la RoT, notamment la politique d'accès aux instructions de gestion du cache. Transfert à RISC-V à démontrer ; ne protège pas de manière générale contre la contention et suppose un noyau de confiance.",
+      "venue": "IEICE Transactions on Information and Systems, E105-D(11)",
+      "publication_type": "journal",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ]
+    }
+  ]
+}
