@@ -28,7 +28,8 @@
     "inbox/chatgpt/2026-12-29-0845.json": "2026-12-29T07:49:18.757139+00:00",
     "inbox/chatgpt/2026-12-30-0845.json": "2026-12-30T07:48:59.252175+00:00",
     "inbox/chatgpt/2026-12-31-0845.json": "2026-12-31T07:49:24.386344+00:00",
-    "inbox/chatgpt/2027-01-01-0842.json": "2027-01-01T07:45:12.981689+00:00"
+    "inbox/chatgpt/2027-01-01-0842.json": "2027-01-01T07:45:12.981689+00:00",
+    "inbox/chatgpt/2027-01-02-0838.json": "2027-01-02T07:42:37.375430+00:00"
   },
   "published": {
     "doi:10.1007/978-3-030-58201-2_3": {
@@ -308,6 +309,23 @@
       "title": "LAPE: A Lightweight Attestation of Program Execution Scheme for Bare-Metal Systems",
       "venue_provenance": "Vérification ChatGPT"
     },
+    "doi:10.1109/iccad57390.2023.10323843": {
+      "added_at": "2027-01-02",
+      "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323843",
+      "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2023",
+      "publication_type": "conference",
+      "publication_venue": "IEEE/ACM ICCAD 2023",
+      "score": 90,
+      "source": "https://doi.org/10.1109/ICCAD57390.2023.10323843",
+      "summary": "Méthodologie de conception RTL combinant vérification formelle des chemins de fuite et adaptation d'une infrastructure matérielle de contrôle de la spéculation. Étude de cas sur le cœur RISC-V BOOMv3 et évaluation sur FPGA : le surcoût des contre-mesures est réduit d'un facteur 3 ou 4 selon le modèle de menace par rapport à une conception conservatrice. Intérêt : structurer la validation des contre-mesures microarchitecturales protégeant la RoT et les enclaves. Les garanties concernent les attaques par exécution transitoire dans les modèles étudiés, pas l'intégralité des canaux temporels ni une intégration CVA6.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Secure-by-Construction Design Methodology for CPUs: Implementing Secure Speculation on the RTL",
+      "venue_provenance": "Vérification ChatGPT"
+    },
     "doi:10.1109/iccad57390.2023.10323979": {
       "added_at": "2026-12-27",
       "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
@@ -545,6 +563,23 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1109/sp54263.2024.00047": {
+      "added_at": "2027-01-02",
+      "doi": "https://doi.org/10.1109/SP54263.2024.00047",
+      "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
+      "publication_date_source": "2024",
+      "publication_type": "conference",
+      "publication_venue": "IEEE Symposium on Security and Privacy 2024",
+      "score": 86,
+      "source": "https://doi.org/10.1109/SP54263.2024.00047",
+      "summary": "Extensions ISA permettant d'imiter les effets microarchitecturaux observables d'un chemin d'exécution tout en supprimant la plupart de ses effets architecturaux. Implémentations RISC-V 32 bits et modèle formel de l'ISA ; les auteurs rapportent une réduction de 60 % du surcoût de la linéarisation du code sur leurs benchmarks. Intérêt : comparer les protections du flot de contrôle secret et des accès aux caches dans les routines de la RoT. Ne constitue pas un protocole CFA ni une isolation générale des enclaves.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Architectural Mimicry: Innovative Instructions to Efficiently Address Control-Flow Leakage in Data-Oblivious Programs",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.1109/sp63933.2026.00073": {
@@ -835,6 +870,40 @@
         "T03 — RISC-V TEE & Enclaves"
       ],
       "title": "LatticeBox: A Hardware-Software Co-Designed Framework for Scalable and Low-Latency Compartmentalization",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.1587/transinf.2022ngp0008": {
+      "added_at": "2027-01-02",
+      "doi": "https://doi.org/10.1587/transinf.2022NGP0008",
+      "publication_date": "2022-11-01",
+      "publication_date_precision": "day",
+      "publication_date_source": "2022-11-01",
+      "publication_type": "journal",
+      "publication_venue": "IEICE Transactions on Information and Systems, E105-D(11)",
+      "score": 70,
+      "source": "https://doi.org/10.1587/transinf.2022NGP0008",
+      "summary": "FlushBlocker limite l'usage des instructions de purge du cache en espace utilisateur au moyen d'un mécanisme logiciel dans le noyau Linux s'appuyant sur des registres matériels de débogage. Les auteurs rapportent le blocage de leurs preuves de concept et l'absence de ralentissement dans leur évaluation. Intérêt : comparer le contrôle des primitives de maintenance du cache aux protections matérielles de la RoT, notamment la politique d'accès aux instructions de gestion du cache. Transfert à RISC-V à démontrer ; ne protège pas de manière générale contre la contention et suppose un noyau de confiance.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "Efficient Protection Mechanism for CPU Cache Flush Instruction Based Attacks",
+      "venue_provenance": "Vérification ChatGPT"
+    },
+    "doi:10.16511/j.cnki.qhdxxb.2020.22.040": {
+      "added_at": "2027-01-02",
+      "doi": "https://doi.org/10.16511/j.cnki.qhdxxb.2020.22.040",
+      "publication_date": "2021-11-15",
+      "publication_date_precision": "day",
+      "publication_date_source": "2021-11-15",
+      "publication_type": "journal",
+      "publication_venue": "Journal of Tsinghua University (Science and Technology), 61(11)",
+      "score": 73,
+      "source": "https://jst.tsinghuajournals.com/EN/10.16511/j.cnki.qhdxxb.2020.22.040",
+      "summary": "Étude des conditions temporelles nécessaires aux fuites Spectre, puis proposition d'une contre-mesure fondée sur l'allongement de la latence du cache L1 (exLCL). La faisabilité et l'efficacité sont évaluées en simulation gem5. Intérêt : comparer le contrôle de latence aux mécanismes de restauration ou de partitionnement des caches dans une RoT. Pas de validation spécifique à RISC-V ni de garantie générale de non-interférence.",
+      "themes": [
+        "T03 — RISC-V TEE & Enclaves"
+      ],
+      "title": "exLCL for defense against spectre attacks",
       "venue_provenance": "Vérification ChatGPT"
     },
     "doi:10.23919/date58400.2024.10546531": {

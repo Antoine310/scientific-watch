@@ -2316,6 +2316,22 @@
     "venue_priority": 0,
     "venue_provenance": "Crossref"
   },
+  "doi:10.1109/iccad57390.2023.10323843": {
+    "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323843",
+    "publication_date": "2023-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2023",
+    "publication_type": "conference",
+    "publication_venue": "IEEE/ACM ICCAD 2023",
+    "score": 90,
+    "source": "https://doi.org/10.1109/ICCAD57390.2023.10323843",
+    "summary": "Méthodologie de conception RTL combinant vérification formelle des chemins de fuite et adaptation d'une infrastructure matérielle de contrôle de la spéculation. Étude de cas sur le cœur RISC-V BOOMv3 et évaluation sur FPGA : le surcoût des contre-mesures est réduit d'un facteur 3 ou 4 selon le modèle de menace par rapport à une conception conservatrice. Intérêt : structurer la validation des contre-mesures microarchitecturales protégeant la RoT et les enclaves. Les garanties concernent les attaques par exécution transitoire dans les modèles étudiés, pas l'intégralité des canaux temporels ni une intégration CVA6.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Secure-by-Construction Design Methodology for CPUs: Implementing Secure Speculation on the RTL",
+    "venue_provenance": "Vérification ChatGPT"
+  },
   "doi:10.1109/iccad57390.2023.10323979": {
     "doi": "https://doi.org/10.1109/ICCAD57390.2023.10323979",
     "publication_date": "2023-11-01",
@@ -4830,6 +4846,22 @@
     "venue_note": "",
     "venue_priority": 2,
     "venue_provenance": "OpenAlex"
+  },
+  "doi:10.1109/sp54263.2024.00047": {
+    "doi": "https://doi.org/10.1109/SP54263.2024.00047",
+    "publication_date": "2024-01-01",
+    "publication_date_precision": "year",
+    "publication_date_source": "2024",
+    "publication_type": "conference",
+    "publication_venue": "IEEE Symposium on Security and Privacy 2024",
+    "score": 86,
+    "source": "https://doi.org/10.1109/SP54263.2024.00047",
+    "summary": "Extensions ISA permettant d'imiter les effets microarchitecturaux observables d'un chemin d'exécution tout en supprimant la plupart de ses effets architecturaux. Implémentations RISC-V 32 bits et modèle formel de l'ISA ; les auteurs rapportent une réduction de 60 % du surcoût de la linéarisation du code sur leurs benchmarks. Intérêt : comparer les protections du flot de contrôle secret et des accès aux caches dans les routines de la RoT. Ne constitue pas un protocole CFA ni une isolation générale des enclaves.",
+    "themes": [
+      "T03 — RISC-V TEE & Enclaves"
+    ],
+    "title": "Architectural Mimicry: Innovative Instructions to Efficiently Address Control-Flow Leakage in Data-Oblivious Programs",
+    "venue_provenance": "Vérification ChatGPT"
   },
   "doi:10.1109/sp54263.2024.00048": {
     "doi": "https://doi.org/10.1109/sp54263.2024.00048",
