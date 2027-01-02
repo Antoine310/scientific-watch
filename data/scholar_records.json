@@ -72,6 +72,13 @@
     "summary": "Cet article présente une attaque par empreinte de site web (website fingerprinting) co-localisée et scalable, baptisée memory-chasing. Elle exploite les interférences du trafic DRAM via des parcours de type pointer-chasing avec un minimum d'interférences. Évaluée sur les 50 meilleurs sites web, l'approche atteint une précision de 96 % sur un système à 24 cœurs et démontre sa robustesse face à divers environnements et contre-mesures.",
     "title": "Robust & Scalable Website Fingerprinting via Minimal DRAM Traffic"
   },
+  "title:secureandefficientdefenseagainsttransientexecutionattacksinoutoforderriscvprocessors": {
+    "group": "primary",
+    "score": 92,
+    "source": "https://ieeexplore.ieee.org/abstract/document/11850139/",
+    "summary": "Cet article propose une architecture de défense générale pour les processeurs RISC-V superscalaires afin de contrer les attaques par exécution transitoire. En combinant un marquage par tainting activé uniquement dans la fenêtre d'exécution spéculative et une stratégie de blocage sur les instructions de transmission, le système prévient les fuites par canaux cachés (cache, BTB, PHT). Une condition de déblocage basée sur l'historique des fuites est introduite pour réduire la surcharge de performance, évaluée à 20 % sur CoreMark avec l'implémentation sur un processeur C910.",
+    "title": "Secure and Efficient Defense Against Transient Execution Attacks in Out-of-Order RISC-V Processors"
+  },
   "title:securityanalysisframeworkoftransientexecutionattacksonoutoforderprocessors": {
     "group": "primary",
     "score": 90,
